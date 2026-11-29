@@ -16,7 +16,7 @@ Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/ap
 
 ## Channels (59 working)
 
-_Last checked: 28 Nov 2026, 08:51 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 29 Nov 2026, 07:39 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (11)
 
@@ -92,9 +92,9 @@ _No working streams right now._
 
 ### Cricket (5)
 
-- Sony Sports Ten 2
 - Sony Sports Ten 3 Hindi
 - Willow Sports
+- T Sports
 - Gazi TV
 - DD Sports
 
