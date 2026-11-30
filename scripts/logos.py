@@ -7,7 +7,9 @@ import csv, io, json, os, re, urllib.request
 LOGO_BASE = "https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/"
 UA = "ZedTV/1.0 (https://github.com/mohamedzakee/zedtv)"
 W, H, PAD = 480, 270, 20
+VERSION = 3  # bump to re-process every logo after changing normalise()
 INK = (15, 42, 46, 255)
+SAND = (234, 223, 200)
 
 
 def score(r, feed):
@@ -62,12 +64,26 @@ def normalise(data):
     if im.width < 40 or im.height < 20:
         raise ValueError("too small")
     # A white logo on a transparent ground vanishes on the light tile: give it a dark plate.
+    # Logos sit on a sand tile. Logos whose parts would vanish on sand (white text, light grey)
+    # get a dark ink plate instead: pick whichever ground leaves fewer low-contrast pixels.
     light = False
     if transparent:
-        px = [p for p in im.resize((64, 64)).getdata() if p[3] > 128]
-        if px:
-            lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b, _ in px) / len(px)
-            light = lum > 205
+        def lum(r, g, b):
+            return 0.299 * r + 0.587 * g + 0.114 * b
+        px = list(im.resize((96, 96)).getdata())
+        def lost(bg):
+            n = 0.0
+            for r, g, b, a in px:
+                if a < 40:
+                    continue
+                t = a / 255
+                seen = (r * t + bg[0] * (1 - t), g * t + bg[1] * (1 - t), b * t + bg[2] * (1 - t))
+                dist = sum((x - y) ** 2 for x, y in zip(seen, bg)) ** 0.5
+                n += t if dist < 75 else 0
+            return n
+        total = sum(a / 255 for *_, a in px if a >= 40) or 1
+        on_sand, on_ink = lost(SAND), lost(INK[:3])
+        light = on_sand / total > 0.12 and on_ink < 0.35 * on_sand
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if light:
         plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -91,6 +107,8 @@ def update(db, wanted, folder):
     os.makedirs(folder, exist_ok=True)
     src_path = os.path.join(folder, "sources.json")
     sources = json.load(open(src_path)) if os.path.exists(src_path) else {}
+    if sources.pop("_version", None) != VERSION:
+        sources = {}
     urls = {}
     for cid, cands in candidates(db, wanted).items():
         name = file_name(cid)
@@ -113,5 +131,6 @@ def update(db, wanted, folder):
                 urls[cid] = LOGO_BASE + name
             else:
                 print(f"logo  {cid}: none found")
+    sources["_version"] = VERSION
     json.dump(sources, open(src_path, "w"), indent=1, sort_keys=True)
     return urls
