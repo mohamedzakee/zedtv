@@ -76,9 +76,28 @@ with ThreadPoolExecutor(32) as ex:
 
 lines, report, count = ["#EXTM3U"], [], {}
 listed = {g: [] for g in CHANNELS}
-for (g, cid, e), good in zip(wanted, ok):
-    report.append(f"{'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}")
-    if not good or count.get(cid, 0) >= MAX_PER_CHANNEL or "Geo-blocked" in e["name"] or SKIP.search(e["name"]):
+from urllib.parse import urlparse
+
+
+def sri_lanka_only(e):
+    """Streams locked to Sri Lankan connections (e.g. PEO TV). GitHub's US servers can't test them,
+    but they play on the TV at home, so they're kept untested; ZED.TV checks them itself."""
+    return "Geo-blocked" in e["name"] and (urlparse(e["url"]).hostname or "").endswith(".lk")
+
+
+# Keep channel order, but within a channel put tested streams before the untested Sri Lanka-only ones.
+first_seen = {}
+items = []
+for i, ((g, cid, e), good) in enumerate(zip(wanted, ok)):
+    first_seen.setdefault(cid, i)
+    items.append((first_seen[cid], sri_lanka_only(e), i, g, cid, e, good))
+items.sort()
+
+for _, local, _, g, cid, e, good in items:
+    report.append(f"{'LK  ' if local else 'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}")
+    if count.get(cid, 0) >= MAX_PER_CHANNEL or SKIP.search(e["name"]):
+        continue
+    if not local and (not good or "Geo-blocked" in e["name"]):
         continue
     count[cid] = count.get(cid, 0) + 1
     name = re.sub(r"\s*\[.*?\]", "", e["name"]).strip()
@@ -110,6 +129,6 @@ for g, chs in listed.items():
     md.append("")
 md += ["## Notes", "",
        "- These are free public streams. Some may stop working or play only at certain hours.",
-       "- See [report.txt](report.txt) for the result of every stream tested.",
+       "- See [report.txt](report.txt) for the result of every stream tested. `LK` streams only play from a Sri Lankan connection, so they are kept without testing.",
        "- Channel list is set in [scripts/build.py](scripts/build.py)."]
 open(os.path.join(os.path.dirname(OUT) or ".", "README.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
