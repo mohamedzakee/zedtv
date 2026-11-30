@@ -7,7 +7,7 @@
         android:id="@+id/card"
         android:layout_width="176dp" android:layout_height="99dp"
         android:background="@drawable/tile" android:clickable="true"
-        android:focusable="true" android:padding="10dp">
+        android:focusable="true" android:paddingStart="20dp" android:paddingTop="14dp" android:paddingEnd="20dp" android:paddingBottom="14dp">
 
         <ImageView
             android:id="@+id/logo"

@@ -7,7 +7,7 @@ import csv, io, json, os, re, urllib.request
 LOGO_BASE = "https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/"
 UA = "ZedTV/1.0 (https://github.com/mohamedzakee/zedtv)"
 W, H, PAD = 480, 270, 20
-VERSION = 3  # bump to re-process every logo after changing normalise()
+VERSION = 4  # bump to re-process every logo after changing normalise()
 INK = (15, 42, 46, 255)
 SAND = (234, 223, 200)
 
@@ -83,7 +83,7 @@ def normalise(data):
             return n
         total = sum(a / 255 for *_, a in px if a >= 40) or 1
         on_sand, on_ink = lost(SAND), lost(INK[:3])
-        light = on_sand / total > 0.12 and on_ink < 0.35 * on_sand
+        light = False  # tiles are see-through glass again, so logos stay transparent
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if light:
         plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
