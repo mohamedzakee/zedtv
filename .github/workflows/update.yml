@@ -4,7 +4,7 @@ on:
     - cron: "17 21 * * *"   # daily, 2:47 AM Sri Lanka time
   workflow_dispatch:
   push:
-    paths: ["scripts/build.py", "scripts/channels.json", ".github/workflows/update.yml"]
+    paths: ["scripts/build.py", "scripts/logos.py", "scripts/channels.json", ".github/workflows/update.yml"]
 permissions:
   contents: write
 jobs:
@@ -16,13 +16,15 @@ jobs:
         run: |
           git clone -q --depth 1 https://github.com/iptv-org/iptv.git /tmp/src/list
           git clone -q --depth 1 https://github.com/iptv-org/database.git /tmp/src/database
+      - name: Image tools
+        run: pip install --quiet pillow
       - name: Build and test streams
         run: python3 scripts/build.py /tmp/src tv.m3u
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tv.m3u report.txt README.md
+          git add tv.m3u report.txt README.md logos
           git diff --cached --quiet && exit 0
           git commit -m "Update playlist"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

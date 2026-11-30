@@ -1,8 +1,13 @@
 <resources>
     <color name="bg">#FF06081A</color>
-    <color name="text">#FFFFFFFF</color>
-    <color name="text_dim">#B3FFFFFF</color>
-    <color name="text_faint">#80FFFFFF</color>
-    <color name="live">#FFFF3B30</color>
-    <color name="accent">#FF64D2FF</color>
+    <color name="text">#FFF4EEE1</color>
+    <color name="text_dim">#CCF4EEE1</color>
+    <color name="text_faint">#8CF4EEE1</color>
+    <!-- Tuner palette -->
+    <color name="sand">#FFEADFC8</color>
+    <color name="turmeric">#FFE6A93A</color>
+    <color name="ink">#FF0F2A2E</color>
+    <color name="ink_panel">#E60F2A2E</color>
+    <color name="live">#FFE6A93A</color>
+    <color name="accent">#FFE6A93A</color>
 </resources>

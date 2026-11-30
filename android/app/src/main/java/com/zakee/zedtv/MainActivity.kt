@@ -29,6 +29,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var rows: RecyclerView
     private lateinit var ambient: ImageView
     private lateinit var heroName: TextView
+    private lateinit var heroNumber: TextView
+    private lateinit var heroDot: View
     private lateinit var heroSub: TextView
     private lateinit var heroNow: TextView
     private lateinit var heroNext: TextView
@@ -49,6 +51,8 @@ class MainActivity : AppCompatActivity() {
         rows = findViewById(R.id.rows)
         ambient = findViewById(R.id.ambient)
         heroName = findViewById(R.id.heroName)
+        heroNumber = findViewById(R.id.heroNumber)
+        heroDot = findViewById(R.id.heroDot)
         heroSub = findViewById(R.id.heroSub)
         heroNow = findViewById(R.id.heroNow)
         heroNext = findViewById(R.id.heroNext)
@@ -138,10 +142,12 @@ class MainActivity : AppCompatActivity() {
         focused = ch
         heroName.text = ch.name
         val dead = Repo.health.value[ch.id] == false
-        heroSub.text = "${ch.number}  ·  ${ch.group}  ·  ${getString(if (dead) R.string.offline else R.string.live)}"
+        heroNumber.text = ch.number.toString()
+        heroSub.text = "${ch.group}, ${getString(if (dead) R.string.offline_lower else R.string.live)}"
+        heroDot.visibility = if (dead) View.INVISIBLE else View.VISIBLE
         val (now, next) = Repo.guide.nowNext(ch.id)
-        heroNow.text = now?.let { getString(R.string.now_fmt, it.title, time.format(Date(it.start * 1000)), time.format(Date(it.stop * 1000))) }
-            ?: getString(R.string.press_ok)
+        heroNow.text = now?.let { getString(R.string.now_fmt, it.title, time.format(Date(it.start * 1000)), time.format(Date(it.stop * 1000))) } ?: ""
+        heroNow.visibility = if (now == null) View.GONE else View.VISIBLE
         heroNext.text = next?.let { getString(R.string.next_fmt, time.format(Date(it.start * 1000)), it.title) } ?: ""
         heroNext.visibility = if (next == null) View.GONE else View.VISIBLE
         if (ambient.visibility == View.VISIBLE && ch.logo != lastAmbient) {

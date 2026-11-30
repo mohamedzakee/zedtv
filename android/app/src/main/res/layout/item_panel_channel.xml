@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="wrap_content"
-    android:layout_marginBottom="4dp" android:background="@drawable/glass_row"
+    android:layout_marginBottom="4dp" android:background="@drawable/panel_row"
     android:clickable="true" android:focusable="true" android:gravity="center_vertical"
     android:orientation="horizontal" android:padding="8dp">
 
@@ -12,13 +12,14 @@
 
     <TextView
         android:id="@+id/pNumber"
-        android:layout_width="28dp" android:layout_height="wrap_content"
-        android:textColor="@color/text_faint" android:textSize="13sp" android:textStyle="bold" />
+        android:layout_width="32dp" android:layout_height="wrap_content"
+        android:fontFamily="@font/bigshoulders_bold" android:includeFontPadding="false"
+        android:textColor="@color/turmeric" android:textSize="20sp" />
 
     <ImageView
         android:id="@+id/pLogo"
         android:layout_width="52dp" android:layout_height="30dp"
-        android:layout_marginEnd="12dp" android:contentDescription="@null" android:scaleType="fitCenter" />
+        android:layout_marginEnd="12dp" android:background="@drawable/tile_small" android:padding="3dp" android:contentDescription="@null" android:scaleType="fitCenter" />
 
     <LinearLayout
         android:layout_width="0dp" android:layout_height="wrap_content"

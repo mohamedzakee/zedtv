@@ -31,6 +31,12 @@ class App : Application(), ImageLoaderFactory {
         .diskCache { DiskCache.Builder().directory(cacheDir.resolve("logos")).maxSizeBytes(40L * 1024 * 1024).build() }
         .crossfade(true)
         .respectCacheHeaders(false)
+        .okHttpClient {
+            // Some logo hosts refuse requests without a proper User-Agent.
+            Repo.http.newBuilder().addInterceptor { chain ->
+                chain.proceed(chain.request().newBuilder().header("User-Agent", "ZedTV/1.0 (Android TV)").build())
+            }.build()
+        }
         .build()
 
     companion object {

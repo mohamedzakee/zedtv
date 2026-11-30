@@ -25,7 +25,7 @@
 
             <TextView
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:letterSpacing="0.04" android:text="@string/app_name"
+                android:text="@string/app_name"
                 android:textColor="@color/text" android:textSize="20sp" android:textStyle="bold" />
 
             <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
@@ -33,49 +33,71 @@
             <TextView
                 android:id="@+id/updateBtn"
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginEnd="14dp" android:background="@drawable/glass_button"
+                android:layout_marginEnd="14dp" android:background="@drawable/button_flat"
                 android:focusable="true" android:clickable="true" android:paddingStart="20dp"
                 android:paddingTop="8dp" android:paddingEnd="20dp" android:paddingBottom="8dp"
-                android:text="@string/update_available" android:textColor="@color/glass_button_text"
+                android:text="@string/update_available" android:textColor="@color/button_text"
                 android:textSize="14sp" android:textStyle="bold" android:visibility="gone" />
 
             <TextClock
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
                 android:format12Hour="h:mm a" android:format24Hour="HH:mm"
-                android:textColor="@color/text" android:textSize="20sp"
+                android:textColor="@color/text_dim" android:textSize="19sp"
                 android:shadowColor="#66000000" android:shadowDy="1" android:shadowRadius="6" />
         </LinearLayout>
 
-        <!-- Hero: details of the focused channel -->
+        <!-- Hero: the focused channel, its number set large like a TV tuner -->
         <LinearLayout
-            android:layout_width="match_parent" android:layout_height="136dp"
-            android:gravity="bottom" android:orientation="vertical"
-            android:paddingStart="48dp" android:paddingEnd="48dp" android:paddingBottom="6dp">
+            android:layout_width="match_parent" android:layout_height="140dp"
+            android:gravity="center_vertical" android:orientation="horizontal"
+            android:paddingStart="44dp" android:paddingEnd="48dp">
 
             <TextView
-                android:id="@+id/heroSub"
+                android:id="@+id/heroNumber"
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:letterSpacing="0.12" android:textAllCaps="true"
-                android:ellipsize="end" android:maxLines="1"
-                android:textColor="@color/text_dim" android:textSize="12sp" />
+                android:layout_marginEnd="22dp" android:fontFamily="@font/bigshoulders_black"
+                android:includeFontPadding="false" android:minWidth="64dp"
+                android:textColor="@color/turmeric" android:textSize="112sp"
+                android:shadowColor="#55000000" android:shadowDy="2" android:shadowRadius="10" />
 
-            <TextView
-                android:id="@+id/heroName"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="4dp" android:ellipsize="end" android:maxLines="1"
-                android:textColor="@color/text" android:textSize="32sp" android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
 
-            <TextView
-                android:id="@+id/heroNow"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1"
-                android:textColor="@color/text_dim" android:textSize="14sp" />
+                <TextView
+                    android:id="@+id/heroName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/text" android:textSize="34sp" android:textStyle="bold"
+                    android:shadowColor="#55000000" android:shadowDy="1" android:shadowRadius="8" />
 
-            <TextView
-                android:id="@+id/heroNext"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1"
-                android:textColor="@color/text_faint" android:textSize="13sp" />
+                <LinearLayout
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <View
+                        android:id="@+id/heroDot"
+                        android:layout_width="9dp" android:layout_height="9dp"
+                        android:layout_marginEnd="8dp" android:background="@drawable/live_dot" />
+                    <TextView
+                        android:id="@+id/heroSub"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:ellipsize="end" android:maxLines="1"
+                        android:textColor="@color/text_dim" android:textSize="16sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/heroNow"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/text" android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/heroNext"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/text_faint" android:textSize="14sp" />
+            </LinearLayout>
         </LinearLayout>
 
         <androidx.recyclerview.widget.RecyclerView
@@ -89,15 +111,15 @@
         android:id="@+id/numberEntry"
         android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_gravity="top|end" android:layout_marginTop="72dp" android:layout_marginEnd="48dp"
-        android:background="@drawable/glass_panel" android:minWidth="120dp" android:gravity="center"
+        android:background="@drawable/ink_panel" android:minWidth="120dp" android:gravity="center"
         android:paddingStart="28dp" android:paddingTop="12dp" android:paddingEnd="28dp" android:paddingBottom="12dp"
-        android:textColor="@color/text" android:textSize="36sp" android:textStyle="bold"
-        android:visibility="gone" />
+        android:fontFamily="@font/bigshoulders_black" android:textColor="@color/turmeric"
+        android:textSize="56sp" android:visibility="gone" />
 
     <TextView
         android:id="@+id/status"
         android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:layout_gravity="center" android:background="@drawable/glass_panel"
+        android:layout_gravity="center" android:background="@drawable/ink_panel"
         android:gravity="center" android:padding="28dp" android:text="@string/loading"
         android:textColor="@color/text" android:textSize="15sp" />
 </FrameLayout>

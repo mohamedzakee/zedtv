@@ -6,6 +6,7 @@ import android.view.ViewGroup
 import android.view.animation.DecelerateInterpolator
 import android.widget.ImageView
 import android.widget.TextView
+import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
@@ -105,12 +106,12 @@ class ChannelAdapter(
         holder.card.setOnClickListener { onClick(ch) }
         holder.card.setOnFocusChangeListener { _, has ->
             val item = holder.itemView
-            val s = if (has) 1.08f else 1f
-            item.animate().scaleX(s).scaleY(s)
-                .setInterpolator(DecelerateInterpolator()).setDuration(180).start()
-            item.translationZ = if (has) 24f else 0f
-            holder.card.elevation = if (has) 18f else 0f
-            holder.name.animate().alpha(if (has) 1f else 0.7f).setDuration(180).start()
+            val s = if (has) 1.05f else 1f
+            item.animate().scaleX(s).scaleY(s).translationY(if (has) -4f else 0f)
+                .setInterpolator(DecelerateInterpolator()).setDuration(160).start()
+            item.translationZ = if (has) 8f else 0f
+            holder.number.setTextColor(ContextCompat.getColor(item.context, if (has) R.color.turmeric else R.color.text_faint))
+            holder.name.setTextColor(ContextCompat.getColor(item.context, if (has) R.color.text else R.color.text_dim))
             if (has) onFocus(ch)
         }
     }

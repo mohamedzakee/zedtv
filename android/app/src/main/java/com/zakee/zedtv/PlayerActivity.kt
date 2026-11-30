@@ -188,7 +188,8 @@ class PlayerActivity : AppCompatActivity() {
     private fun showInfo() {
         val ch = channels[index]
         findViewById<TextView>(R.id.infoName).text = ch.name
-        findViewById<TextView>(R.id.infoSub).text = "${ch.number}  ·  ${ch.group}"
+        findViewById<TextView>(R.id.infoNumber).text = ch.number.toString()
+        findViewById<TextView>(R.id.infoSub).text = "${ch.group}, ${getString(R.string.live)}"
         findViewById<ImageView>(R.id.infoLogo).load(ch.logo) { error(R.drawable.ic_tv) }
         val (now, next) = Repo.guide.nowNext(ch.id)
         val nowView = findViewById<TextView>(R.id.infoNow)

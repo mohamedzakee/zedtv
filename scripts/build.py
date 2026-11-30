@@ -14,28 +14,8 @@ SKIP = re.compile(r"Latin America|Spain|Italy|Turkiye|Thailand|Espa|Arabia|Anim\
 
 db = os.path.join(SRC, "database/data")
 names = {r["id"]: r["name"] for r in csv.DictReader(open(f"{db}/channels.csv", encoding="utf-8"))}
-def logo_score(r):
-    """Prefer clean transparent logos (Gracenote/Wikimedia), PNG/WebP, landscape, reasonably large."""
-    url, fmt = r["url"], r["format"].upper()
-    try:
-        w, h = int(r["width"] or 0), int(r["height"] or 0)
-    except ValueError:
-        w = h = 0
-    if fmt in ("JPEG", "JPG", "SVG") or "LANDSCAPE_169" in url:
-        return -1
-    s = 0
-    if "tmsimg.com" in url: s += 4
-    if "wikimedia.org" in url or "logopedia" in url: s += 3
-    if r.get("in_use", "TRUE") == "TRUE": s += 1
-    if h and 1.0 <= w / h <= 3.2: s += 2
-    return s + min(w, 800) / 800
-
-logos = {}
-for r in csv.DictReader(open(f"{db}/logos.csv", encoding="utf-8")):
-    sc = logo_score(r)
-    if sc >= 0 and sc > logos.get(r["channel"], (-1, ""))[0]:
-        logos[r["channel"]] = (sc, r["url"])
-logos = {k: v[1] for k, v in logos.items()}
+sys.path.insert(0, os.path.dirname(__file__))
+import logos as logo_store
 
 def parse(path):
     cur = None
@@ -93,6 +73,8 @@ for i, ((g, cid, e), good) in enumerate(zip(wanted, ok)):
     items.append((first_seen[cid], sri_lanka_only(e), i, g, cid, e, good))
 items.sort()
 
+logo_urls = logo_store.update(db, sorted({x[4] for x in items}), os.path.join(os.path.dirname(OUT) or ".", "logos"))
+
 for _, local, _, g, cid, e, good in items:
     report.append(f"{'LK  ' if local else 'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}")
     if count.get(cid, 0) >= MAX_PER_CHANNEL or SKIP.search(e["name"]):
@@ -103,7 +85,7 @@ for _, local, _, g, cid, e, good in items:
     name = re.sub(r"\s*\[.*?\]", "", e["name"]).strip()
     if count[cid] == 1:
         listed[g].append(names.get(cid.split("@")[0], name))
-    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logos.get(cid.split("@")[0], "")}" group-title="{g}",{name}')
+    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo_urls.get(cid, "")}" group-title="{g}",{name}')
     lines += e["opts"] + [e["url"]]
 
 open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")

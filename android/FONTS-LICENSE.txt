@@ -1,1 +1,3 @@
-Fonts: Inter by Rasmus Andersson, SIL Open Font License 1.1 (https://rsms.me/inter/).
+Fonts (SIL Open Font License 1.1):
+- Atkinson Hyperlegible, Braille Institute of America
+- Big Shoulders Display, Patric King

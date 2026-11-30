@@ -2,5 +2,5 @@
     <item android:id="@android:id/background">
         <shape><corners android:radius="3dp" /><solid android:color="#40FFFFFF" /></shape></item>
     <item android:id="@android:id/progress">
-        <clip><shape><corners android:radius="3dp" /><solid android:color="#FFFFFFFF" /></shape></clip></item>
+        <clip><shape><corners android:radius="3dp" /><solid android:color="@color/turmeric" /></shape></clip></item>
 </layer-list>
