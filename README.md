@@ -14,16 +14,15 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (61 working)
+## Channels (63 working)
 
-_Last checked: 30 Nov 2026, 08:14 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 30 Nov 2026, 09:32 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
-### Kids (English) (12)
+### Kids (English) (11)
 
 - Cartoon Network Asia
 - Disney Channel
 - Disney Junior
-- Nick Jr.
 - Cartoonito Asia
 - PBS Kids
 - Boomerang
@@ -53,17 +52,21 @@ _Last checked: 30 Nov 2026, 08:14 AM (Sri Lanka time). Updated automatically eve
 - NHK World-Japan
 - CNA International
 
-### Sri Lanka (3)
+### Sri Lanka (7)
 
+- TV Derana
 - Hiru TV
+- Sirasa TV
+- ITN
 - Rupavahini
+- Swarnavahini
 - Siyatha TV
 
 ### Sri Lankan Tamil (0)
 
 _No working streams right now._
 
-### Tamil (15)
+### Tamil (14)
 
 - Star Vijay
 - Zee Tamil
@@ -75,7 +78,6 @@ _No working streams right now._
 - Polimer News
 - Thanthi TV
 - Puthiya Thalaimurai
-- News18 Tamil Nadu
 - News 7 Tamil
 - Sathiyam TV
 - Kalaignar Seithigal
@@ -113,5 +115,5 @@ _No working streams right now._
 ## Notes
 
 - These are free public streams. Some may stop working or play only at certain hours.
-- See [report.txt](report.txt) for the result of every stream tested.
+- See [report.txt](report.txt) for the result of every stream tested. `LK` streams only play from a Sri Lankan connection, so they are kept without testing.
 - Channel list is set in [scripts/build.py](scripts/build.py).
