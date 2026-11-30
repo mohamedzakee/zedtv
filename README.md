@@ -14,15 +14,16 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (59 working)
+## Channels (61 working)
 
-_Last checked: 29 Nov 2026, 07:39 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 30 Nov 2026, 08:14 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
-### Kids (English) (11)
+### Kids (English) (12)
 
 - Cartoon Network Asia
 - Disney Channel
 - Disney Junior
+- Nick Jr.
 - Cartoonito Asia
 - PBS Kids
 - Boomerang
@@ -90,9 +91,10 @@ _No working streams right now._
 - Amrita TV
 - DD Malayalam
 
-### Cricket (5)
+### Cricket (6)
 
 - Sony Sports Ten 3 Hindi
+- Willow
 - Willow Sports
 - T Sports
 - Gazi TV
