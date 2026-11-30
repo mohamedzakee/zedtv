@@ -16,7 +16,7 @@ Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/ap
 
 ## Channels (65 working)
 
-_Last checked: 30 Nov 2026, 09:47 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 30 Nov 2026, 09:55 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (12)
 

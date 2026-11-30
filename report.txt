@@ -149,7 +149,7 @@ DEAD English News       NHK World-Japan HD (1080p) [Geo-blocked]  https://nhk.ll
 OK   English News       CNA International (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=112
 OK   English News       CNA International (576p)  https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 LK   Sri Lanka          TV Derana (576p) [Geo-blocked]  https://str001.peotv.lk/ndrm/live/derana/master.m3u8
-DEAD Sri Lanka          Hiru TV (360p) [Not 24/7]  https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+OK   Sri Lanka          Hiru TV (360p) [Not 24/7]  https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 LK   Sri Lanka          Hiru TV (576p) [Geo-blocked]  https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
 LK   Sri Lanka          Sirasa TV (576p) [Geo-blocked]  https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 LK   Sri Lanka          ITN (576p) [Geo-blocked]  https://str001.peotv.lk/ndrm/live/itn/master.m3u8
