@@ -16,13 +16,13 @@ Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/ap
 
 ## Channels (62 working)
 
-_Last checked: 01 Dec 2026, 03:28 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 02 Dec 2026, 10:21 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (11)
 
 - Cartoon Network Asia
 - Disney Channel
-- Nick Jr.
+- Nickelodeon
 - Cartoonito Asia
 - PBS Kids
 - Boomerang
@@ -96,9 +96,9 @@ _No working streams right now._
 
 ### Cricket (4)
 
-- Sony Sports Ten 3 Hindi
 - Willow
 - Willow Sports
+- Gazi TV
 - DD Sports
 
 ### Islamic (7)
