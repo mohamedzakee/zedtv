@@ -84,7 +84,7 @@ DEAD Learn English      BBC Earth Turkiye  https://nord.ayakkabiparti.lol/bbc/in
 OK   Learn English      BBC Earth (1080p) [Geo-blocked]  https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 OK   Learn English      BBC Earth (720p)  https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
 OK   Learn English      BBC Earth (1080p) [Geo-blocked]  https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
-OK   Learn English      BBC Earth (720p)  https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8
+DEAD Learn English      BBC Earth (720p)  https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8
 OK   Learn English      BBC Earth (1080p)  https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 OK   Learn English      BBC Earth (1080p)  https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 OK   Learn English      History TV18 HD (1080p) [Geo-blocked]  https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
@@ -198,7 +198,7 @@ OK   Malayalam          Asianet HD (720p)  https://listas-m3u8.github.io/iptv/12
 OK   Malayalam          Mazhavil Manorama (576p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
 DEAD Malayalam          Mazhavil Manorama (576p)  https://mumt03.tangotv.in/Dsly5z3HMAZHAVILMANORAMAINT/index.m3u8
 OK   Malayalam          Mazhavil Manorama (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MazhavilManoramaInternational.m3u8
-DEAD Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
+OK   Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
 OK   Malayalam          Mazhavil Manorama (396p)  https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
 OK   Malayalam          Mazhavil Manorama HD (1080p)  https://fta.ektv.in/live/245/master.m3u8
 OK   Malayalam          Mazhavil Manorama HD (1080p)  https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f8a0827f-030f-4a0d-b7e5-338996c09a5b/index.m3u8
@@ -236,7 +236,7 @@ DEAD Cricket            Gazi TV (1080p)  http://tvn1.chowdhury-shaheb.com/gazitv
 OK   Cricket            Gazi TV (720p)  https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 OK   Cricket            DD Sports (720p)  https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 OK   Cricket            DD Sports (576p)  https://fta.ektv.in/live/64/64_0.m3u8
-OK   Cricket            DD Sports (576p)  https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
+DEAD Cricket            DD Sports (576p)  https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
 OK   Cricket            DD Sports HD (1080p)  https://cdn.pishow.tv/ott/live/1161/master.m3u8
 OK   Cricket            DD Sports HD (1080p)  https://fta.ektv.in/live/280/master.m3u8
 OK   Cricket            DD Sports SD (576p)  https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
