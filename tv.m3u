@@ -8,6 +8,8 @@ http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
+#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)",Nick Jr. (720p)
+http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonitoAsia.sg.png" group-title="Kids (English)",Cartoonito Asia (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -90,6 +92,8 @@ https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 #EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka",Siyatha TV (576p)
 https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
+#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil",IBC Tamil (1080p)
+https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/StarVijay.in.png" group-title="Tamil",Star Vijay (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorsTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ColorsTamil.in.png" group-title="Tamil",Colors Tamil HD (720p)
