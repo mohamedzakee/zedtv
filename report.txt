@@ -6,10 +6,10 @@ OK   Kids (English)     Disney Channel (720p)  http://4.30.180.36:8420/disneycha
 DEAD Kids (English)     Disney Junior (480p)  http://tvsen5.aynascope.net/disney/index.m3u8
 DEAD Kids (English)     Disney Junior (480p)  http://tvsen7.aynascope.net/disney/index.m3u8
 DEAD Kids (English)     Disney Junior (480p)  http://tvsen7.aynascope.net/disneyjr/index.m3u8
-DEAD Kids (English)     Disney Junior (720p) [Not 24/7]  https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
-DEAD Kids (English)     Disney Junior (576p) [Geo-blocked]  http://212.5.144.156/disneyjr/index.m3u8
+OK   Kids (English)     Disney Junior (720p) [Not 24/7]  https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
+OK   Kids (English)     Disney Junior (576p) [Geo-blocked]  http://212.5.144.156/disneyjr/index.m3u8
 OK   Kids (English)     Nickelodeon  https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
-DEAD Kids (English)     Nick Jr. (720p)  http://212.5.144.156:8080/nickjr/index.m3u8
+OK   Kids (English)     Nick Jr. (720p)  http://212.5.144.156:8080/nickjr/index.m3u8
 DEAD Kids (English)     Nick Jr. (720p)  http://tvsen7.aynascope.net/nickjr/index.m3u8
 DEAD Kids (English)     CBeebies HD  https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
 DEAD Kids (English)     CBeebies HD (720p) [Geo-blocked]  https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd
@@ -19,11 +19,12 @@ DEAD Kids (English)     CBeebies HD (720p) [Geo-blocked]  https://vs-hls-pushb-u
 DEAD Kids (English)     CBeebies HD (1080p) (HEVC) [Geo-blocked]  https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/hevc_iptv_mse_v0.mpd
 OK   Kids (English)     Cartoonito Asia (720p)  http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 OK   Kids (English)     Cartoon Network [Not 24/7;Geo-blocked]  https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-DEAD Kids (English)     Cartoon Network West (1080p) [Geo-blocked]  http://212.5.144.156:8080/cartoon/index.m3u8
+OK   Kids (English)     Cartoon Network West (1080p) [Geo-blocked]  http://212.5.144.156:8080/cartoon/index.m3u8
+OK   Kids (English)     Cartoon Network HD East (1080p) [Not 24/7;Geo-blocked]  https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 OK   Kids (English)     PBS Kids (720p)  https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 DEAD Kids (English)     PBS Kids (720p)  https://tvsen7.aynascope.net/pbskids/index.m3u8
 OK   Kids (English)     Boomerang (720p)  http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-DEAD Kids (English)     Boomerang (720p) [Geo-blocked]  http://212.5.144.156:8080/boomerang/index.m3u8
+OK   Kids (English)     Boomerang (720p) [Geo-blocked]  http://212.5.144.156:8080/boomerang/index.m3u8
 OK   Kids (English)     Peppa Pig  https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
 OK   Kids (English)     Super Simple Songs (1080p)  https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 OK   Kids (English)     Moonbug Kids (720p)  https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
@@ -34,7 +35,7 @@ DEAD Kids (English)     BabyTV Latin America (1080p)  http://38.44.109.41:8003/p
 OK   Kids (English)     BabyTV Latin America (720p)  http://138.121.15.230:9002/BABY-TV/index.m3u8
 OK   Kids (English)     BabyTV Latin America (480p)  http://181.78.12.119:16123/play/ch01/index.m3u8
 DEAD Kids (English)     BabyTV Turkiye [Geo-blocked]  https://saran-live.ercdn.net/babytv/index.m3u8
-OK   Kids (English)     BabyTV Latin America (1080p)  https://cdnbarinas.tvzamora.com/babytv/index.m3u8
+DEAD Kids (English)     BabyTV Latin America (1080p)  https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 OK   Kids (English)     Mr. Bean Animated (1080p)  https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 OK   Kids (English)     Mr. Bean Anime Spain (1080p)  https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 OK   Kids (English)     Banijay Mr Bean Animé (1080p)  https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
@@ -96,7 +97,7 @@ OK   Learn English      English Club TV (576i)  https://stream8.cinerama.uz/1442
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
-OK   English News       Al Jazeera English (720p)  http://170.83.16.50/ALJAZEERA/index.m3u8
+DEAD English News       Al Jazeera English (720p)  http://170.83.16.50/ALJAZEERA/index.m3u8
 OK   English News       Al Jazeera English (720p)  https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8
 OK   English News       Al Jazeera English (576p)  https://fta.ektv.in/live/318/master.m3u8
 OK   English News       Al Jazeera English (576p)  https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
@@ -129,7 +130,7 @@ OK   English News       Bloomberg TV+ (2160p)  https://d2d98ykcmmhgd4.cloudfront
 OK   English News       DW English (1080p)  https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 OK   English News       DW English (1080p)  https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 OK   English News       DW English (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=109
-OK   English News       DW English (720p)  http://170.83.16.50/DW/index.m3u8
+DEAD English News       DW English (720p)  http://170.83.16.50/DW/index.m3u8
 OK   English News       DW English (720p)  https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
 DEAD English News       DW English (576p)  http://stream.mcquack.net/440/index.m3u8
 DEAD English News       DW English (576p)  https://cdn-7.pishow.tv/live/431/master.m3u8
@@ -143,9 +144,9 @@ OK   English News       NHK World-Japan (720p)  https://media-tyo.hls.nhkworld.j
 OK   English News       NHK World-Japan (576p)  https://fta.ektv.in/live/417/master.m3u8
 DEAD English News       NHK World-Japan (576p)  https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 OK   English News       NHK World-Japan HD (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=106
-OK   English News       NHK World-Japan HD (720p)  http://170.83.16.50/NHK_WORLD/index.m3u8
+DEAD English News       NHK World-Japan HD (720p)  http://170.83.16.50/NHK_WORLD/index.m3u8
 DEAD English News       NHK World-Japan HD (1080p) [Geo-blocked]  https://nhk.lls.pbs.org/index.m3u8
-DEAD English News       CNA International (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=112
+OK   English News       CNA International (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=112
 OK   English News       CNA International (576p)  https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 LK   Sri Lanka          TV Derana (576p) [Geo-blocked]  https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 OK   Sri Lanka          Hiru TV (360p) [Not 24/7]  https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
@@ -166,7 +167,7 @@ OK   Tamil              Polimer TV (576p)  https://mumt04.tangotv.in/m18aqlK4POL
 OK   Tamil              Polimer TV (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerTV.m3u8
 OK   Tamil              Polimer TV (720p)  https://cdn.pishow.tv/ott/live/1241/master.m3u8
 OK   Tamil              Kalaignar TV (396p)  https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
-DEAD Tamil              Raj TV (1080p)  https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
+OK   Tamil              Raj TV (1080p)  https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
 OK   Tamil              DD Tamil (576p)  https://fta.ektv.in/live/679/master.m3u8
 OK   Tamil              DD Tamil HD (1080p)  https://cdn.pishow.tv/ott/live/1737/master.m3u8
 OK   Tamil              DD Tamil HD (1080p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8

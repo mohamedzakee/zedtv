@@ -14,15 +14,17 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (63 working)
+## Channels (66 working)
 
-_Last checked: 05 Dec 2026, 08:26 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 06 Dec 2026, 07:53 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
-### Kids (English) (11)
+### Kids (English) (13)
 
 - Cartoon Network Asia
 - Disney Channel
+- Disney Junior
 - Nickelodeon
+- Nick Jr.
 - Cartoonito Asia
 - PBS Kids
 - Boomerang
@@ -66,12 +68,13 @@ _Last checked: 05 Dec 2026, 08:26 AM (Sri Lanka time). Updated automatically eve
 
 - IBC Tamil
 
-### Tamil (14)
+### Tamil (15)
 
 - Star Vijay
 - Colors Tamil
 - Polimer TV
 - Kalaignar TV
+- Raj TV
 - DD Tamil
 - Polimer News
 - Thanthi TV
