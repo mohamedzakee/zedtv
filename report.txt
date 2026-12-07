@@ -97,7 +97,7 @@ OK   Learn English      English Club TV (576i)  https://stream8.cinerama.uz/1442
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
-DEAD English News       Al Jazeera English (720p)  http://170.83.16.50/ALJAZEERA/index.m3u8
+OK   English News       Al Jazeera English (720p)  http://170.83.16.50/ALJAZEERA/index.m3u8
 OK   English News       Al Jazeera English (720p)  https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8
 OK   English News       Al Jazeera English (576p)  https://fta.ektv.in/live/318/master.m3u8
 OK   English News       Al Jazeera English (576p)  https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
@@ -130,7 +130,7 @@ OK   English News       Bloomberg TV+ (2160p)  https://d2d98ykcmmhgd4.cloudfront
 OK   English News       DW English (1080p)  https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 OK   English News       DW English (1080p)  https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 OK   English News       DW English (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=109
-DEAD English News       DW English (720p)  http://170.83.16.50/DW/index.m3u8
+OK   English News       DW English (720p)  http://170.83.16.50/DW/index.m3u8
 OK   English News       DW English (720p)  https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
 DEAD English News       DW English (576p)  http://stream.mcquack.net/440/index.m3u8
 DEAD English News       DW English (576p)  https://cdn-7.pishow.tv/live/431/master.m3u8
@@ -144,7 +144,7 @@ OK   English News       NHK World-Japan (720p)  https://media-tyo.hls.nhkworld.j
 OK   English News       NHK World-Japan (576p)  https://fta.ektv.in/live/417/master.m3u8
 DEAD English News       NHK World-Japan (576p)  https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 OK   English News       NHK World-Japan HD (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=106
-DEAD English News       NHK World-Japan HD (720p)  http://170.83.16.50/NHK_WORLD/index.m3u8
+OK   English News       NHK World-Japan HD (720p)  http://170.83.16.50/NHK_WORLD/index.m3u8
 DEAD English News       NHK World-Japan HD (1080p) [Geo-blocked]  https://nhk.lls.pbs.org/index.m3u8
 OK   English News       CNA International (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=112
 OK   English News       CNA International (576p)  https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
@@ -218,7 +218,6 @@ OK   Malayalam          Amrita TV (576p)  https://mumt07.tangotv.in/zHjX9OFlAMRI
 OK   Malayalam          Amrita TV (576p)  https://p-tr1.planetcast.in/amritaTV/master.m3u8
 OK   Malayalam          DD Malayalam (576p)  https://fta.ektv.in/live/680/master.m3u8
 OK   Malayalam          DD Malayalam (504p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
-DEAD Cricket            Sony Sports Ten 3 Hindi (1080p)  https://r2.amml.in/sony-ten-3-hd/live.m3u8
 DEAD Cricket            Willow (720p)  http://tvsen5.aynascope.net/willowhd/index.m3u8
 DEAD Cricket            Willow (720p)  http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8
 OK   Cricket            Willow (720p)  https://tvsen5.aynaott.com/willowhd/index.m3u8
@@ -233,7 +232,7 @@ DEAD Cricket            PTV Sports (1080p)  http://103.250.28.74:8000/play/a019/
 DEAD Cricket            PTV Sports (720p)  https://tvsen7.aynascope.net/Sports1/index.m3u8
 DEAD Cricket            Ten Sports Pakistan  http://121.91.61.106:8000/play/a04h/index.m3u8
 DEAD Cricket            T Sports (1080p)  https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-OK   Cricket            T Sports (720p)  https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
+DEAD Cricket            T Sports (720p)  https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
 DEAD Cricket            Gazi TV (1080p)  http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
 OK   Cricket            Gazi TV (720p)  https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 OK   Cricket            DD Sports (720p)  https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
@@ -244,11 +243,11 @@ OK   Cricket            DD Sports HD (1080p)  https://fta.ektv.in/live/280/maste
 OK   Cricket            DD Sports SD (576p)  https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
 OK   Cricket            DD Sports SD (1080p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 OK   Cricket            DD Sports (720p)  https://cdn.pishow.tv/ott/live/13/master.m3u8
-DEAD Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-DEAD Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/playlist.m3u8
+OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/playlist.m3u8
 OK   Islamic            Al Quran Al Kareem TV (360p) [Not 24/7]  https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
-DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+OK   Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+OK   Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 OK   Islamic            Al Sunnah Al Nabawiyah TV (360p)  https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 OK   Islamic            Peace TV English (1080p)  https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 OK   Islamic            Huda TV (720p) [Not 24/7]  https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
