@@ -14,9 +14,9 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (65 working)
+## Channels (66 working)
 
-_Last checked: 07 Dec 2026, 08:06 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 08 Dec 2026, 12:38 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (13)
 
@@ -96,10 +96,11 @@ _Last checked: 07 Dec 2026, 08:06 AM (Sri Lanka time). Updated automatically eve
 - Amrita TV
 - DD Malayalam
 
-### Cricket (4)
+### Cricket (5)
 
 - Willow
 - Willow Sports
+- T Sports
 - Gazi TV
 - DD Sports
 

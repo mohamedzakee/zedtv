@@ -67,9 +67,9 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 #EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DW.de_English.png" group-title="English News",DW English (1080p)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News",NHK World-Japan (1080p)
-https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News",NHK World-Japan (1080p)
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News",NHK World-Japan (720p)
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News",CNA International (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=112
 #EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News",CNA International (576p)
@@ -112,25 +112,23 @@ https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/679/master.m3u8
 #EXTINF:-1 tvg-id="DDTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDTamil.in.png" group-title="Tamil",DD Tamil HD (1080p)
-https://cdn.pishow.tv/ott/live/1737/master.m3u8
-#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
-https://cdn.pishow.tv/ott/live/1245/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
 https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
+#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 #EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
 https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
-https://cdn.pishow.tv/ott/live/1612/master.m3u8
-#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
-https://cdn.pishow.tv/ott/live/1261/master.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
 https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
+https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
 #EXTINF:-1 tvg-id="News18TamilNadu.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News18TamilNadu.in.png" group-title="Tamil",News18 Tamil Nadu (1080p)
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil",News 7 Tamil (576p)
-https://cdn.pishow.tv/ott/live/1498/master.m3u8
-#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil",News 7 Tamil (576p)
 https://mumt07.tangotv.in/zHjX9OFlNEWS7TAMIL/index.m3u8
+#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil",News 7 Tamil (576p)
+https://segment.yuppcdn.net/240122/news7/playlist.m3u8
 #EXTINF:-1 tvg-id="SathiyamTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SathiyamTV.in.png" group-title="Tamil",Sathiyam TV (576p)
 https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
 #EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarSeithigal.in.png" group-title="Tamil",Kalaignar Seithigal (576p)
@@ -175,6 +173,8 @@ https://tvsen5.aynaott.com/willowhd/index.m3u8
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 tvg-id="TSports.bd" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TSports.bd.png" group-title="Cricket",T Sports (720p)
+https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="GaziTV.bd" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/GaziTV.bd.png" group-title="Cricket",Gazi TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (720p)
