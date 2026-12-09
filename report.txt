@@ -8,7 +8,7 @@ DEAD Kids (English)     Disney Junior (480p)  http://tvsen7.aynascope.net/disney
 DEAD Kids (English)     Disney Junior (480p)  http://tvsen7.aynascope.net/disneyjr/index.m3u8
 OK   Kids (English)     Disney Junior (720p) [Not 24/7]  https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
 OK   Kids (English)     Disney Junior (576p) [Geo-blocked]  http://212.5.144.156/disneyjr/index.m3u8
-OK   Kids (English)     Nickelodeon  https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
+DEAD Kids (English)     Nickelodeon  https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
 OK   Kids (English)     Nick Jr. (720p)  http://212.5.144.156:8080/nickjr/index.m3u8
 DEAD Kids (English)     Nick Jr. (720p)  http://tvsen7.aynascope.net/nickjr/index.m3u8
 DEAD Kids (English)     CBeebies HD  https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
@@ -133,7 +133,7 @@ DEAD English News       DW English (576p)  https://cdn-7.pishow.tv/live/431/mast
 OK   English News       DW English (576p)  https://fta.ektv.in/live/116/116_0.m3u8
 OK   English News       DW English (576p)  https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
 OK   English News       DW English (576p)  https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
-DEAD English News       NHK World-Japan (1080p)  https://cdn.pishow.tv/ott/live/455/master.m3u8
+OK   English News       NHK World-Japan (1080p)  https://cdn.pishow.tv/ott/live/455/master.m3u8
 OK   English News       NHK World-Japan (1080p)  https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 OK   English News       NHK World-Japan (720p)  https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 OK   English News       NHK World-Japan (720p)  https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
@@ -161,28 +161,28 @@ OK   Tamil              Star Vijay (396p)  https://da86m1sqpm3o0.cloudfront.net/
 OK   Tamil              Colors Tamil HD (720p)  https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 OK   Tamil              Polimer TV (576p)  https://mumt04.tangotv.in/m18aqlK4POLIMERTV/index.m3u8
 OK   Tamil              Polimer TV (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerTV.m3u8
-DEAD Tamil              Polimer TV (720p)  https://cdn.pishow.tv/ott/live/1241/master.m3u8
+OK   Tamil              Polimer TV (720p)  https://cdn.pishow.tv/ott/live/1241/master.m3u8
 OK   Tamil              Kalaignar TV (396p)  https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
 OK   Tamil              Raj TV (1080p)  https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
 OK   Tamil              DD Tamil (576p)  https://fta.ektv.in/live/679/master.m3u8
-DEAD Tamil              DD Tamil HD (1080p)  https://cdn.pishow.tv/ott/live/1737/master.m3u8
+OK   Tamil              DD Tamil HD (1080p)  https://cdn.pishow.tv/ott/live/1737/master.m3u8
 OK   Tamil              DD Tamil HD (1080p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
-DEAD Tamil              Polimer News (576p)  https://cdn.pishow.tv/ott/live/1245/master.m3u8
+OK   Tamil              Polimer News (576p)  https://cdn.pishow.tv/ott/live/1245/master.m3u8
 OK   Tamil              Polimer News (576p)  https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
 OK   Tamil              Polimer News (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 OK   Tamil              Polimer News (576p)  https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
 OK   Tamil              Polimer News (576p)  https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
 DEAD Tamil              Thanthi TV (576p)  https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
 OK   Tamil              Thanthi TV (576p)  https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
-DEAD Tamil              Thanthi TV (576p)  https://cdn.pishow.tv/ott/live/1612/master.m3u8
-DEAD Tamil              Puthiya Thalaimurai (576p)  https://cdn.pishow.tv/ott/live/1261/master.m3u8
+OK   Tamil              Thanthi TV (576p)  https://cdn.pishow.tv/ott/live/1612/master.m3u8
+OK   Tamil              Puthiya Thalaimurai (576p)  https://cdn.pishow.tv/ott/live/1261/master.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 OK   Tamil              News18 Tamil Nadu (1080p)  https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
-DEAD Tamil              News 7 Tamil (576p)  https://cdn.pishow.tv/ott/live/1498/master.m3u8
+OK   Tamil              News 7 Tamil (576p)  https://cdn.pishow.tv/ott/live/1498/master.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://mumt07.tangotv.in/zHjX9OFlNEWS7TAMIL/index.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://segment.yuppcdn.net/240122/news7/playlist.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
@@ -207,7 +207,7 @@ OK   Malayalam          Kairali TV (576p)  https://mumt01.tangotv.in/O5aw8Zn3KAI
 OK   Malayalam          Kairali TV (576p)  https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
 OK   Malayalam          Kairali We (576p)  https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
 OK   Malayalam          Kairali We (576p)  https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
-DEAD Malayalam          Kairali We (576p)  https://cdn.pishow.tv/ott/live/1530/master.m3u8
+OK   Malayalam          Kairali We (576p)  https://cdn.pishow.tv/ott/live/1530/master.m3u8
 OK   Malayalam          Amrita TV (720p)  https://ddash74r36xqp.cloudfront.net/master.m3u8
 OK   Malayalam          Amrita TV (576p)  https://fta.ektv.in/live/698/master.m3u8
 OK   Malayalam          Amrita TV (576p)  https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8
@@ -216,7 +216,7 @@ OK   Malayalam          DD Malayalam (576p)  https://fta.ektv.in/live/680/master
 OK   Malayalam          DD Malayalam (504p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
 DEAD Cricket            Willow (720p)  http://tvsen5.aynascope.net/willowhd/index.m3u8
 DEAD Cricket            Willow (720p)  http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8
-OK   Cricket            Willow (720p)  https://tvsen5.aynaott.com/willowhd/index.m3u8
+DEAD Cricket            Willow (720p)  https://tvsen5.aynaott.com/willowhd/index.m3u8
 DEAD Cricket            Willow (720p) [Geo-blocked]  https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 OK   Cricket            Willow Sports (720p)  https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 OK   Cricket            Willow Sports (1080p)  https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
@@ -228,22 +228,22 @@ DEAD Cricket            PTV Sports (1080p)  http://103.250.28.74:8000/play/a019/
 DEAD Cricket            PTV Sports (720p)  https://tvsen7.aynascope.net/Sports1/index.m3u8
 DEAD Cricket            Ten Sports Pakistan  http://121.91.61.106:8000/play/a04h/index.m3u8
 DEAD Cricket            T Sports (1080p)  https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-OK   Cricket            T Sports (720p)  https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
+DEAD Cricket            T Sports (720p)  https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
 DEAD Cricket            Gazi TV (1080p)  http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
 OK   Cricket            Gazi TV (720p)  https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 OK   Cricket            DD Sports (720p)  https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 OK   Cricket            DD Sports (576p)  https://fta.ektv.in/live/64/64_0.m3u8
 OK   Cricket            DD Sports (576p)  https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
-DEAD Cricket            DD Sports HD (1080p)  https://cdn.pishow.tv/ott/live/1161/master.m3u8
+OK   Cricket            DD Sports HD (1080p)  https://cdn.pishow.tv/ott/live/1161/master.m3u8
 OK   Cricket            DD Sports HD (1080p)  https://fta.ektv.in/live/280/master.m3u8
 OK   Cricket            DD Sports SD (576p)  https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
 OK   Cricket            DD Sports SD (1080p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-DEAD Cricket            DD Sports (720p)  https://cdn.pishow.tv/ott/live/13/master.m3u8
+OK   Cricket            DD Sports (720p)  https://cdn.pishow.tv/ott/live/13/master.m3u8
 OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/playlist.m3u8
 OK   Islamic            Al Quran Al Kareem TV (360p) [Not 24/7]  https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-OK   Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
-OK   Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 OK   Islamic            Al Sunnah Al Nabawiyah TV (360p)  https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 OK   Islamic            Peace TV English (1080p)  https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 OK   Islamic            Huda TV (720p) [Not 24/7]  https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
