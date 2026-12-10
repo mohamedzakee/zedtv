@@ -35,8 +35,8 @@ https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News Europe
 https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News Europe (576p)
-https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News North America (576p)
+https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AnimalPlanet.us.png" group-title="Learn English",Animal Planet (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English",BBC Earth Czechia
@@ -48,8 +48,6 @@ http://88.212.7.14/live/bbce_hun/index.m3u8
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/EnglishClubTV.uk.png" group-title="Learn English",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/EnglishClubTV.uk.png" group-title="Learn English",English Club TV (576i)
-https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News",Al Jazeera English (1080p)
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News",Al Jazeera English (1080p)
@@ -112,9 +110,7 @@ https://cdn.pishow.tv/ott/live/1737/master.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
 https://cdn.pishow.tv/ott/live/1245/master.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
-https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
-#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
-https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 #EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
 https://cdn.pishow.tv/ott/live/1612/master.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
@@ -176,10 +172,8 @@ https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/64/64_0.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
-http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
-http://m.live.net.sa:1935/live/quran/playlist.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (360p)
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (360p)
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeaceTVEnglish.ae.png" group-title="Islamic",Peace TV English (1080p)

@@ -57,7 +57,6 @@ OK   Kids (English)     Tiny POP (1080p)  https://amg01753-narrativeentert-tinyp
 OK   Kids (Tamil)       WOW Kidz Tamil (720p)  https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 OK   Learn English      BBC News Europe  https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 DEAD Learn English      BBC News Europe (576p)  http://46.32.176.50/bbcworld/index.m3u8
-OK   Learn English      BBC News Europe (576p)  https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8
 OK   Learn English      BBC News North America (576p)  https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 OK   Learn English      BBC News South Asia (720p)  https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 DEAD Learn English      BBC News South Asia  http://103.253.74.210:7070/stream/114/index.m3u8
@@ -78,7 +77,6 @@ OK   Learn English      BBC News (1080p)  https://b638a299.wurl.com/master/f36d2
 OK   Learn English      Animal Planet (720p)  http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 OK   Learn English      BBC Earth Czechia  http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 OK   Learn English      BBC Earth Hungary  http://88.212.7.14/live/bbce_hun/index.m3u8
-DEAD Learn English      BBC Earth Romania (576i)  https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8
 DEAD Learn English      BBC Earth Turkiye  https://nord.ayakkabiparti.lol/bbc/index.m3u8
 OK   Learn English      BBC Earth (1080p) [Geo-blocked]  https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 OK   Learn English      BBC Earth (720p)  https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
@@ -90,7 +88,6 @@ OK   Learn English      History TV18 HD (1080p) [Geo-blocked]  https://amg01448-
 OK   Learn English      History TV18 HD Hindi (1080p) [Geo-blocked]  https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8
 OK   Learn English      TED (1080p)  https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
 OK   Learn English      English Club TV  https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-OK   Learn English      English Club TV (576i)  https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 OK   English News       Al Jazeera English (1080p)  https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
@@ -128,7 +125,6 @@ OK   English News       DW English (1080p)  https://amg01644-amg01644c1-amgplt03
 OK   English News       DW English (1080p)  https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 OK   English News       DW English (1080p)  https://freem3u.xyz/api/live/play.m3u8?vid=109
 OK   English News       DW English (720p)  http://170.83.16.50/DW/index.m3u8
-OK   English News       DW English (720p)  https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
 DEAD English News       DW English (576p)  https://cdn-7.pishow.tv/live/431/master.m3u8
 OK   English News       DW English (576p)  https://fta.ektv.in/live/116/116_0.m3u8
 OK   English News       DW English (576p)  https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
@@ -168,24 +164,24 @@ OK   Tamil              DD Tamil (576p)  https://fta.ektv.in/live/679/master.m3u
 OK   Tamil              DD Tamil HD (1080p)  https://cdn.pishow.tv/ott/live/1737/master.m3u8
 OK   Tamil              DD Tamil HD (1080p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 OK   Tamil              Polimer News (576p)  https://cdn.pishow.tv/ott/live/1245/master.m3u8
-OK   Tamil              Polimer News (576p)  https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
+DEAD Tamil              Polimer News (576p)  https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
 OK   Tamil              Polimer News (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 OK   Tamil              Polimer News (576p)  https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
-OK   Tamil              Polimer News (576p)  https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
+DEAD Tamil              Polimer News (576p)  https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
 DEAD Tamil              Thanthi TV (576p)  https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
-OK   Tamil              Thanthi TV (576p)  https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
+DEAD Tamil              Thanthi TV (576p)  https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
 OK   Tamil              Thanthi TV (576p)  https://cdn.pishow.tv/ott/live/1612/master.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://cdn.pishow.tv/ott/live/1261/master.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
-OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
+DEAD Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
-OK   Tamil              Puthiya Thalaimurai (576p)  https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
+DEAD Tamil              Puthiya Thalaimurai (576p)  https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 OK   Tamil              News18 Tamil Nadu (1080p)  https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://cdn.pishow.tv/ott/live/1498/master.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://mumt07.tangotv.in/zHjX9OFlNEWS7TAMIL/index.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://segment.yuppcdn.net/240122/news7/playlist.m3u8
-OK   Tamil              News 7 Tamil (576p)  https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
+DEAD Tamil              News 7 Tamil (576p)  https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
 OK   Tamil              Sathiyam TV (576p)  https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
 OK   Tamil              Kalaignar Seithigal (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 OK   Tamil              Kalaignar Seithigal (576p)  https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -196,9 +192,9 @@ OK   Malayalam          Asianet HD (720p)  https://listas-m3u8.github.io/iptv/12
 OK   Malayalam          Mazhavil Manorama (576p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
 DEAD Malayalam          Mazhavil Manorama (576p)  https://mumt03.tangotv.in/Dsly5z3HMAZHAVILMANORAMAINT/index.m3u8
 OK   Malayalam          Mazhavil Manorama (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MazhavilManoramaInternational.m3u8
-OK   Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
+DEAD Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
 OK   Malayalam          Mazhavil Manorama (396p)  https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
-OK   Malayalam          Mazhavil Manorama HD (1080p)  https://fta.ektv.in/live/245/master.m3u8
+DEAD Malayalam          Mazhavil Manorama HD (1080p)  https://fta.ektv.in/live/245/master.m3u8
 OK   Malayalam          Mazhavil Manorama HD (1080p)  https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f8a0827f-030f-4a0d-b7e5-338996c09a5b/index.m3u8
 OK   Malayalam          Mazhavil Manorama HD (576p)  http://103.175.73.12:8080/live/245/master.m3u8
 OK   Malayalam          Mazhavil Manorama HD (576p)  https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8
@@ -239,8 +235,8 @@ OK   Cricket            DD Sports HD (1080p)  https://fta.ektv.in/live/280/maste
 OK   Cricket            DD Sports SD (576p)  https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
 OK   Cricket            DD Sports SD (1080p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 OK   Cricket            DD Sports (720p)  https://cdn.pishow.tv/ott/live/13/master.m3u8
-OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-OK   Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/playlist.m3u8
+DEAD Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+DEAD Islamic            Al Quran Al Kareem TV (720p)  http://m.live.net.sa:1935/live/quran/playlist.m3u8
 OK   Islamic            Al Quran Al Kareem TV (360p) [Not 24/7]  https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 DEAD Islamic            Al Sunnah Al Nabawiyah TV (720p)  http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
