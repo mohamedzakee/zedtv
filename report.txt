@@ -164,24 +164,24 @@ OK   Tamil              DD Tamil (576p)  https://fta.ektv.in/live/679/master.m3u
 OK   Tamil              DD Tamil HD (1080p)  https://cdn.pishow.tv/ott/live/1737/master.m3u8
 OK   Tamil              DD Tamil HD (1080p)  https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 OK   Tamil              Polimer News (576p)  https://cdn.pishow.tv/ott/live/1245/master.m3u8
-DEAD Tamil              Polimer News (576p)  https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
+OK   Tamil              Polimer News (576p)  https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
 OK   Tamil              Polimer News (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 OK   Tamil              Polimer News (576p)  https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
-DEAD Tamil              Polimer News (576p)  https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
+OK   Tamil              Polimer News (576p)  https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
 DEAD Tamil              Thanthi TV (576p)  https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
-DEAD Tamil              Thanthi TV (576p)  https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
+OK   Tamil              Thanthi TV (576p)  https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
 OK   Tamil              Thanthi TV (576p)  https://cdn.pishow.tv/ott/live/1612/master.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://cdn.pishow.tv/ott/live/1261/master.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
-DEAD Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
+OK   Tamil              Puthiya Thalaimurai (576p)  https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
 OK   Tamil              Puthiya Thalaimurai (576p)  https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
-DEAD Tamil              Puthiya Thalaimurai (576p)  https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
+OK   Tamil              Puthiya Thalaimurai (576p)  https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 OK   Tamil              News18 Tamil Nadu (1080p)  https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://cdn.pishow.tv/ott/live/1498/master.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://mumt07.tangotv.in/zHjX9OFlNEWS7TAMIL/index.m3u8
 OK   Tamil              News 7 Tamil (576p)  https://segment.yuppcdn.net/240122/news7/playlist.m3u8
-DEAD Tamil              News 7 Tamil (576p)  https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
+OK   Tamil              News 7 Tamil (576p)  https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
 OK   Tamil              Sathiyam TV (576p)  https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
 OK   Tamil              Kalaignar Seithigal (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 OK   Tamil              Kalaignar Seithigal (576p)  https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -192,9 +192,9 @@ OK   Malayalam          Asianet HD (720p)  https://listas-m3u8.github.io/iptv/12
 OK   Malayalam          Mazhavil Manorama (576p)  https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
 DEAD Malayalam          Mazhavil Manorama (576p)  https://mumt03.tangotv.in/Dsly5z3HMAZHAVILMANORAMAINT/index.m3u8
 OK   Malayalam          Mazhavil Manorama (576p)  https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MazhavilManoramaInternational.m3u8
-DEAD Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
+OK   Malayalam          Mazhavil Manorama (576p)  https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
 OK   Malayalam          Mazhavil Manorama (396p)  https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
-DEAD Malayalam          Mazhavil Manorama HD (1080p)  https://fta.ektv.in/live/245/master.m3u8
+OK   Malayalam          Mazhavil Manorama HD (1080p)  https://fta.ektv.in/live/245/master.m3u8
 OK   Malayalam          Mazhavil Manorama HD (1080p)  https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f8a0827f-030f-4a0d-b7e5-338996c09a5b/index.m3u8
 OK   Malayalam          Mazhavil Manorama HD (576p)  http://103.175.73.12:8080/live/245/master.m3u8
 OK   Malayalam          Mazhavil Manorama HD (576p)  https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8
@@ -226,7 +226,7 @@ DEAD Cricket            Ten Sports Pakistan  http://121.91.61.106:8000/play/a04h
 DEAD Cricket            T Sports (1080p)  https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
 DEAD Cricket            T Sports (720p)  https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
 DEAD Cricket            Gazi TV (1080p)  http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
-OK   Cricket            Gazi TV (720p)  https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+DEAD Cricket            Gazi TV (720p)  https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 OK   Cricket            DD Sports (720p)  https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 OK   Cricket            DD Sports (576p)  https://fta.ektv.in/live/64/64_0.m3u8
 OK   Cricket            DD Sports (576p)  https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
