@@ -167,13 +167,17 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/in
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 tvg-id="GaziTV.bd" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/GaziTV.bd.png" group-title="Cricket",Gazi TV (720p)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (720p)
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/64/64_0.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (360p)
-https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
+http://m.live.net.sa:1935/live/quran/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (360p)
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeaceTVEnglish.ae.png" group-title="Islamic",Peace TV English (1080p)
