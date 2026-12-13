@@ -14,9 +14,9 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (63 working)
+## Channels (61 working)
 
-_Last checked: 12 Dec 2026, 04:42 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 13 Dec 2026, 02:38 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (12)
 
@@ -33,9 +33,9 @@ _Last checked: 12 Dec 2026, 04:42 PM (Sri Lanka time). Updated automatically eve
 - Mr Bean Animated
 - Tiny Pop
 
-### Kids (Tamil) (1)
+### Kids (Tamil) (0)
 
-- WOW Kidz
+_No working streams right now._
 
 ### Learn English (5)
 
@@ -63,9 +63,9 @@ _Last checked: 12 Dec 2026, 04:42 PM (Sri Lanka time). Updated automatically eve
 - Swarnavahini
 - Siyatha TV
 
-### Sri Lankan Tamil (1)
+### Sri Lankan Tamil (0)
 
-- IBC Tamil
+_No working streams right now._
 
 ### Tamil (15)
 

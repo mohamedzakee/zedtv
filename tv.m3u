@@ -31,8 +31,6 @@ https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TinyPop.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TinyPop.uk.png" group-title="Kids (English)",Tiny Pop (1080p)
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="WOWKidz.in@Tamil" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WOWKidz.in_Tamil.png" group-title="Kids (Tamil)",WOW Kidz Tamil (720p)
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News Europe
 https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News North America (576p)
@@ -88,8 +86,6 @@ https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 #EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka",Siyatha TV (576p)
 https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
-#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil",IBC Tamil (1080p)
-https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/StarVijay.in.png" group-title="Tamil",Star Vijay (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorsTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ColorsTamil.in.png" group-title="Tamil",Colors Tamil HD (720p)
@@ -178,8 +174,10 @@ https://fta.ektv.in/live/64/64_0.m3u8
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (360p)
-https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (720p)
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (720p)
+http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeaceTVEnglish.ae.png" group-title="Islamic",Peace TV English (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HudaTV.eg.png" group-title="Islamic",Huda TV (720p)
