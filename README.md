@@ -14,20 +14,20 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (59 working)
+## Channels (58 working)
 
-_Last checked: 15 Dec 2026, 08:57 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 16 Dec 2026, 03:01 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (10)
 
 - Cartoon Network Asia
-- Nick Jr.
 - Cartoonito Asia
 - PBS Kids
 - Boomerang
 - Peppa Pig
 - Super Simple Songs
 - Moonbug Kids
+- BabyTV
 - Mr Bean Animated
 - Tiny Pop
 
@@ -65,7 +65,7 @@ _No working streams right now._
 
 - IBC Tamil
 
-### Tamil (15)
+### Tamil (14)
 
 - Star Vijay
 - Colors Tamil
@@ -78,7 +78,6 @@ _No working streams right now._
 - Puthiya Thalaimurai
 - News18 Tamil Nadu
 - News 7 Tamil
-- Sathiyam TV
 - Kalaignar Seithigal
 - Sirippoli TV
 - Isai Aruvi
@@ -93,17 +92,17 @@ _No working streams right now._
 - Amrita TV
 - DD Malayalam
 
-### Cricket (3)
+### Cricket (2)
 
 - Willow Sports
-- Gazi TV
 - DD Sports
 
-### Islamic (6)
+### Islamic (7)
 
 - Al Quran Al Kareem TV
 - Al Sunnah Al Nabawiyah TV
 - Peace TV English
+- Huda TV
 - Iqraa Quran
 - Madani Channel English
 - Makkah TV
