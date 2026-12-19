@@ -14,9 +14,9 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (59 working)
+## Channels (58 working)
 
-_Last checked: 19 Dec 2026, 06:05 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 20 Dec 2026, 05:24 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (10)
 
@@ -65,13 +65,12 @@ _No working streams right now._
 
 - IBC Tamil
 
-### Tamil (14)
+### Tamil (13)
 
 - Star Vijay
 - Colors Tamil
 - Polimer TV
 - Kalaignar TV
-- Raj TV
 - DD Tamil
 - Polimer News
 - Thanthi TV
