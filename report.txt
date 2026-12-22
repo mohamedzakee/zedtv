@@ -4,6 +4,7 @@ DEAD Kids (English)     Cartoon Network Asia Vietnam (720p)  http://antm.dynu.ne
 OK   Kids (English)     Disney Channel (720p)  http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 OK   Kids (English)     Disney Junior (576p) [Geo-blocked]  http://212.5.144.156/disneyjr/index.m3u8
 OK   Kids (English)     Disney Junior (720p)  http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+OK   Kids (English)     Nickelodeon (1080p) [Not 24/7]  http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 OK   Kids (English)     Nick Jr. (720p)  http://212.5.144.156:8080/nickjr/index.m3u8
 OK   Kids (English)     Nick Jr. (1080p)  http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 DEAD Kids (English)     CBeebies HD  https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd

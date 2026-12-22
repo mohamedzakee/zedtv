@@ -6,6 +6,8 @@ https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyJunior.us.png" group-title="Kids (English)" tile-color="#189DF2",Disney Junior (720p)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Nickelodeon.us.png" group-title="Kids (English)" tile-color="#F27218",Nickelodeon (1080p)
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)" tile-color="#F27318",Nick Jr. (720p)
 http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)" tile-color="#F27318",Nick Jr. (1080p)
