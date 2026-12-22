@@ -6,7 +6,6 @@ import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.view.KeyEvent
 import android.view.View
-import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.viewModels
@@ -322,8 +321,8 @@ class MainActivity : AppCompatActivity() {
             setBackgroundResource(R.drawable.button_flat)
             setTextColor(ContextCompat.getColorStateList(this@MainActivity, R.color.button_text))
             setPadding(pad, 0, pad, 0)
-            (layoutParams as? ViewGroup.MarginLayoutParams)?.let { it.topMargin = pad; it.bottomMargin = pad; layoutParams = it }
         }
+        (d.getButton(AlertDialog.BUTTON_POSITIVE)?.parent as? View)?.setPadding(pad, pad, pad, pad)
         d.getButton(AlertDialog.BUTTON_POSITIVE)?.requestFocus()
     }
 }
