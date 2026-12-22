@@ -14,9 +14,9 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (64 working)
+## Channels (63 working)
 
-_Last checked: 22 Dec 2026, 05:52 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 22 Dec 2026, 06:11 PM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (14)
 
@@ -97,10 +97,9 @@ _No working streams right now._
 - Amrita TV
 - DD Malayalam
 
-### Cricket (3)
+### Cricket (2)
 
 - Willow Sports
-- Gazi TV
 - DD Sports
 
 ### Islamic (7)
@@ -116,5 +115,6 @@ _No working streams right now._
 ## Notes
 
 - These are free public streams. Some may stop working or play only at certain hours.
+- Channels adjust their picture to your internet speed where the broadcaster offers more than one quality.
 - See [report.txt](report.txt) for the result of every stream tested. `LK` streams only play from a Sri Lankan connection, so they are kept without testing.
 - Channel list is set in [scripts/build.py](scripts/build.py).
