@@ -14,7 +14,8 @@ android {
         minSdk = 21
         targetSdk = 34
         versionCode = buildNumber
-        versionName = "1.0.$buildNumber"
+        versionName = "2.0.$buildNumber"
+        buildConfigField("String", "DATA_BRANCH", "\"main\"")
     }
 
     signingConfigs {
@@ -29,6 +30,9 @@ android {
     }
 
     buildTypes {
+        debug {
+            buildConfigField("String", "DATA_BRANCH", "\"${System.getenv("DATA_BRANCH") ?: "main"}\"")
+        }
         release {
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName("release")

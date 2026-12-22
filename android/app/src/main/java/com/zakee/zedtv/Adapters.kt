@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.view.animation.DecelerateInterpolator
+import android.view.animation.OvershootInterpolator
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.content.ContextCompat
@@ -20,13 +21,15 @@ fun TextView.showNow(ch: Channel, dead: Boolean) {
     val now = Repo.guide.nowNext(ch.id).first
     text = when {
         dead -> context.getString(R.string.offline)
-        now != null -> now.title
+        now != null && !now.title.equals(ch.name, ignoreCase = true) -> now.title
         else -> ""
     }
     visibility = if (text.isNullOrEmpty()) View.GONE else View.VISIBLE
 }
 
-/** Vertical list of categories; each one is a horizontal row of glass cards (Apple TV style). */
+private const val REST = 0.7f
+
+/** Vertical list of categories; each one is a horizontal row of glass tiles. */
 class RowAdapter(
     private val rows: List<Row>,
     private val onFocus: (Channel) -> Unit,
@@ -53,7 +56,10 @@ class RowAdapter(
     override fun onBindViewHolder(holder: VH, position: Int) {
         val row = rows[position]
         holder.title.text = row.title
-        holder.list.adapter = ChannelAdapter(row.channels, onFocus, onClick)
+        holder.title.alpha = REST
+        holder.list.adapter = ChannelAdapter(row.channels, onFocus, onClick) { has ->
+            holder.title.animate().alpha(if (has) 1f else REST).setDuration(200).start()
+        }
     }
 
     /** Refresh "now playing" and offline state on visible cards without losing focus. */
@@ -69,9 +75,13 @@ class ChannelAdapter(
     private val items: List<Channel>,
     private val onFocus: (Channel) -> Unit,
     private val onClick: (Channel) -> Unit,
+    private val onRowFocus: (Boolean) -> Unit,
 ) : RecyclerView.Adapter<ChannelAdapter.VH>() {
 
     class VH(view: View) : RecyclerView.ViewHolder(view) {
+        val zone: View = view.findViewById(R.id.zone)
+        val glow: ImageView = view.findViewById(R.id.glow)
+        val light: ImageView = view.findViewById(R.id.light)
         val card: View = view.findViewById(R.id.card)
         val logo: ImageView = view.findViewById(R.id.logo)
         val number: TextView = view.findViewById(R.id.number)
@@ -90,7 +100,8 @@ class ChannelAdapter(
 
     private fun bindLive(holder: VH, ch: Channel) {
         val dead = Repo.health.value[ch.id] == false
-        holder.card.alpha = if (dead) 0.4f else 1f
+        holder.logo.alpha = if (dead) 0.3f else 1f
+        holder.light.alpha = if (dead) 0f else 0.6f
         holder.now.showNow(ch, dead)
     }
 
@@ -102,18 +113,36 @@ class ChannelAdapter(
             placeholder(R.drawable.ic_tv)
             error(R.drawable.ic_tv)
         }
+        holder.glow.setColorFilter(ch.color)
+        holder.light.setColorFilter(ch.color)
         bindLive(holder, ch)
+        select(holder, holder.card.isFocused, animate = false)
         holder.card.setOnClickListener { onClick(ch) }
         holder.card.setOnFocusChangeListener { _, has ->
-            val item = holder.itemView
-            val s = if (has) 1.05f else 1f
-            item.animate().scaleX(s).scaleY(s).translationY(if (has) -4f else 0f)
-                .setInterpolator(DecelerateInterpolator()).setDuration(160).start()
-            item.translationZ = if (has) 8f else 0f
-            holder.number.setTextColor(ContextCompat.getColor(item.context, if (has) R.color.turmeric else R.color.text_faint))
-            holder.name.setTextColor(ContextCompat.getColor(item.context, if (has) R.color.text else R.color.text_dim))
+            select(holder, has, animate = true)
+            onRowFocus(has)
             if (has) onFocus(ch)
         }
+    }
+
+    /** The selected tile comes forward and lights its surroundings; its label stays put. */
+    private fun select(holder: VH, has: Boolean, animate: Boolean) {
+        val ctx = holder.itemView.context
+        val scale = if (has) 1.09f else 1f
+        val glow = if (has) 0.75f else 0f
+        holder.itemView.translationZ = if (has) 8f else 0f
+        holder.zone.animate().cancel()
+        holder.glow.animate().cancel()
+        if (animate) {
+            holder.zone.animate().scaleX(scale).scaleY(scale)
+                .setInterpolator(if (has) OvershootInterpolator(1.6f) else DecelerateInterpolator())
+                .setDuration(if (has) 260 else 180).start()
+            holder.glow.animate().alpha(glow).setDuration(if (has) 320 else 160).start()
+        } else {
+            holder.zone.scaleX = scale; holder.zone.scaleY = scale; holder.glow.alpha = glow
+        }
+        holder.number.setTextColor(ContextCompat.getColor(ctx, if (has) R.color.turmeric else R.color.text_faint))
+        holder.name.setTextColor(ContextCompat.getColor(ctx, if (has) R.color.text else R.color.text_dim))
     }
 }
 
@@ -125,6 +154,8 @@ class PanelAdapter(
 ) : RecyclerView.Adapter<PanelAdapter.VH>() {
 
     class VH(view: View) : RecyclerView.ViewHolder(view) {
+        val group: TextView = view.findViewById(R.id.pGroup)
+        val row: View = view.findViewById(R.id.pRow)
         val number: TextView = view.findViewById(R.id.pNumber)
         val logo: ImageView = view.findViewById(R.id.pLogo)
         val name: TextView = view.findViewById(R.id.pName)
@@ -143,9 +174,13 @@ class PanelAdapter(
         holder.number.text = ch.number.toString()
         holder.name.text = ch.name
         holder.now.showNow(ch, dead)
-        holder.itemView.alpha = if (dead) 0.45f else 1f
-        holder.playing.visibility = if (position == current()) View.VISIBLE else View.INVISIBLE
+        holder.group.visibility = if (position == 0 || items[position - 1].group != ch.group) View.VISIBLE else View.GONE
+        holder.group.text = ch.group
+        holder.row.alpha = if (dead) 0.45f else 1f
+        val on = position == current()
+        holder.playing.visibility = if (on) View.VISIBLE else View.INVISIBLE
+        holder.number.setTextColor(ContextCompat.getColor(holder.row.context, if (on) R.color.turmeric else R.color.text_dim))
         holder.logo.load(ch.logo) { error(R.drawable.ic_tv) }
-        holder.itemView.setOnClickListener { onClick(holder.bindingAdapterPosition) }
+        holder.row.setOnClickListener { onClick(holder.bindingAdapterPosition) }
     }
 }

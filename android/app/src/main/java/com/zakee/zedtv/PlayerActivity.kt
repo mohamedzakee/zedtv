@@ -5,8 +5,8 @@ import android.os.Handler
 import android.os.Looper
 import android.view.KeyEvent
 import android.view.View
+import android.view.animation.DecelerateInterpolator
 import android.widget.ImageView
-import android.widget.ProgressBar
 import android.widget.TextView
 import androidx.annotation.OptIn
 import androidx.appcompat.app.AppCompatActivity
@@ -23,9 +23,6 @@ import androidx.media3.ui.PlayerView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
-import java.text.SimpleDateFormat
-import java.util.Date
-import java.util.Locale
 
 @OptIn(UnstableApi::class)
 class PlayerActivity : AppCompatActivity() {
@@ -37,7 +34,11 @@ class PlayerActivity : AppCompatActivity() {
 
     private lateinit var playerView: PlayerView
     private lateinit var info: View
-    private lateinit var scrim: View
+    private lateinit var tuning: View
+    private lateinit var tuningLight: AmbientView
+    private lateinit var tuningLogo: ImageView
+    private lateinit var tuningSpinner: View
+    private lateinit var guide: GuideText
     private lateinit var message: TextView
     private lateinit var panel: View
     private lateinit var panelList: RecyclerView
@@ -53,10 +54,8 @@ class PlayerActivity : AppCompatActivity() {
     private var starting = false
 
     private val handler = Handler(Looper.getMainLooper())
-    private val time = SimpleDateFormat("h:mm a", Locale.getDefault())
     private val hideInfo = Runnable {
-        info.animate().alpha(0f).setDuration(300).withEndAction { info.visibility = View.GONE }.start()
-        scrim.animate().alpha(0f).setDuration(300).start()
+        info.animate().alpha(0f).translationY(24f).setDuration(300).withEndAction { info.visibility = View.GONE }.start()
     }
     private val startTimeout = Runnable { fail("no picture after ${START_TIMEOUT_MS / 1000}s") }
     private val stallTimeout = Runnable {
@@ -69,7 +68,16 @@ class PlayerActivity : AppCompatActivity() {
         setContentView(R.layout.activity_player)
         playerView = findViewById(R.id.playerView)
         info = findViewById(R.id.info)
-        scrim = findViewById(R.id.scrim)
+        tuning = findViewById(R.id.tuning)
+        tuningLight = findViewById(R.id.tuningLight)
+        tuningLight.centerX = 0.5f
+        tuningLight.centerY = 0.34f
+        tuningLogo = findViewById(R.id.tuningLogo)
+        tuningSpinner = findViewById(R.id.tuningSpinner)
+        guide = GuideText(
+            findViewById(R.id.infoGuide), findViewById(R.id.infoNow), findViewById(R.id.infoTimes),
+            findViewById(R.id.infoStart), findViewById(R.id.infoProgress), findViewById(R.id.infoStop), findViewById(R.id.infoNext),
+        )
         message = findViewById(R.id.message)
         panel = findViewById(R.id.panel)
         panelList = findViewById(R.id.panelList)
@@ -97,7 +105,6 @@ class PlayerActivity : AppCompatActivity() {
                             starting = false
                             handler.removeCallbacks(startTimeout)
                             handler.removeCallbacks(stallTimeout)
-                            message.visibility = View.GONE
                             streams.getOrNull(streamIndex)?.let { Repo.streamHealth[it.url] = true }
                             Repo.setHealth(channels[index].id, true)
                         }
@@ -109,11 +116,13 @@ class PlayerActivity : AppCompatActivity() {
                     }
                 }
 
+                override fun onRenderedFirstFrame() = hideTuning()
+
                 override fun onPlayerError(error: PlaybackException) {
                     if (error.errorCode == PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW) {
                         p.seekToDefaultPosition(); p.prepare(); return
                     }
-                    fail(error.errorCodeName)
+                    fail(error.errorCodeName.removePrefix("ERROR_CODE_").replace('_', ' ').lowercase())
                 }
             })
         }
@@ -138,6 +147,7 @@ class PlayerActivity : AppCompatActivity() {
         reconnects = 0
         Prefs.setLastChannel(this, ch.id)
         panelList.adapter?.notifyDataSetChanged()
+        showTuning(ch)
         showInfo()
         startStream()
     }
@@ -171,14 +181,14 @@ class PlayerActivity : AppCompatActivity() {
             streamIndex + 1 < streams.size -> {
                 Repo.streamHealth[s.url] = false
                 streamIndex++; forceHls = false; reconnects = 0
-                showMessage(getString(R.string.trying_backup))
+                showTuning(ch, getString(R.string.trying_backup))
             }
             else -> {
                 Repo.streamHealth[s.url] = false
                 Repo.setHealth(ch.id, false)
                 Repo.logFailure(this, ch, reason)
                 player?.stop()
-                showMessage(getString(R.string.not_available))
+                showTuning(ch, getString(R.string.not_available, ch.name), busy = false)
                 return
             }
         }
@@ -189,32 +199,32 @@ class PlayerActivity : AppCompatActivity() {
         val ch = channels[index]
         findViewById<TextView>(R.id.infoName).text = ch.name
         findViewById<TextView>(R.id.infoNumber).text = ch.number.toString()
-        findViewById<TextView>(R.id.infoSub).text = "${ch.group}, ${getString(R.string.live)}"
-        findViewById<ImageView>(R.id.infoLogo).load(ch.logo) { error(R.drawable.ic_tv) }
-        val (now, next) = Repo.guide.nowNext(ch.id)
-        val nowView = findViewById<TextView>(R.id.infoNow)
-        val nextView = findViewById<TextView>(R.id.infoNext)
-        val bar = findViewById<ProgressBar>(R.id.infoProgress)
-        if (now != null) {
-            nowView.text = getString(R.string.now_fmt, now.title, time.format(Date(now.start * 1000)), time.format(Date(now.stop * 1000)))
-            bar.progress = (now.progress(System.currentTimeMillis() / 1000) * 100).toInt()
-            nowView.visibility = View.VISIBLE; bar.visibility = View.VISIBLE
-        } else {
-            nowView.visibility = View.GONE; bar.visibility = View.GONE
-        }
-        nextView.text = next?.let { getString(R.string.next_fmt, time.format(Date(it.start * 1000)), it.title) } ?: ""
-        nextView.visibility = if (next == null) View.GONE else View.VISIBLE
-        message.visibility = View.GONE
+        findViewById<TextView>(R.id.infoSub).text = getString(R.string.group_live, ch.group)
+        guide.show(ch)
+        info.animate().cancel()
         info.visibility = View.VISIBLE
-        info.animate().cancel(); info.alpha = 1f
-        scrim.animate().cancel(); scrim.alpha = 1f
+        info.alpha = 1f
+        info.translationY = 0f
         handler.removeCallbacks(hideInfo)
         handler.postDelayed(hideInfo, 5000)
     }
 
-    private fun showMessage(text: String) {
+    /** Between channels: the channel's logo in its own light, so changing channel is never a black screen. */
+    private fun showTuning(ch: Channel, text: String = "", busy: Boolean = true) {
+        tuning.animate().cancel()
+        tuning.alpha = 1f
+        tuning.visibility = View.VISIBLE
+        tuningLight.shine(ch.color)
+        tuningLogo.load(ch.logo) { error(R.drawable.ic_tv) }
+        tuningSpinner.visibility = if (busy) View.VISIBLE else View.GONE
         message.text = text
-        message.visibility = View.VISIBLE
+        // The message says it all when nothing will play; the bar would only sit on top of it.
+        if (!busy) { handler.removeCallbacks(hideInfo); hideInfo.run() }
+    }
+
+    private fun hideTuning() {
+        if (tuning.visibility != View.VISIBLE) return
+        tuning.animate().alpha(0f).setDuration(350).withEndAction { tuning.visibility = View.GONE }.start()
     }
 
     // ---- channel panel -------------------------------------------------------------------
@@ -223,16 +233,19 @@ class PlayerActivity : AppCompatActivity() {
 
     private fun openPanel() {
         handler.removeCallbacks(hideInfo); hideInfo.run()
+        panel.animate().cancel()
         panel.visibility = View.VISIBLE
-        panel.translationX = -panel.width.toFloat().coerceAtLeast(400f)
-        panel.animate().translationX(0f).setDuration(220).start()
+        panel.alpha = 0f
+        panel.translationX = -60f
+        panel.animate().alpha(1f).translationX(0f).setDuration(220).setInterpolator(DecelerateInterpolator()).start()
         panelList.adapter?.notifyDataSetChanged()
-        panelList.scrollToPosition(index)
-        panelList.post { panelList.findViewHolderForAdapterPosition(index)?.itemView?.requestFocus() }
+        // Start with the current channel in the middle, so its neighbours show on both sides.
+        (panelList.layoutManager as LinearLayoutManager).scrollToPositionWithOffset(index, resources.displayMetrics.heightPixels * 2 / 5)
+        panelList.post { panelList.findViewHolderForAdapterPosition(index)?.itemView?.findViewById<View>(R.id.pRow)?.requestFocus() }
     }
 
     private fun closePanel() {
-        panel.animate().translationX(-panel.width.toFloat()).setDuration(180)
+        panel.animate().alpha(0f).translationX(-60f).setDuration(180)
             .withEndAction { panel.visibility = View.GONE }.start()
     }
 

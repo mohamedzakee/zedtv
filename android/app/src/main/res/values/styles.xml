@@ -1,0 +1,18 @@
+<resources>
+    <!-- Numbers and times are always Big Shoulders; words are always Atkinson. -->
+    <style name="Number">
+        <item name="android:fontFamily">@font/bigshoulders_bold</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="Number.Tuner">
+        <item name="android:fontFamily">@font/bigshoulders_black</item>
+        <item name="android:textColor">@color/turmeric</item>
+    </style>
+    <style name="Bar" parent="android:Widget.ProgressBar.Horizontal">
+        <item name="android:max">1000</item>
+        <item name="android:progressDrawable">@drawable/bar</item>
+        <item name="android:minHeight">4dp</item>
+        <item name="android:maxHeight">4dp</item>
+    </style>
+</resources>

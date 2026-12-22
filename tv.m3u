@@ -1,196 +1,194 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonNetworkAsia.sg.png" group-title="Kids (English)",Cartoon Network Asia (720p)
+#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonNetworkAsia.sg.png" group-title="Kids (English)" tile-color="#5C8DFF",Cartoon Network Asia (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyChannel.us.png" group-title="Kids (English)",Disney Channel (720p)
+#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyChannel.us.png" group-title="Kids (English)" tile-color="#5C8DFF",Disney Channel (720p)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyJunior.us.png" group-title="Kids (English)",Disney Junior (720p)
+#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyJunior.us.png" group-title="Kids (English)" tile-color="#189DF2",Disney Junior (720p)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)",Nick Jr. (720p)
+#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)" tile-color="#F27318",Nick Jr. (720p)
 http://212.5.144.156:8080/nickjr/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)",Nick Jr. (1080p)
+#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)" tile-color="#F27318",Nick Jr. (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonitoAsia.sg.png" group-title="Kids (English)",Cartoonito Asia (720p)
+#EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonitoAsia.sg.png" group-title="Kids (English)" tile-color="#34CDF2",Cartoonito Asia (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonNetwork.us.png" group-title="Kids (English)",Cartoon Network (1080p)
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonNetwork.us.png" group-title="Kids (English)" tile-color="#5C8DFF",Cartoon Network (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PBSKids.us.png" group-title="Kids (English)",PBS Kids (720p)
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PBSKids.us.png" group-title="Kids (English)" tile-color="#344AF2",PBS Kids (720p)
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-id="Boomerang.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Boomerang.us.png" group-title="Kids (English)",Boomerang (720p)
+#EXTINF:-1 tvg-id="Boomerang.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Boomerang.us.png" group-title="Kids (English)" tile-color="#5C8DFF",Boomerang (720p)
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="PeppaPig.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeppaPig.us.png" group-title="Kids (English)",Peppa Pig
+#EXTINF:-1 tvg-id="PeppaPig.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeppaPig.us.png" group-title="Kids (English)" tile-color="#18A0F2",Peppa Pig
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
-#EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SuperSimpleSongs.us.png" group-title="Kids (English)",Super Simple Songs (1080p)
+#EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SuperSimpleSongs.us.png" group-title="Kids (English)" tile-color="#3FB9F2",Super Simple Songs (1080p)
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)",Moonbug Kids (720p)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#926DF2",Moonbug Kids (720p)
 https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)",Moonbug Kids (576p)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#926DF2",Moonbug Kids (576p)
 https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MrBeanAnimated.uk.png" group-title="Kids (English)",Mr. Bean Animated (1080p)
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MrBeanAnimated.uk.png" group-title="Kids (English)" tile-color="#F21F28",Mr Bean Animated (1080p)
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MrBeanAnimated.uk.png" group-title="Kids (English)",Mr. Bean Animated
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MrBeanAnimated.uk.png" group-title="Kids (English)" tile-color="#F21F28",Mr Bean Animated
 https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
-#EXTINF:-1 tvg-id="TinyPop.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TinyPop.uk.png" group-title="Kids (English)",Tiny Pop (1080p)
+#EXTINF:-1 tvg-id="TinyPop.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TinyPop.uk.png" group-title="Kids (English)" tile-color="#F2C118",Tiny Pop (1080p)
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="TinyPop.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TinyPop.uk.png" group-title="Kids (English)",Tiny Pop (1080p)
+#EXTINF:-1 tvg-id="TinyPop.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TinyPop.uk.png" group-title="Kids (English)" tile-color="#F2C118",Tiny Pop (1080p)
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News Europe
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English" tile-color="#F21818",BBC News
 https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English",BBC News South Asia (720p)
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCNews.uk.png" group-title="Learn English" tile-color="#F21818",BBC News (720p)
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AnimalPlanet.us.png" group-title="Learn English",Animal Planet (720p)
+#EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AnimalPlanet.us.png" group-title="Learn English" tile-color="#1A80F2",Animal Planet (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English",BBC Earth Czechia
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English" tile-color="#5C8DFF",BBC Earth
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English",BBC Earth Hungary
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English" tile-color="#5C8DFF",BBC Earth
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbce_hun/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DiscoveryScience.in.png" group-title="Learn English",Discovery Science (1080p)
+#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DiscoveryScience.in.png" group-title="Learn English" tile-color="#5C8DFF",Discovery Science (1080p)
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-#EXTINF:-1 tvg-id="TED.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TED.us.png" group-title="Learn English",TED (1080p)
+#EXTINF:-1 tvg-id="TED.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TED.us.png" group-title="Learn English" tile-color="#F21833",TED (1080p)
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
-#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/EnglishClubTV.uk.png" group-title="Learn English",English Club TV
+#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/EnglishClubTV.uk.png" group-title="Learn English" tile-color="#F24550",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News",Al Jazeera English (1080p)
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News" tile-color="#F2BC18",Al Jazeera (1080p)
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News",Al Jazeera English (1080p)
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlJazeera.qa_English.png" group-title="English News" tile-color="#F2BC18",Al Jazeera (1080p)
 https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BloombergTV.us.png" group-title="English News",Bloomberg TV Australia (270p)
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BloombergTV.us.png" group-title="English News" tile-color="#5C8DFF",Bloomberg TV (270p)
 https://bloomberg.com/media-manifest/streams/aus.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BloombergTV.us.png" group-title="English News",Bloomberg TV+ (720p)
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BloombergTV.us.png" group-title="English News" tile-color="#5C8DFF",Bloomberg TV (720p)
 https://jmp2.uk/plu-62b976b93279cb000772c6f9.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DW.de_English.png" group-title="English News",DW English (1080p)
+#EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DW.de_English.png" group-title="English News" tile-color="#6DB4F2",DW (1080p)
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
-#EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DW.de_English.png" group-title="English News",DW English (1080p)
+#EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DW.de_English.png" group-title="English News" tile-color="#6DB4F2",DW (1080p)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News",NHK World-Japan (1080p)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News" tile-color="#F21D30",NHK World-Japan (1080p)
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News",NHK World-Japan (1080p)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News" tile-color="#F21D30",NHK World-Japan (1080p)
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News",CNA International (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=112
-#EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News",CNA International (576p)
+#EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News" tile-color="#F2181F",CNA International (576p)
 https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
-#EXTINF:-1 tvg-id="TVDerana.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TVDerana.lk.png" group-title="Sri Lanka",TV Derana (576p)
+#EXTINF:-1 tvg-id="TVDerana.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TVDerana.lk.png" group-title="Sri Lanka" tile-color="#F22C33",TV Derana (576p)
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
-#EXTINF:-1 tvg-id="HiruTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HiruTV.lk.png" group-title="Sri Lanka",Hiru TV (360p)
+#EXTINF:-1 tvg-id="HiruTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HiruTV.lk.png" group-title="Sri Lanka" tile-color="#F2B01A",Hiru TV (360p)
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
-#EXTINF:-1 tvg-id="HiruTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HiruTV.lk.png" group-title="Sri Lanka",Hiru TV (576p)
+#EXTINF:-1 tvg-id="HiruTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HiruTV.lk.png" group-title="Sri Lanka" tile-color="#F2B01A",Hiru TV (576p)
 https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
-#EXTINF:-1 tvg-id="SirasaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SirasaTV.lk.png" group-title="Sri Lanka",Sirasa TV (576p)
+#EXTINF:-1 tvg-id="SirasaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SirasaTV.lk.png" group-title="Sri Lanka" tile-color="#F22D2E",Sirasa TV (576p)
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
-#EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ITN.lk.png" group-title="Sri Lanka",ITN (576p)
+#EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ITN.lk.png" group-title="Sri Lanka" tile-color="#F2AD39",ITN (576p)
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
-#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Rupavahini.lk.png" group-title="Sri Lanka",Rupavahini (720p)
+#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Rupavahini.lk.png" group-title="Sri Lanka" tile-color="#F2265B",Rupavahini (720p)
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
-#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Rupavahini.lk.png" group-title="Sri Lanka",Rupavahini (576p)
+#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Rupavahini.lk.png" group-title="Sri Lanka" tile-color="#F2265B",Rupavahini (576p)
 https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
-#EXTINF:-1 tvg-id="Swarnavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Swarnavahini.lk.png" group-title="Sri Lanka",Swarnavahini (576p)
+#EXTINF:-1 tvg-id="Swarnavahini.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Swarnavahini.lk.png" group-title="Sri Lanka" tile-color="#F2D345",Swarnavahini (576p)
 https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
-#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka",Siyatha TV (576p)
+#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka" tile-color="#333BF2",Siyatha TV (576p)
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
-#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka",Siyatha TV (576p)
+#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka" tile-color="#333BF2",Siyatha TV (576p)
 https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
-#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil",IBC Tamil (1080p)
+#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil" tile-color="#F24545",IBC Tamil (1080p)
 https://ibc.massstream.net/IBC/index.m3u8
-#EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/StarVijay.in.png" group-title="Tamil",Star Vijay (396p)
+#EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/StarVijay.in.png" group-title="Tamil" tile-color="#F24B27",Star Vijay (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ColorsTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ColorsTamil.in.png" group-title="Tamil",Colors Tamil HD (720p)
+#EXTINF:-1 tvg-id="ColorsTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ColorsTamil.in.png" group-title="Tamil" tile-color="#F23379",Colors Tamil (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PolimerTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerTV.in.png" group-title="Tamil",Polimer TV (576p)
+#EXTINF:-1 tvg-id="PolimerTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerTV.in.png" group-title="Tamil" tile-color="#F29918",Polimer TV (576p)
 https://mumt04.tangotv.in/m18aqlK4POLIMERTV/index.m3u8
-#EXTINF:-1 tvg-id="PolimerTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerTV.in.png" group-title="Tamil",Polimer TV (576p)
+#EXTINF:-1 tvg-id="PolimerTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerTV.in.png" group-title="Tamil" tile-color="#F29918",Polimer TV (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerTV.m3u8
-#EXTINF:-1 tvg-id="KalaignarTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarTV.in.png" group-title="Tamil",Kalaignar TV (396p)
+#EXTINF:-1 tvg-id="KalaignarTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarTV.in.png" group-title="Tamil" tile-color="#F22418",Kalaignar TV (396p)
 https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
-#EXTINF:-1 tvg-id="RajTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/RajTV.in.png" group-title="Tamil",Raj TV (1080p)
+#EXTINF:-1 tvg-id="RajTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/RajTV.in.png" group-title="Tamil" tile-color="#F2C850",Raj TV (1080p)
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDTamil.in.png" group-title="Tamil",DD Tamil (576p)
+#EXTINF:-1 tvg-id="DDTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDTamil.in.png" group-title="Tamil" tile-color="#F28C21",DD Tamil (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/679/master.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDTamil.in.png" group-title="Tamil",DD Tamil HD (1080p)
+#EXTINF:-1 tvg-id="DDTamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDTamil.in.png" group-title="Tamil" tile-color="#F28C21",DD Tamil (1080p)
 https://cdn.pishow.tv/ott/live/1737/master.m3u8
-#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
+#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil" tile-color="#F22324",Polimer News (576p)
 https://cdn.pishow.tv/ott/live/1245/master.m3u8
-#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil",Polimer News (576p)
+#EXTINF:-1 tvg-id="PolimerNews.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PolimerNews.in.png" group-title="Tamil" tile-color="#F22324",Polimer News (576p)
 https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
-#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
+#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil" tile-color="#4D81F2",Thanthi TV (576p)
 https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil",Thanthi TV (576p)
+#EXTINF:-1 tvg-id="ThanthiTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/ThanthiTV.in.png" group-title="Tamil" tile-color="#4D81F2",Thanthi TV (576p)
 https://cdn.pishow.tv/ott/live/1612/master.m3u8
-#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil" tile-color="#F2533B",Puthiya Thalaimurai (576p)
 https://cdn.pishow.tv/ott/live/1261/master.m3u8
-#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil",Puthiya Thalaimurai (576p)
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PuthiyaThalaimurai.in.png" group-title="Tamil" tile-color="#F2533B",Puthiya Thalaimurai (576p)
 https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
-#EXTINF:-1 tvg-id="News18TamilNadu.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News18TamilNadu.in.png" group-title="Tamil",News18 Tamil Nadu (1080p)
+#EXTINF:-1 tvg-id="News18TamilNadu.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News18TamilNadu.in.png" group-title="Tamil" tile-color="#F2382F",News18 Tamil Nadu (1080p)
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil",News 7 Tamil (576p)
+#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil" tile-color="#68B8F2",News 7 Tamil (576p)
 https://cdn.pishow.tv/ott/live/1498/master.m3u8
-#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil",News 7 Tamil (576p)
+#EXTINF:-1 tvg-id="News7Tamil.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/News7Tamil.in.png" group-title="Tamil" tile-color="#68B8F2",News 7 Tamil (576p)
 https://segment.yuppcdn.net/240122/news7/playlist.m3u8
-#EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarSeithigal.in.png" group-title="Tamil",Kalaignar Seithigal (576p)
+#EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarSeithigal.in.png" group-title="Tamil" tile-color="#F22418",Kalaignar Seithigal (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
-#EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarSeithigal.in.png" group-title="Tamil",Kalaignar Seithigal (576p)
+#EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KalaignarSeithigal.in.png" group-title="Tamil" tile-color="#F22418",Kalaignar Seithigal (576p)
 https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="SirippoliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SirippoliTV.in.png" group-title="Tamil",Sirippoli TV (576p)
+#EXTINF:-1 tvg-id="SirippoliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SirippoliTV.in.png" group-title="Tamil" tile-color="#F22318",Sirippoli TV (576p)
 https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
-#EXTINF:-1 tvg-id="IsaiAruvi.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IsaiAruvi.in.png" group-title="Tamil",Isai Aruvi (396p)
+#EXTINF:-1 tvg-id="IsaiAruvi.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IsaiAruvi.in.png" group-title="Tamil" tile-color="#F25618",Isai Aruvi (396p)
 https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Asianet.in.png" group-title="Malayalam",Asianet HD (1080p)
+#EXTINF:-1 tvg-id="Asianet.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Asianet.in.png" group-title="Malayalam" tile-color="#F21818",Asianet (1080p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="Asianet.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Asianet.in.png" group-title="Malayalam",Asianet HD (720p)
+#EXTINF:-1 tvg-id="Asianet.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Asianet.in.png" group-title="Malayalam" tile-color="#F21818",Asianet (720p)
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
-#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MazhavilManorama.in.png" group-title="Malayalam",Mazhavil Manorama (576p)
+#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MazhavilManorama.in.png" group-title="Malayalam" tile-color="#F2682C",Mazhavil Manorama (576p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
-#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MazhavilManorama.in.png" group-title="Malayalam",Mazhavil Manorama (576p)
+#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MazhavilManorama.in.png" group-title="Malayalam" tile-color="#F2682C",Mazhavil Manorama (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MazhavilManoramaInternational.m3u8
-#EXTINF:-1 tvg-id="AsianetMovies.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AsianetMovies.in.png" group-title="Malayalam",Asianet Movies (396p)
+#EXTINF:-1 tvg-id="AsianetMovies.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AsianetMovies.in.png" group-title="Malayalam" tile-color="#188DF2",Asianet Movies (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="KairaliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliTV.in.png" group-title="Malayalam",Kairali TV (576p)
+#EXTINF:-1 tvg-id="KairaliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliTV.in.png" group-title="Malayalam" tile-color="#F23F1A",Kairali TV (576p)
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
-#EXTINF:-1 tvg-id="KairaliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliTV.in.png" group-title="Malayalam",Kairali TV (576p)
+#EXTINF:-1 tvg-id="KairaliTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliTV.in.png" group-title="Malayalam" tile-color="#F23F1A",Kairali TV (576p)
 https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="KairaliWe.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliWe.in.png" group-title="Malayalam",Kairali We (576p)
+#EXTINF:-1 tvg-id="KairaliWe.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliWe.in.png" group-title="Malayalam" tile-color="#BDF256",Kairali We (576p)
 https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
-#EXTINF:-1 tvg-id="KairaliWe.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliWe.in.png" group-title="Malayalam",Kairali We (576p)
+#EXTINF:-1 tvg-id="KairaliWe.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/KairaliWe.in.png" group-title="Malayalam" tile-color="#BDF256",Kairali We (576p)
 https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="AmritaTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AmritaTV.in.png" group-title="Malayalam",Amrita TV (720p)
+#EXTINF:-1 tvg-id="AmritaTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AmritaTV.in.png" group-title="Malayalam" tile-color="#F29544",Amrita TV (720p)
 https://ddash74r36xqp.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="AmritaTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AmritaTV.in.png" group-title="Malayalam",Amrita TV (576p)
+#EXTINF:-1 tvg-id="AmritaTV.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AmritaTV.in.png" group-title="Malayalam" tile-color="#F29544",Amrita TV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/698/master.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDMalayalam.in.png" group-title="Malayalam",DD Malayalam (576p)
+#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDMalayalam.in.png" group-title="Malayalam" tile-color="#287EF2",DD Malayalam (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/680/master.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDMalayalam.in.png" group-title="Malayalam",DD Malayalam (504p)
+#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDMalayalam.in.png" group-title="Malayalam" tile-color="#287EF2",DD Malayalam (504p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
-#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket",Willow Sports (720p)
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket" tile-color="#F2212A",Willow Sports (720p)
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
-#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket",Willow Sports (1080p)
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/WillowSports.us.png" group-title="Cricket" tile-color="#F2212A",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-#EXTINF:-1 tvg-id="GaziTV.bd" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/GaziTV.bd.png" group-title="Cricket",Gazi TV (720p)
+#EXTINF:-1 tvg-id="GaziTV.bd" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/GaziTV.bd.png" group-title="Cricket" tile-color="#F23462",Gazi TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (720p)
+#EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket" tile-color="#5C8DFF",DD Sports (720p)
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket",DD Sports (576p)
+#EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DDSports.in.png" group-title="Cricket" tile-color="#5C8DFF",DD Sports (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/64/64_0.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic" tile-color="#F2C057",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic",Al Quran Al Kareem TV (720p)
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlQuranAlKareemTV.sa.png" group-title="Islamic" tile-color="#F2C057",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (720p)
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic" tile-color="#5C8DFF",Al Sunnah Al Nabawiyah TV (720p)
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic",Al Sunnah Al Nabawiyah TV (720p)
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/AlSunnahAlNabawiyahTV.sa.png" group-title="Islamic" tile-color="#5C8DFF",Al Sunnah Al Nabawiyah TV (720p)
 http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
-#EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeaceTVEnglish.ae.png" group-title="Islamic",Peace TV English (1080p)
+#EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/PeaceTVEnglish.ae.png" group-title="Islamic" tile-color="#6DB4F2",Peace TV English (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
-#EXTINF:-1 tvg-id="HudaTV.eg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HudaTV.eg.png" group-title="Islamic",Huda TV (720p)
+#EXTINF:-1 tvg-id="HudaTV.eg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/HudaTV.eg.png" group-title="Islamic" tile-color="#F2A427",Huda TV (720p)
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IqraaQuran.sa.png" group-title="Islamic",Iqraa Quran (1080p)
+#EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IqraaQuran.sa.png" group-title="Islamic" tile-color="#4CF284",Iqraa Quran (1080p)
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MadaniChannelEnglish.pk.png" group-title="Islamic",Madani Channel English (720p)
+#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MadaniChannelEnglish.pk.png" group-title="Islamic" tile-color="#1BF27A",Madani Channel English (720p)
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
-#EXTINF:-1 tvg-id="MakkahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MakkahTV.sa.png" group-title="Islamic",Makkah TV (576p)
+#EXTINF:-1 tvg-id="MakkahTV.sa" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MakkahTV.sa.png" group-title="Islamic" tile-color="#5C8DFF",Makkah TV (576p)
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8

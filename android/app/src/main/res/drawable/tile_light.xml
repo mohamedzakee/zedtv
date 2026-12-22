@@ -1,0 +1,5 @@
+<!-- White here; tinted with the channel's colour, as light rising from the foot of the tile. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="14dp" />
+    <gradient android:angle="90" android:startColor="#80FFFFFF" android:centerColor="#1FFFFFFF" android:endColor="#00FFFFFF" />
+</shape>
