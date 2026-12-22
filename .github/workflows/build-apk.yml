@@ -1,6 +1,7 @@
 name: Build Android TV app
 on:
   push:
+    branches: [main]   # only main publishes to the TV
     paths: ["android/**", ".github/workflows/build-apk.yml"]
   workflow_dispatch:
 permissions:
