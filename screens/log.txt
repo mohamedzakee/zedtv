@@ -1,0 +1,536 @@
+--------- beginning of main
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal: Playback error
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: MediaCodecVideoRenderer error, index=0, format=Format(1, null, null, video/avc, avc1.4D401E, 1057680, null, [640, 360, 29.97, ColorInfo(BT709, Limited range, SDR SMPTE 170M, false, 8bit Luma, 8bit Chroma)], [-1, -1]), format_supported=YES
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:640)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.video.MediaCodecVideoDecoderException: Decoder failed: OMX.google.h264.decoder
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.video.MediaCodecVideoRenderer.createDecoderException(MediaCodecVideoRenderer.java:1982)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.render(MediaCodecRenderer.java:893)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.video.MediaCodecVideoRenderer.render(MediaCodecVideoRenderer.java:1018)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.doSomeWork(ExoPlayerImplInternal.java:1136)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:561)
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:       ... 4 more
+12-22 13:15:12.895  2807  5857 E ExoPlayerImplInternal:   Caused by: android.media.MediaCodec$CodecException: Error 0x80001019
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal: Disable failed.
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:   java.lang.IllegalStateException
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.media.MediaCodec.native_flush(Native Method)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.media.MediaCodec.flush(MediaCodec.java:2350)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.AsynchronousMediaCodecAdapter.flush(AsynchronousMediaCodecAdapter.java:247)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.flushCodec(MediaCodecRenderer.java:960)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.flushOrReleaseCodec(MediaCodecRenderer.java:953)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.onDisabled(MediaCodecRenderer.java:780)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.video.MediaCodecVideoRenderer.onDisabled(MediaCodecVideoRenderer.java:794)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.BaseRenderer.disable(BaseRenderer.java:220)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.disableRenderer(ExoPlayerImplInternal.java:1846)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.resetInternal(ExoPlayerImplInternal.java:1566)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.stopInternal(ExoPlayerImplInternal.java:1523)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:686)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:15:12.896  2807  5857 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal: Reset failed.
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:   java.lang.IllegalStateException
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.media.MediaCodec.native_stop(Native Method)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.media.MediaCodec.stop(MediaCodec.java:2300)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.AsynchronousMediaCodecAdapter.release(AsynchronousMediaCodecAdapter.java:268)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.releaseCodec(MediaCodecRenderer.java:805)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.mediacodec.MediaCodecRenderer.onReset(MediaCodecRenderer.java:787)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.video.MediaCodecVideoRenderer.onReset(MediaCodecVideoRenderer.java:804)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.BaseRenderer.reset(BaseRenderer.java:227)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.resetInternal(ExoPlayerImplInternal.java:1576)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.stopInternal(ExoPlayerImplInternal.java:1523)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:686)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:15:12.898  2807  5857 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:15:48.007  2807  2807 I ZedTV   : Al Quran Al Kareem TV: [1080p 1649k avc1.640028 on]
+12-22 13:15:48.339  2807  2807 I ZedTV   : Al Quran Al Kareem TV: showing 1080p, speed 32735 kbps
+12-22 13:16:19.855  2807  2807 I ZedTV   : Sirippoli TV: showing 0p, speed 49203 kbps
+12-22 13:16:20.505  2807  2807 I ZedTV   : Sirippoli TV: [396p 1900k avc1.4d401f on, 360p 1300k avc1.4d401f on, 288p 700k avc1.4d401f on, 216p 500k avc1.4d401f on]
+12-22 13:16:20.776  2807  2807 I ZedTV   : Sirippoli TV: showing 396p, speed 49203 kbps
+12-22 13:16:27.909  2807  2807 I ZedTV   : Isai Aruvi: showing 0p, speed 68090 kbps
+12-22 13:16:28.213  2807  2807 I ZedTV   : Isai Aruvi: [396p 1900k avc1.4d401f on, 360p 1300k avc1.4d401f on, 288p 700k avc1.4d401f on, 216p 500k avc1.4d401f on]
+12-22 13:16:28.573  2807  2807 I ZedTV   : Isai Aruvi: showing 396p, speed 68090 kbps
+12-22 13:16:46.200  2807  2807 I ZedTV   : NHK World-Japan: showing 0p, speed 86396 kbps
+12-22 13:16:47.587  2807  2807 I ZedTV   : NHK World-Japan: [1080p 4540k avc1.4d4028 on, 360p 690k avc1.4d401e on]
+12-22 13:16:48.957  2807  2807 I ZedTV   : NHK World-Japan: showing 1080p, speed 86396 kbps
+12-22 13:17:23.934  8107  8107 I ZedTV   : NHK World-Japan: [1080p 4540k avc1.4d4028 on, 360p 690k avc1.4d401e on]
+12-22 13:17:25.244  8107  8107 I ZedTV   : NHK World-Japan: showing 1080p, speed 66481 kbps
+12-22 13:17:42.782  8107  8107 I ZedTV   : TED: showing 0p, speed 54506 kbps
+12-22 13:17:43.389  8107  8107 I ZedTV   : TED: [1080p 6501k avc1.640029 on, 540p 334k avc1.640029 on, 360p 1442k avc1.4d4029 on, 720p 4143k avc1.640029 on]
+12-22 13:17:44.412  8107  8107 I ZedTV   : TED: showing 540p, speed 54506 kbps
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:712)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.hls.playlist.HlsPlaylistTracker$PlaylistStuckException
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.playlist.DefaultHlsPlaylistTracker$MediaPlaylistBundle.processLoadedPlaylist(DefaultHlsPlaylistTracker.java:774)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.playlist.DefaultHlsPlaylistTracker$MediaPlaylistBundle.onLoadCompleted(DefaultHlsPlaylistTracker.java:619)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.playlist.DefaultHlsPlaylistTracker$MediaPlaylistBundle.onLoadCompleted(DefaultHlsPlaylistTracker.java:538)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.handleMessage(Loader.java:487)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:106)
+12-22 13:18:28.954  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:18:28.958  8107  8107 I ZedTV   : TED: showing 0p, speed 46309 kbps
+12-22 13:18:29.179  8107  8107 I ZedTV   : TED: [1080p 6501k avc1.640029 on, 540p 334k avc1.640029 on, 360p 1442k avc1.4d4029 on, 720p 4143k avc1.640029 on]
+12-22 13:18:30.432  8107  8107 I ZedTV   : TED: showing 540p, speed 46309 kbps
+12-22 13:18:55.694  8107  8107 I ZedTV   : Al Jazeera: showing 0p, speed 1626 kbps
+12-22 13:18:56.674  8107  8107 I ZedTV   : Al Jazeera: [1080p 6128k avc1.640028 on, 720p 3625k avc1.64001f on, 480p 2044k avc1.64001e on, 360p 1254k avc1.64001e on, 240p 793k avc1.640015 on]
+12-22 13:18:58.262  8107  8107 I ZedTV   : Al Jazeera: showing 240p, speed 1626 kbps
+12-22 13:19:23.890  8107  8107 I ZedTV   : BBC News: showing 0p, speed 1525 kbps
+12-22 13:19:24.494  8107  8107 I ZedTV   : BBC News: [396p 1012k avc1.77.30 on, 108p 142k avc1.66.21 on, 144p 216k avc1.66.21 on, 216p 399k avc1.66.21 on, 288p 565k avc1.66.30 on, 540p 1835k avc1.100.31 on, 540p 3116k avc1.100.31 on, 720p 5509k avc1.100.32 on]
+12-22 13:19:26.062  8107  8107 I ZedTV   : BBC News: showing 396p, speed 1525 kbps
+12-22 13:19:49.958  8107  8107 I ZedTV   : Cartoon Network: showing 0p, speed 1457 kbps
+12-22 13:19:50.740  8107  8107 I ZedTV   : Cartoon Network: [1080p 5070k avc1.640028 on]
+12-22 13:19:54.894  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1144 kbps, usually 1457
+12-22 13:19:57.929  8107  8107 I ZedTV   : Cartoon Network: LIGHTER at 1412 kbps, usually 1457
+12-22 13:20:05.294  8107  8107 I ZedTV   : Cartoon Network: showing 1080p, speed 1457 kbps
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:710)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.source.BehindLiveWindowException
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsChunkSource.getNextChunk(HlsChunkSource.java:477)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsSampleStreamWrapper.continueLoading(HlsSampleStreamWrapper.java:784)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes.continueLoading(CompositeSequenceableLoader.java:178)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader.continueLoading(CompositeSequenceableLoader.java:131)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsMediaPeriod.continueLoading(HlsMediaPeriod.java:409)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.MaskingMediaPeriod.continueLoading(MaskingMediaPeriod.java:229)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.MediaPeriodHolder.continueLoading(MediaPeriodHolder.java:236)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.maybeContinueLoading(ExoPlayerImplInternal.java:2583)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleContinueLoadingRequested(ExoPlayerImplInternal.java:2544)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:583)
+12-22 13:20:11.970  8107  8159 E ExoPlayerImplInternal:       ... 4 more
+12-22 13:20:11.973  8107  8107 I ZedTV   : Cartoon Network: showing 0p, speed 1466 kbps
+12-22 13:20:13.021  8107  8107 I ZedTV   : Cartoon Network: [1080p 6720k avc1.640028 on]
+12-22 13:20:17.010  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1042 kbps, usually 1466
+12-22 13:20:20.033  8107  8107 I ZedTV   : Cartoon Network: LIGHTER at 1368 kbps, usually 1466
+12-22 13:20:22.630  8107  8107 I ZedTV   : Cartoon Network: showing 1080p, speed 1466 kbps
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:710)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.source.BehindLiveWindowException
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsChunkSource.getNextChunk(HlsChunkSource.java:477)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsSampleStreamWrapper.continueLoading(HlsSampleStreamWrapper.java:784)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes.continueLoading(CompositeSequenceableLoader.java:178)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader.continueLoading(CompositeSequenceableLoader.java:131)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsMediaPeriod.continueLoading(HlsMediaPeriod.java:409)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.MaskingMediaPeriod.continueLoading(MaskingMediaPeriod.java:229)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.MediaPeriodHolder.continueLoading(MediaPeriodHolder.java:236)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.maybeContinueLoading(ExoPlayerImplInternal.java:2583)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleContinueLoadingRequested(ExoPlayerImplInternal.java:2544)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:583)
+12-22 13:20:32.689  8107  8159 E ExoPlayerImplInternal:       ... 4 more
+12-22 13:20:32.691  8107  8107 I ZedTV   : Cartoon Network: showing 0p, speed 1472 kbps
+12-22 13:20:33.764  8107  8107 I ZedTV   : Cartoon Network: [1080p 5890k avc1.640028 on]
+12-22 13:20:37.717  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1057 kbps, usually 1472
+12-22 13:20:40.723  8107  8107 I ZedTV   : Cartoon Network: LIGHTER at 1372 kbps, usually 1472
+12-22 13:20:44.083  8107  8107 I ZedTV   : Cartoon Network: showing 1080p, speed 1472 kbps
+12-22 13:20:53.177  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1451 kbps, usually 1472
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:710)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.source.BehindLiveWindowException
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsChunkSource.getNextChunk(HlsChunkSource.java:477)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsSampleStreamWrapper.continueLoading(HlsSampleStreamWrapper.java:784)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes.continueLoading(CompositeSequenceableLoader.java:178)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader.continueLoading(CompositeSequenceableLoader.java:131)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsMediaPeriod.continueLoading(HlsMediaPeriod.java:409)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.MaskingMediaPeriod.continueLoading(MaskingMediaPeriod.java:229)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.MediaPeriodHolder.continueLoading(MediaPeriodHolder.java:236)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.maybeContinueLoading(ExoPlayerImplInternal.java:2583)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleContinueLoadingRequested(ExoPlayerImplInternal.java:2544)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:583)
+12-22 13:20:55.822  8107  8159 E ExoPlayerImplInternal:       ... 4 more
+12-22 13:20:55.826  8107  8107 I ZedTV   : Cartoon Network: showing 0p, speed 1472 kbps
+12-22 13:20:56.923  8107  8107 I ZedTV   : Cartoon Network: [1080p 6610k avc1.640028 on]
+12-22 13:21:00.751  8107  8107 I ZedTV   : Cartoon Network: showing 1080p, speed 1472 kbps
+12-22 13:21:00.865  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1043 kbps, usually 1472
+12-22 13:21:09.430  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1418 kbps, usually 1472
+12-22 13:21:12.449  8107  8107 I ZedTV   : Cartoon Network: LIGHTER at 1413 kbps, usually 1472
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:710)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.exoplayer.source.BehindLiveWindowException
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsChunkSource.getNextChunk(HlsChunkSource.java:477)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsSampleStreamWrapper.continueLoading(HlsSampleStreamWrapper.java:784)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes.continueLoading(CompositeSequenceableLoader.java:178)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.CompositeSequenceableLoader.continueLoading(CompositeSequenceableLoader.java:131)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.hls.HlsMediaPeriod.continueLoading(HlsMediaPeriod.java:409)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.source.MaskingMediaPeriod.continueLoading(MaskingMediaPeriod.java:229)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.MediaPeriodHolder.continueLoading(MediaPeriodHolder.java:236)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.maybeContinueLoading(ExoPlayerImplInternal.java:2583)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleContinueLoadingRequested(ExoPlayerImplInternal.java:2544)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:583)
+12-22 13:21:21.343  8107  8159 E ExoPlayerImplInternal:       ... 4 more
+12-22 13:21:21.347  8107  8107 I ZedTV   : Cartoon Network: showing 0p, speed 1447 kbps
+12-22 13:21:22.423  8107  8107 I ZedTV   : Cartoon Network: [1080p 5820k avc1.640028 on]
+12-22 13:21:25.093  8107  8107 I ZedTV   : Cartoon Network: showing 1080p, speed 1447 kbps
+12-22 13:21:26.402  8107  8107 I ZedTV   : Cartoon Network: SAY_SLOW at 1051 kbps, usually 1447
+12-22 13:21:29.465  8107  8107 I ZedTV   : Al Jazeera: showing 0p, speed 1447 kbps
+12-22 13:21:29.941  8107  8107 I ZedTV   : Al Jazeera: [1080p 6128k avc1.640028 on, 720p 3625k avc1.64001f on, 480p 2044k avc1.64001e on, 360p 1254k avc1.64001e on, 240p 793k avc1.640015 on]
+12-22 13:21:33.598  8107  8107 I ZedTV   : Al Jazeera: showing 240p, speed 1447 kbps
+12-22 13:22:22.290  8107  8107 I ZedTV   : Al Jazeera: showing 1080p, speed 91429 kbps
+12-22 13:22:34.716  8107  8107 I ZedTV   : TED: showing 0p, speed 37848 kbps
+12-22 13:22:34.903  8107  8107 I ZedTV   : TED: [1080p 6501k avc1.640029 on, 540p 334k avc1.640029 on, 360p 1442k avc1.4d4029 on, 720p 4143k avc1.640029 on]
+12-22 13:22:36.021  8107  8107 I ZedTV   : TED: showing 540p, speed 37848 kbps
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$HttpDataSourceException: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:272)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.checkOpened(DataSourceInputStream.java:101)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.open(DataSourceInputStream.java:64)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.ParsingLoadable.load(ParsingLoadable.java:182)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:440)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:267)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       ... 8 more
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:594)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:573)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:110)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:435)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       ... 9 more
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectTunnel(RealConnection.kt:261)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:201)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: failed to connect to /10.0.2.2 (port 8899) from /:: (port 0) after 10000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:188)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at java.net.Socket.connect(Socket.java:621)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       ... 19 more
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:   Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.Linux.connect(Native Method)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:157)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connectErrno(IoBridge.java:219)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:180)
+12-22 13:23:18.386  8107  8159 E ExoPlayerImplInternal:       ... 27 more
+12-22 13:23:18.388  8107  8107 I ZedTV   : TED: showing 0p, speed 46344 kbps
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$HttpDataSourceException: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:272)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.checkOpened(DataSourceInputStream.java:101)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.open(DataSourceInputStream.java:64)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.ParsingLoadable.load(ParsingLoadable.java:182)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:   Caused by: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:440)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:267)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       ... 8 more
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:   Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:594)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:553)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:110)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:435)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       ... 9 more
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectTunnel(RealConnection.kt:261)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:201)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-22 13:23:21.450  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: failed to connect to /10.0.2.2 (port 8899) from /:: (port 0) after 10000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:188)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at java.net.Socket.connect(Socket.java:621)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       ... 19 more
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:   Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.Linux.connect(Native Method)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:157)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connectErrno(IoBridge.java:219)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:180)
+12-22 13:23:21.451  8107  8159 E ExoPlayerImplInternal:       ... 27 more
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$HttpDataSourceException: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:272)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.checkOpened(DataSourceInputStream.java:101)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.open(DataSourceInputStream.java:64)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.ParsingLoadable.load(ParsingLoadable.java:182)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:440)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:267)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       ... 8 more
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:594)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:573)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:110)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:435)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       ... 9 more
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectTunnel(RealConnection.kt:261)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:201)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: failed to connect to /10.0.2.2 (port 8899) from /:: (port 0) after 10000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:188)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at java.net.Socket.connect(Socket.java:621)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       ... 19 more
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:   Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.Linux.connect(Native Method)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:157)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connectErrno(IoBridge.java:219)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:180)
+12-22 13:23:29.539  8107  8159 E ExoPlayerImplInternal:       ... 27 more
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$HttpDataSourceException: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:272)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.checkOpened(DataSourceInputStream.java:101)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.open(DataSourceInputStream.java:64)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.ParsingLoadable.load(ParsingLoadable.java:182)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:440)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:267)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       ... 8 more
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:594)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:573)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:110)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:435)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       ... 9 more
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectTunnel(RealConnection.kt:261)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:201)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: failed to connect to /10.0.2.2 (port 8899) from /:: (port 0) after 10000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:188)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at java.net.Socket.connect(Socket.java:621)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       ... 19 more
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:   Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.Linux.connect(Native Method)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:157)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connectErrno(IoBridge.java:219)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:180)
+12-22 13:23:37.611  8107  8159 E ExoPlayerImplInternal:       ... 27 more
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal: Playback error
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   androidx.media3.exoplayer.ExoPlaybackException: Source error
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleIoException(ExoPlayerImplInternal.java:736)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.ExoPlayerImplInternal.handleMessage(ExoPlayerImplInternal.java:708)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at android.os.Handler.dispatchMessage(Handler.java:102)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loopOnce(Looper.java:201)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at android.os.Looper.loop(Looper.java:288)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at android.os.HandlerThread.run(HandlerThread.java:67)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: androidx.media3.datasource.HttpDataSource$HttpDataSourceException: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:272)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.StatsDataSource.open(StatsDataSource.java:86)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.checkOpened(DataSourceInputStream.java:101)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.DataSourceInputStream.open(DataSourceInputStream.java:64)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.ParsingLoadable.load(ParsingLoadable.java:182)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.exoplayer.upstream.Loader$LoadTask.run(Loader.java:421)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.lang.Thread.run(Thread.java:920)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: java.io.IOException: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:440)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.open(OkHttpDataSource.java:267)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       ... 8 more
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: java.util.concurrent.ExecutionException: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:594)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:573)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:110)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at androidx.media3.datasource.okhttp.OkHttpDataSource.executeCall(OkHttpDataSource.java:435)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       ... 9 more
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: Failed to connect to /10.0.2.2:8899
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectTunnel(RealConnection.kt:261)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:201)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       ... 3 more
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: java.net.ConnectException: failed to connect to /10.0.2.2 (port 8899) from /:: (port 0) after 10000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:188)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at java.net.Socket.connect(Socket.java:621)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       ... 19 more
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:   Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.Linux.connect(Native Method)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:157)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.ForwardingOs.connect(ForwardingOs.java:204)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connectErrno(IoBridge.java:219)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       at libcore.io.IoBridge.connect(IoBridge.java:180)
+12-22 13:23:45.669  8107  8159 E ExoPlayerImplInternal:       ... 27 more
+12-22 13:23:52.195  8107  8107 I ZedTV   : TED: [1080p 6501k avc1.640029 on, 540p 334k avc1.640029 on, 360p 1442k avc1.4d4029 on, 720p 4143k avc1.640029 on]
+12-22 13:23:53.355  8107  8107 I ZedTV   : TED: showing 540p, speed 46344 kbps

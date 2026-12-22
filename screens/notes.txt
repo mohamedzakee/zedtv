@@ -1,0 +1,10 @@
+== limit 0 kbps at 13:17:18
+== TED.us is 20
+== limit 1500 kbps at 13:18:01
+== AlJazeera.qa is 22
+== BBCNews.uk is 16
+== CartoonNetwork.us is 7
+== limit 500 kbps at 13:21:27
+== AlJazeera.qa is 22
+== limit 0 kbps at 13:22:04
+== TED.us is 20
