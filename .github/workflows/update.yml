@@ -4,6 +4,7 @@ on:
     - cron: "17 21 * * *"   # daily, 2:47 AM Sri Lanka time
   workflow_dispatch:
   push:
+    branches: [main]
     paths: ["scripts/build.py", "scripts/logos.py", "scripts/channels.json", ".github/workflows/update.yml"]
 permissions:
   contents: write

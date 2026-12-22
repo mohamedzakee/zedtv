@@ -4,6 +4,7 @@ on:
     - cron: "41 20 * * *"   # daily, 2:11 AM Sri Lanka time
   workflow_dispatch:
   push:
+    branches: [main]
     paths: ["scripts/epg.py", "scripts/channels.json", ".github/workflows/epg.yml"]
 permissions:
   contents: write
