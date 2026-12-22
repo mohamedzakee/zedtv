@@ -23,9 +23,9 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
 #EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SuperSimpleSongs.us.png" group-title="Kids (English)" tile-color="#3FB9F2",Super Simple Songs (1080p)
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#F21887",Moonbug Kids (720p)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#926DF2",Moonbug Kids (720p)
 https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#F21887",Moonbug Kids (576p)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MoonbugKids.uk.png" group-title="Kids (English)" tile-color="#926DF2",Moonbug Kids (576p)
 https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/MrBeanAnimated.uk.png" group-title="Kids (English)" tile-color="#F21F28",Mr Bean Animated (1080p)
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
@@ -68,8 +68,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NHKWorldJapan.jp.png" group-title="English News" tile-color="#F21D30",NHK World-Japan (1080p)
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News" tile-color="#F2181F",CNA International (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=112
 #EXTINF:-1 tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CNAInternational.sg.png" group-title="English News" tile-color="#F2181F",CNA International (576p)
 https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 #EXTINF:-1 tvg-id="TVDerana.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TVDerana.lk.png" group-title="Sri Lanka" tile-color="#F22C33",TV Derana (576p)
@@ -92,7 +90,7 @@ https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 #EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/SiyathaTV.lk.png" group-title="Sri Lanka" tile-color="#333BF2",Siyatha TV (576p)
 https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
-#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil" tile-color="#2B9DF2",IBC Tamil (1080p)
+#EXTINF:-1 tvg-id="IBCTamil.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/IBCTamil.uk.png" group-title="Sri Lankan Tamil" tile-color="#F24545",IBC Tamil (1080p)
 https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/StarVijay.in.png" group-title="Tamil" tile-color="#F24B27",Star Vijay (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
