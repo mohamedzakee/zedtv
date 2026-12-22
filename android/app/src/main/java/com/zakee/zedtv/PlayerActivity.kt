@@ -18,6 +18,7 @@ import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.Tracks
 import androidx.media3.common.VideoSize
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.DefaultLoadControl
@@ -168,6 +169,16 @@ class PlayerActivity : AppCompatActivity() {
                 override fun onVideoSizeChanged(size: VideoSize) {
                     Log.i("ZedTV", "${channels.getOrNull(index)?.name}: showing ${size.height}p, speed ${Net.kbps} kbps")
                     showSub()
+                }
+
+                override fun onTracksChanged(tracks: Tracks) {
+                    val pictures = tracks.groups.filter { it.type == C.TRACK_TYPE_VIDEO }.flatMap { g ->
+                        (0 until g.length).map { i ->
+                            val f = g.getTrackFormat(i)
+                            "${f.height}p ${f.bitrate / 1000}k ${f.codecs}${if (g.isTrackSelected(i)) " on" else ""}${if (g.isTrackSupported(i)) "" else " unsupported"}"
+                        }
+                    }
+                    if (pictures.isNotEmpty()) Log.i("ZedTV", "${channels.getOrNull(index)?.name}: $pictures")
                 }
 
                 override fun onPlayerError(error: PlaybackException) {
