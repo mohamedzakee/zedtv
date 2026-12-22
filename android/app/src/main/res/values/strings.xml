@@ -9,7 +9,7 @@
     <string name="group_live_quality">%1$s, live now, %2$dp</string>
     <string name="slow">Your internet is slow. Switching to a lighter picture.</string>
     <string name="slow_wait">Your internet is slow. Loading the picture.</string>
-    <string name="slow_one_quality">Your internet is slow, and this channel only comes in one quality. It may pause to load.</string>
+    <string name="slow_one_quality">Your internet is slow, and this channel only comes in one quality.\nIt may pause to load.</string>
     <string name="too_slow">Your internet is too slow for this channel right now.\nStill trying. Press ▲ or ▼ for another channel.</string>
     <string name="no_internet">The internet connection dropped.\nThe channel will start again when it\'s back.</string>
     <string name="quality_title">Picture quality</string>

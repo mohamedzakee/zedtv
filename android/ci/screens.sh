@@ -46,7 +46,7 @@ sleep 25; shot 22-ted-slowed; sleep 25; key DPAD_CENTER; sleep 1; shot 23-ted-sl
 tune AlJazeera.qa; sleep 3; shot 24-slow-new-channel; sleep 14; key DPAD_CENTER; sleep 1; shot 25-slow-new-channel-later
 key DPAD_RIGHT; sleep 1; shot 26-quality-slow; key BACK
 tune BBCNews.uk; sleep 20; key DPAD_CENTER; sleep 1; shot 26b-slow-bbc
-tune CartoonNetwork.us; sleep 4; shot 27-slow-heavy; sleep 25; shot 28-slow-heavy-later; sleep 30; shot 29-slow-heavy-much-later
+tune CartoonNetwork.us; sleep 4; shot 27-slow-heavy; sleep 25; shot 28-slow-heavy-later; sleep 60; shot 29-slow-heavy-much-later
 limit 500; tune AlJazeera.qa; sleep 30; key DPAD_CENTER; sleep 1; shot 29b-very-slow
 limit 0; sleep 25; key DPAD_CENTER; sleep 1; shot 30-fast-again
 tune TED.us; sleep 8; adb shell cmd connectivity airplane-mode enable; sleep 60; shot 31-no-internet

@@ -257,6 +257,9 @@ class PlayerActivity : AppCompatActivity() {
             wasPlaying && reconnects++ < 1 -> Unit
             !wasPlaying && !forceHls && !s.url.contains(".m3u8", ignoreCase = true) -> forceHls = true
             nextStream(s) -> showTuning(ch, getString(R.string.trying_backup))
+            // A live channel that needs more than the connection gives falls so far behind that its
+            // server drops us. That is still slowness, not a broken channel.
+            Net.kbps in 1 until s.lowKbps -> { keepTryingSlowly(ch); return }
             else -> { findOutWhy(ch, reason); return }
         }
         startStream()
@@ -377,10 +380,15 @@ class PlayerActivity : AppCompatActivity() {
         slowNote.visibility = View.GONE
         if (streamIndex + 1 < streams.size) streamIndex++ else streamIndex = 0
         if (streams[streamIndex].url in failed) streamIndex = streams.indexOf(s)
+        keepTryingSlowly(ch)
+    }
+
+    private fun keepTryingSlowly(ch: Channel) {
+        val asked = visit
         tooSlow = true
         forceLow = true
         showTuning(ch, getString(R.string.too_slow))
-        startStream()
+        handler.postDelayed({ if (asked == visit) startStream() }, 1_500)
     }
 
     // ---- what's on screen ----------------------------------------------------------------
