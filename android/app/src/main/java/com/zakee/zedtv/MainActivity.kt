@@ -6,6 +6,7 @@ import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.view.KeyEvent
 import android.view.View
+import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.viewModels
@@ -84,7 +85,7 @@ class MainActivity : AppCompatActivity() {
         }
         rows.itemAnimator = null
         // Empty space after the last row (as part of the content, so nothing needs to draw outside the list).
-        val bottomSpace = (80 * resources.displayMetrics.density).toInt()
+        val bottomSpace = (100 * resources.displayMetrics.density).toInt()
         rows.addItemDecoration(object : RecyclerView.ItemDecoration() {
             override fun getItemOffsets(out: android.graphics.Rect, v: View, parent: RecyclerView, state: RecyclerView.State) {
                 if (parent.getChildAdapterPosition(v) == state.itemCount - 1) out.bottom = bottomSpace
@@ -211,12 +212,17 @@ class MainActivity : AppCompatActivity() {
                     KeyEvent.KEYCODE_DPAD_UP, KeyEvent.KEYCODE_DPAD_DOWN -> {
                         val target = rowVh.bindingAdapterPosition + if (event.keyCode == KeyEvent.KEYCODE_DPAD_DOWN) 1 else -1
                         if (target in 0 until (rows.adapter?.itemCount ?: 0)) moveToRow(target, centerX(focused))
+                        else if (target < 0 && updateBtn.visibility == View.VISIBLE) updateBtn.requestFocus()
                         return true
                     }
                     KeyEvent.KEYCODE_DPAD_LEFT -> if (cardPos == 0) return true
                     KeyEvent.KEYCODE_DPAD_RIGHT -> if (cardPos == (inner.adapter?.itemCount ?: 0) - 1) return true
                 }
             }
+        }
+        if (event.action == KeyEvent.ACTION_DOWN && event.keyCode == KeyEvent.KEYCODE_DPAD_DOWN && updateBtn.isFocused) {
+            moveToRow(0, 0)
+            return true
         }
         return super.dispatchKeyEvent(event)
     }
@@ -316,6 +322,7 @@ class MainActivity : AppCompatActivity() {
             setBackgroundResource(R.drawable.button_flat)
             setTextColor(ContextCompat.getColorStateList(this@MainActivity, R.color.button_text))
             setPadding(pad, 0, pad, 0)
+            (layoutParams as? ViewGroup.MarginLayoutParams)?.let { it.topMargin = pad; it.bottomMargin = pad; layoutParams = it }
         }
         d.getButton(AlertDialog.BUTTON_POSITIVE)?.requestFocus()
     }

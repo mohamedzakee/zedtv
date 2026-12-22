@@ -11,6 +11,7 @@ adb install -r "$1"
 adb shell am start -W -n $PKG/.MainActivity
 sleep 8;  shot 01-home-early
 sleep 22; shot 02-home
+key DPAD_UP; sleep 1; shot 02b-update-button; key DPAD_DOWN
 key DPAD_RIGHT DPAD_RIGHT; sleep 9; shot 03-home-moved
 key DPAD_DOWN; sleep 9; shot 04-second-row
 key DPAD_DOWN DPAD_DOWN; sleep 9; shot 05-row-sri-lanka

@@ -47,16 +47,16 @@
                 android:fontFamily="@font/bigshoulders_black"
                 android:textColor="@color/text" android:textSize="30sp" />
 
-            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
-
             <TextView
                 android:id="@+id/updateBtn"
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginEnd="20dp" android:background="@drawable/button_flat"
+                android:layout_marginStart="24dp" android:background="@drawable/button_flat"
                 android:clickable="true" android:focusable="true" android:paddingStart="16dp"
                 android:paddingTop="6dp" android:paddingEnd="16dp" android:paddingBottom="6dp"
                 android:text="@string/update_available" android:textColor="@color/button_text"
                 android:textSize="14sp" android:textStyle="bold" android:visibility="gone" />
+
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
 
             <TextClock
                 style="@style/Number"
