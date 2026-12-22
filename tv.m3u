@@ -2,8 +2,10 @@
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/CartoonNetworkAsia.sg.png" group-title="Kids (English)",Cartoon Network Asia (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/Nickelodeon.us.png" group-title="Kids (English)",Nickelodeon (1080p)
-http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyChannel.us.png" group-title="Kids (English)",Disney Channel (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DisneyJunior.us.png" group-title="Kids (English)",Disney Junior (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)",Nick Jr. (720p)
 http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/NickJr.us.png" group-title="Kids (English)",Nick Jr. (1080p)
@@ -44,6 +46,8 @@ http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/BBCEarth.uk.png" group-title="Learn English",BBC Earth Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbce_hun/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/DiscoveryScience.in.png" group-title="Learn English",Discovery Science (1080p)
+http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1 tvg-id="TED.us" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/TED.us.png" group-title="Learn English",TED (1080p)
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/EnglishClubTV.uk.png" group-title="Learn English",English Club TV
