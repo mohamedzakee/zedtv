@@ -29,7 +29,7 @@
         android:layout_width="match_parent" android:layout_height="match_parent"
         android:background="@drawable/scrim" />
     <View
-        android:layout_width="620dp" android:layout_height="280dp"
+        android:layout_width="660dp" android:layout_height="match_parent"
         android:background="@drawable/hero_shade" />
 
     <LinearLayout
@@ -69,13 +69,13 @@
         <!-- What you are on: the number set large, like a TV tuner, and what is playing -->
         <LinearLayout
             android:layout_width="match_parent" android:layout_height="198dp"
-            android:orientation="horizontal" android:paddingStart="48dp" android:paddingTop="22dp">
+            android:orientation="horizontal" android:paddingStart="48dp" android:paddingTop="24dp">
 
             <TextView
                 android:id="@+id/heroNumber" style="@style/Number.Tuner"
                 android:layout_width="138dp" android:layout_height="wrap_content"
                 android:maxLines="1" android:shadowColor="#66000000" android:shadowDy="2"
-                android:shadowRadius="14" android:textSize="138sp" />
+                android:shadowRadius="14" android:textSize="124sp" />
 
             <LinearLayout
                 android:layout_width="440dp" android:layout_height="wrap_content"

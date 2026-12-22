@@ -68,6 +68,7 @@ class AmbientView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? =
 /** Shows its content melting into the background on the left and bottom instead of ending in an edge. */
 class MeltFrame @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = null) : FrameLayout(ctx, attrs) {
     private val side = Paint().apply { xfermode = PorterDuffXfermode(PorterDuff.Mode.DST_IN) }
+    private val top = Paint().apply { xfermode = PorterDuffXfermode(PorterDuff.Mode.DST_IN) }
     private val base = Paint().apply { xfermode = PorterDuffXfermode(PorterDuff.Mode.DST_IN) }
 
     init {
@@ -79,6 +80,7 @@ class MeltFrame @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = n
         fun k(a: Float) = Color.argb((255 * a).toInt(), 0, 0, 0)
         side.shader = LinearGradient(0f, 0f, w * 0.55f, 0f,
             intArrayOf(k(0f), k(0.12f), k(0.55f), k(1f)), floatArrayOf(0f, 0.3f, 0.65f, 1f), Shader.TileMode.CLAMP)
+        top.shader = LinearGradient(0f, 0f, 0f, h * 0.3f, k(0.3f), k(1f), Shader.TileMode.CLAMP) // calm ground for the clock
         base.shader = LinearGradient(0f, h * 0.42f, 0f, h.toFloat(),
             intArrayOf(k(1f), k(0.6f), k(0.15f), k(0f)), floatArrayOf(0f, 0.4f, 0.75f, 1f), Shader.TileMode.CLAMP)
     }
@@ -86,6 +88,7 @@ class MeltFrame @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = n
     override fun dispatchDraw(canvas: Canvas) {
         super.dispatchDraw(canvas)
         canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), side)
+        canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), top)
         canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), base)
     }
 }

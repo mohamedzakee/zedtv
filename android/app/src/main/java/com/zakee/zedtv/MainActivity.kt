@@ -12,6 +12,7 @@ import androidx.activity.viewModels
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
+import androidx.core.content.res.ResourcesCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
@@ -283,20 +284,39 @@ class MainActivity : AppCompatActivity() {
             appendLine("Recent playback problems:")
             append(failures)
         }
-        AlertDialog.Builder(this, R.style.ZedDialog).setTitle(R.string.info).setMessage(msg)
-            .setPositiveButton(android.R.string.ok, null)
-            .setNeutralButton(if (Prefs.livePreview(this)) R.string.preview_off else R.string.preview_on) { _, _ ->
-                Prefs.setLivePreview(this, !Prefs.livePreview(this))
-                focused?.let { showPreview(it) }
-            }
-            .show()
+        dialog(
+            AlertDialog.Builder(this, R.style.ZedDialog).setTitle(R.string.info).setMessage(msg)
+                .setPositiveButton(R.string.close, null)
+                .setNeutralButton(if (Prefs.livePreview(this)) R.string.preview_off else R.string.preview_on) { _, _ ->
+                    Prefs.setLivePreview(this, !Prefs.livePreview(this))
+                    focused?.let { showPreview(it) }
+                }
+        )
     }
 
     private fun showCrash(log: String) {
-        AlertDialog.Builder(this, R.style.ZedDialog).setTitle(R.string.crashed)
-            .setMessage(log.take(1500))
-            .setPositiveButton(android.R.string.ok) { _, _ -> Repo.clearCrashLog(this) }
-            .setOnDismissListener { Repo.clearCrashLog(this) }
-            .show()
+        dialog(
+            AlertDialog.Builder(this, R.style.ZedDialog).setTitle(R.string.crashed).setMessage(log.take(1500))
+                .setPositiveButton(R.string.close, null)
+                .setOnDismissListener { Repo.clearCrashLog(this) }
+        )
+    }
+
+    /** The app's own type, and buttons that clearly show which one the remote is on. */
+    private fun dialog(b: AlertDialog.Builder) {
+        val d = b.show()
+        val pad = (16 * resources.displayMetrics.density).toInt()
+        val regular = ResourcesCompat.getFont(this, R.font.atkinson_regular)
+        val bold = ResourcesCompat.getFont(this, R.font.atkinson_bold)
+        d.findViewById<TextView>(androidx.appcompat.R.id.alertTitle)?.typeface = bold
+        d.findViewById<TextView>(android.R.id.message)?.apply { typeface = regular; textSize = 15f }
+        for (which in listOf(AlertDialog.BUTTON_POSITIVE, AlertDialog.BUTTON_NEUTRAL)) d.getButton(which)?.apply {
+            isAllCaps = false
+            typeface = bold
+            setBackgroundResource(R.drawable.button_flat)
+            setTextColor(ContextCompat.getColorStateList(this@MainActivity, R.color.button_text))
+            setPadding(pad, 0, pad, 0)
+        }
+        d.getButton(AlertDialog.BUTTON_POSITIVE)?.requestFocus()
     }
 }

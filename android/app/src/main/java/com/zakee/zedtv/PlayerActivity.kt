@@ -122,7 +122,7 @@ class PlayerActivity : AppCompatActivity() {
                     if (error.errorCode == PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW) {
                         p.seekToDefaultPosition(); p.prepare(); return
                     }
-                    fail(error.errorCodeName)
+                    fail(error.errorCodeName.removePrefix("ERROR_CODE_").replace('_', ' ').lowercase())
                 }
             })
         }

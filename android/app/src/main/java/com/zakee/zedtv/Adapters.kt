@@ -1,6 +1,5 @@
 package com.zakee.zedtv
 
-import android.graphics.Typeface
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -9,6 +8,7 @@ import android.view.animation.OvershootInterpolator
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.content.ContextCompat
+import androidx.core.content.res.ResourcesCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
@@ -22,7 +22,7 @@ fun TextView.showNow(ch: Channel, dead: Boolean) {
     val now = Repo.guide.nowNext(ch.id).first
     text = when {
         dead -> context.getString(R.string.offline)
-        now != null -> now.title
+        now != null && !now.title.equals(ch.name, ignoreCase = true) -> now.title
         else -> ""
     }
     visibility = if (text.isNullOrEmpty()) View.GONE else View.VISIBLE
@@ -144,7 +144,7 @@ class ChannelAdapter(
         }
         holder.number.setTextColor(ContextCompat.getColor(ctx, if (has) R.color.turmeric else R.color.text_faint))
         holder.name.setTextColor(ContextCompat.getColor(ctx, if (has) R.color.text else R.color.text_dim))
-        holder.name.setTypeface(null, if (has) Typeface.BOLD else Typeface.NORMAL)
+        holder.name.typeface = ResourcesCompat.getFont(ctx, if (has) R.font.atkinson_bold else R.font.atkinson_regular)
     }
 }
 
