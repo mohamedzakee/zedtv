@@ -7,9 +7,8 @@ import csv, io, json, os, re, urllib.request
 LOGO_BASE = "https://raw.githubusercontent.com/mohamedzakee/zedtv/main/logos/"
 UA = "ZedTV/1.0 (https://github.com/mohamedzakee/zedtv)"
 W, H, PAD = 480, 270, 20
-VERSION = 4  # bump to re-process every logo after changing normalise()
-INK = (15, 42, 46, 255)
-SAND = (234, 223, 200)
+VERSION = 5  # bump to re-process every logo after changing normalise()
+DEFAULT_COLOUR = "#5C8DFF"
 
 
 def score(r, feed):
@@ -51,51 +50,100 @@ def fetch(url):
         return r.read(8_000_000)
 
 
+def lum(rgb):
+    return rgb[..., 0] * 0.299 + rgb[..., 1] * 0.587 + rgb[..., 2] * 0.114
+
+
+def polish(im):
+    """Make a cropped RGBA logo read well on ZED.TV's see-through tiles over a dark background."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
+    if im.getchannel("A").getextrema()[0] >= 250:
+        # A solid picture (often a white box): soften its corners so it sits in the tile like a badge.
+        k = 4
+        mask = Image.new("L", (im.width * k, im.height * k), 0)
+        ImageDraw.Draw(mask).rounded_rectangle(
+            (0, 0, im.width * k - 1, im.height * k - 1), int(min(im.size) * k * 0.13), fill=255)
+        im = im.copy()
+        im.putalpha(mask.resize(im.size, Image.LANCZOS))
+        return im
+    px = np.asarray(im).astype("float32")
+    rgb, alpha = px[..., :3], px[..., 3]
+    y, peak, seen = lum(rgb), rgb.max(-1), alpha > 128
+    n = max(1, int(seen.sum()))
+    # How far each pixel is "too dark for a dark background": near-black, or a deep blue or purple.
+    # Judged by the brightest channel, so a strong red never counts.
+    deep = np.where(rgb[..., 2] >= rgb[..., 0], np.clip((100 - y) / 20, 0, 1), 0)
+    t = np.maximum(np.clip((125 - peak) / 25, 0, 1), deep)
+    dark, pale = seen & (t > 0.7), seen & (y > 185)
+    solid = Image.fromarray((dark * 255).astype("uint8")).filter(ImageFilter.MinFilter(17))
+    plate = (np.asarray(solid) > 0).sum() > 0.05 * n   # pale lettering on a dark badge already reads well
+    if dark.sum() > 0.06 * n and (pale.sum() < 0.03 * n or (pale.sum() < 0.12 * n and not plate)):
+        # Black or navy lettering would vanish: turn just that part pale, keeping a hint of its own
+        # hue. Coloured parts are left alone.
+        t = t[..., None]
+        hue = rgb - y[..., None]
+        light = np.clip(238 + hue * 0.35, 0, 255)
+        px[..., :3] = rgb * (1 - t) + light * t
+        im = Image.fromarray(px.astype("uint8"), "RGBA")
+    return im
+
+
+def colour(im):
+    """The channel's own colour (for its light in the app), as #RRGGBB."""
+    import colorsys
+    import numpy as np
+    px = np.asarray(im.resize((72, 40))).reshape(-1, 4).astype("float32") / 255
+    px = px[px[:, 3] > 0.5][:, :3]
+    if not len(px):
+        return DEFAULT_COLOUR
+    hsv = np.array([colorsys.rgb_to_hsv(*p) for p in px])
+    weight = hsv[:, 1] ** 1.5 * hsv[:, 2]
+    if weight.sum() < 0.03 * len(px):
+        return DEFAULT_COLOUR  # black-and-white logo: no colour of its own
+    bins = (hsv[:, 0] * 24).astype(int) % 24
+    score = np.bincount(bins, weights=weight, minlength=24)
+    score = score + 0.5 * (np.roll(score, 1) + np.roll(score, -1))
+    top = int(score.argmax())
+    near = np.minimum((bins - top) % 24, (top - bins) % 24) <= 1
+    ang = hsv[near, 0] * 2 * np.pi
+    w = weight[near]
+    h = (np.arctan2((np.sin(ang) * w).sum(), (np.cos(ang) * w).sum()) / (2 * np.pi)) % 1
+    s = float(np.clip((hsv[near, 1] * w).sum() / w.sum(), 0.55, 0.9))
+    r, g, b = colorsys.hsv_to_rgb(h, s, 0.95)
+    return "#%02X%02X%02X" % (round(r * 255), round(g * 255), round(b * 255))
+
+
 def normalise(data):
     from PIL import Image
     im = Image.open(io.BytesIO(data))
     im.load()
     im = im.convert("RGBA")
-    transparent = im.getchannel("A").getextrema()[0] < 250
     box = im.getchannel("A").getbbox()
     if not box:
         raise ValueError("empty image")
     im = im.crop(box)
     if im.width < 40 or im.height < 20:
         raise ValueError("too small")
-    # A white logo on a transparent ground vanishes on the light tile: give it a dark plate.
-    # Logos sit on a sand tile. Logos whose parts would vanish on sand (white text, light grey)
-    # get a dark ink plate instead: pick whichever ground leaves fewer low-contrast pixels.
-    light = False
-    if transparent:
-        def lum(r, g, b):
-            return 0.299 * r + 0.587 * g + 0.114 * b
-        px = list(im.resize((96, 96)).getdata())
-        def lost(bg):
-            n = 0.0
-            for r, g, b, a in px:
-                if a < 40:
-                    continue
-                t = a / 255
-                seen = (r * t + bg[0] * (1 - t), g * t + bg[1] * (1 - t), b * t + bg[2] * (1 - t))
-                dist = sum((x - y) ** 2 for x, y in zip(seen, bg)) ** 0.5
-                n += t if dist < 75 else 0
-            return n
-        total = sum(a / 255 for *_, a in px if a >= 40) or 1
-        on_sand, on_ink = lost(SAND), lost(INK[:3])
-        light = False  # tiles are see-through glass again, so logos stay transparent
-    canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    if light:
-        plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        from PIL import ImageDraw
-        ImageDraw.Draw(plate).rounded_rectangle((0, 0, W - 1, H - 1), 28, fill=INK)
-        canvas = plate
     s = min((W - 2 * PAD) / im.width, (H - 2 * PAD) / im.height)
     im = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
+    im = polish(im)
+    canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     canvas.alpha_composite(im, ((W - im.width) // 2, (H - im.height) // 2))
     buf = io.BytesIO()
     canvas.save(buf, "PNG", optimize=True)
     return buf.getvalue()
+
+
+def colours(folder, wanted):
+    """{channel id: #RRGGBB} from the stored logos."""
+    from PIL import Image
+    out = {}
+    for cid in wanted:
+        path = os.path.join(folder, file_name(cid))
+        if os.path.exists(path):
+            out[cid] = colour(Image.open(path).convert("RGBA"))
+    return out
 
 
 def file_name(cid):

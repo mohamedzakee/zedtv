@@ -1,0 +1,4 @@
+<!-- Keeps the channel's name readable where the live picture reaches behind it. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="0" android:startColor="#730A1128" android:centerColor="#400A1128" android:endColor="#000A1128" />
+</shape>

@@ -6,14 +6,16 @@ import android.view.KeyEvent
 import android.view.View
 import android.widget.TextView
 
-/** Type a channel number on the remote; it jumps after a short pause (like a normal TV). */
-class NumberEntry(private val display: TextView, private val onNumber: (Int) -> Unit) {
+/** Type a channel number on the remote: shows where it leads, then jumps after a short pause. */
+class NumberEntry(private val box: View, private val onNumber: (Int) -> Unit) {
+    private val digitsView: TextView = box.findViewById(R.id.entryDigits)
+    private val nameView: TextView = box.findViewById(R.id.entryName)
     private val handler = Handler(Looper.getMainLooper())
     private var digits = ""
     private val commit = Runnable {
-        display.visibility = View.GONE
-        digits.toIntOrNull()?.let(onNumber)
-        digits = ""
+        val n = digits.toIntOrNull()
+        cancel()
+        n?.let(onNumber)
     }
 
     fun handle(keyCode: Int): Boolean {
@@ -24,12 +26,18 @@ class NumberEntry(private val display: TextView, private val onNumber: (Int) -> 
         }
         if (digits.length >= 3) digits = ""
         digits += d
-        display.text = digits
-        display.visibility = View.VISIBLE
+        digitsView.text = digits
+        val ch = Repo.byNumber(digits.toInt())
+        nameView.text = ch?.name ?: box.context.getString(R.string.no_channel)
+        box.visibility = View.VISIBLE
         handler.removeCallbacks(commit)
         handler.postDelayed(commit, 1500)
         return true
     }
 
-    fun cancel() = handler.removeCallbacks(commit)
+    fun cancel() {
+        handler.removeCallbacks(commit)
+        digits = ""
+        box.visibility = View.GONE
+    }
 }

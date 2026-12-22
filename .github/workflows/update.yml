@@ -17,7 +17,7 @@ jobs:
           git clone -q --depth 1 https://github.com/iptv-org/iptv.git /tmp/src/list
           git clone -q --depth 1 https://github.com/iptv-org/database.git /tmp/src/database
       - name: Image tools
-        run: pip install --quiet pillow
+        run: pip install --quiet pillow numpy
       - name: Build and test streams
         run: python3 scripts/build.py /tmp/src tv.m3u
       - name: Commit if changed

@@ -1,3 +1,4 @@
+<!-- Settles the lower half so channel names read easily; the top keeps the full colour. -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <gradient android:angle="90" android:startColor="#E606081A" android:centerColor="#8006081A" android:endColor="#3306081A" />
+    <gradient android:angle="90" android:startColor="#B30A1128" android:centerColor="#590A1128" android:endColor="#000A1128" />
 </shape>

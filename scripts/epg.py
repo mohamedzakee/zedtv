@@ -3,7 +3,7 @@
 prepare <epg_repo> <out.xml>   pick one guide source per channel from the EPG grabber repo
 convert <guide.xml> <out.json> turn XMLTV into a small now/next file for the app
 """
-import glob, json, os, re, sys, time
+import glob, html, json, os, re, sys, time
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
@@ -39,6 +39,19 @@ def ts(s):
     return int(datetime.strptime(s.strip(), "%Y%m%d%H%M%S %z").timestamp())
 
 
+# Guide sources fill gaps with "no listing" titles, in whatever language they speak.
+PLACEHOLDER = re.compile(
+    r"guide is not available|no information|to be announced|not? (programme|program|guide)|guide tv n|"
+    r"n.es[pt]? pas disponible|non disponible|no disponible|nicht verf|^(programme|program|sports programme|tba|n/?a|cricket filler|filler)$", re.I)
+
+
+def tidy(title):
+    title = html.unescape(html.unescape(title))
+    title = re.sub(r"\s*[┊|]\s*\d+$", "", title)               # "Life around kids ┊ 79"
+    title = re.sub(r"\s+(Ep|Episode|S\d+\s*E)\s*\.?\d+$", "", title)  # "We Bare Bears Ep52"
+    return re.sub(r"\s+", " ", title).strip(" -")
+
+
 def convert(guide, out):
     now = time.time()
     progs = {}
@@ -49,10 +62,10 @@ def convert(guide, out):
             continue
         if stop < now - 3600 or start > now + 36 * 3600:
             continue
-        title = (p.findtext("title") or "").strip()
-        if title and not re.search(r"guide is not available|no information|to be announced", title, re.I):
+        title = tidy(p.findtext("title") or "")
+        if title and not PLACEHOLDER.search(title):
             cid = p.get("channel", "").split("@")[0]
-            progs.setdefault(cid, []).append([start, stop, re.sub(r"\s+", " ", title)[:80]])
+            progs.setdefault(cid, []).append([start, stop, title[:80]])
     for v in progs.values():
         v.sort()
     json.dump({"generated": int(now), "channels": progs}, open(out, "w", encoding="utf-8"),

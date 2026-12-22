@@ -19,9 +19,10 @@ key DPAD_CENTER; sleep 2; shot 07-player-tuning
 sleep 9; key DPAD_CENTER; sleep 1; shot 08-player-info
 sleep 7; shot 09-player-clean
 key DPAD_LEFT; sleep 2; shot 10-player-list
-key DPAD_RIGHT; sleep 1; key 4 7; sleep 4; shot 11-player-number
-sleep 6; key BACK; sleep 3; shot 12-home-return
-key MENU; sleep 2; shot 13-info
+key DPAD_RIGHT; sleep 1; key KEYCODE_4 KEYCODE_7; shot 11-player-number; sleep 5; shot 12-player-switched
+sleep 4; key KEYCODE_2 KEYCODE_5; sleep 24; shot 12b-player-not-working
+key BACK; sleep 3; shot 13-home-return
+key MENU; sleep 2; shot 14-info
 adb logcat -d -s AndroidRuntime:E ExoPlayerImplInternal:E ZedTV:V > $OUT/log.txt || true
 adb shell dumpsys gfxinfo $PKG | head -40 > $OUT/gfx.txt || true
 exit 0

@@ -9,118 +9,126 @@
         android:layout_width="match_parent" android:layout_height="match_parent"
         android:focusable="false" app:show_buffering="always" app:use_controller="false" />
 
-    <View
-        android:id="@+id/scrim"
-        android:layout_width="match_parent" android:layout_height="260dp"
-        android:layout_gravity="bottom" android:background="@drawable/player_scrim" />
+    <!-- Between channels: the next channel's logo in its own light, instead of a black screen -->
+    <FrameLayout
+        android:id="@+id/tuning"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_mesh">
+        <com.zakee.zedtv.AmbientView
+            android:id="@+id/tuningLight"
+            android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="84dp" android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <ImageView
+                android:id="@+id/tuningLogo"
+                android:layout_width="320dp" android:layout_height="180dp"
+                android:contentDescription="@null" android:scaleType="fitCenter" />
+            <ProgressBar
+                android:id="@+id/tuningSpinner"
+                android:layout_width="30dp" android:layout_height="30dp"
+                android:layout_marginTop="18dp" android:indeterminateTint="@color/turmeric" />
+            <TextView
+                android:id="@+id/message"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:gravity="center" android:maxWidth="640dp"
+                android:textColor="@color/text" android:textSize="18sp" />
+        </LinearLayout>
+    </FrameLayout>
 
-    <!-- Info bar: tuner number, logo, name, what's on -->
+    <!-- What you are watching: same arrangement as the home screen -->
     <LinearLayout
         android:id="@+id/info"
         android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:layout_gravity="bottom" android:layout_marginStart="40dp"
-        android:layout_marginEnd="40dp" android:layout_marginBottom="28dp"
-        android:background="@drawable/ink_panel" android:gravity="center_vertical"
-        android:orientation="horizontal" android:paddingStart="20dp" android:paddingTop="14dp"
-        android:paddingEnd="24dp" android:paddingBottom="14dp">
+        android:layout_gravity="bottom" android:background="@drawable/player_scrim"
+        android:orientation="horizontal" android:paddingStart="48dp" android:paddingTop="96dp"
+        android:paddingEnd="48dp" android:paddingBottom="34dp">
 
         <TextView
-            android:id="@+id/infoNumber"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:layout_marginEnd="18dp" android:fontFamily="@font/bigshoulders_black"
-            android:includeFontPadding="false" android:minWidth="44dp"
-            android:textColor="@color/turmeric" android:textSize="64sp" />
-
-        <FrameLayout
-            android:layout_width="104dp" android:layout_height="58dp"
-            android:layout_marginEnd="18dp" android:background="@drawable/tile_small"
-            android:padding="6dp">
-            <ImageView
-                android:id="@+id/infoLogo"
-                android:layout_width="match_parent" android:layout_height="match_parent"
-                android:contentDescription="@null" android:scaleType="fitCenter" />
-        </FrameLayout>
+            android:id="@+id/infoNumber" style="@style/Number.Tuner"
+            android:layout_width="118dp" android:layout_height="wrap_content"
+            android:layout_gravity="bottom" android:maxLines="1" android:textSize="112sp" />
 
         <LinearLayout
             android:layout_width="0dp" android:layout_height="wrap_content"
-            android:layout_weight="1" android:orientation="vertical">
+            android:layout_gravity="bottom" android:layout_weight="1" android:orientation="vertical">
 
-            <TextView
-                android:id="@+id/infoName"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:ellipsize="end" android:maxLines="1"
-                android:textColor="@color/text" android:textSize="24sp" android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="bottom" android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/infoName"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/text" android:textSize="32sp" android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp" android:layout_marginBottom="5dp"
+                    android:text="@string/player_hint" android:textColor="@color/text_faint"
+                    android:textSize="13sp" />
+            </LinearLayout>
 
             <LinearLayout
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="2dp" android:gravity="center_vertical"
-                android:orientation="horizontal">
+                android:gravity="center_vertical" android:orientation="horizontal">
                 <View
-                    android:layout_width="8dp" android:layout_height="8dp"
-                    android:layout_marginEnd="7dp" android:background="@drawable/live_dot" />
+                    android:layout_width="9dp" android:layout_height="9dp"
+                    android:layout_marginEnd="8dp" android:background="@drawable/live_dot" />
                 <TextView
                     android:id="@+id/infoSub"
                     android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:textColor="@color/text_dim" android:textSize="14sp" />
+                    android:textColor="@color/text_dim" android:textSize="15sp" />
             </LinearLayout>
 
-            <TextView
-                android:id="@+id/infoNow"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="6dp" android:ellipsize="end"
-                android:maxLines="1" android:textColor="@color/text" android:textSize="14sp" />
-
-            <ProgressBar
-                android:id="@+id/infoProgress"
-                style="@android:style/Widget.ProgressBar.Horizontal"
-                android:layout_width="260dp" android:layout_height="3dp"
-                android:layout_marginTop="6dp" android:max="100"
-                android:progressDrawable="@drawable/progress_glass" />
-
-            <TextView
-                android:id="@+id/infoNext"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="6dp" android:ellipsize="end"
-                android:maxLines="1" android:textColor="@color/text_faint" android:textSize="13sp" />
+            <LinearLayout
+                android:id="@+id/infoGuide"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:orientation="vertical">
+                <TextView
+                    android:id="@+id/infoNow"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:ellipsize="end" android:maxLines="1" android:textColor="@color/text"
+                    android:textSize="19sp" android:textStyle="bold" />
+                <LinearLayout
+                    android:id="@+id/infoTimes"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/infoStart" style="@style/Number"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_dim" android:textSize="17sp" />
+                    <ProgressBar
+                        android:id="@+id/infoProgress" style="@style/Bar"
+                        android:layout_width="0dp" android:layout_height="4dp"
+                        android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+                        android:layout_weight="1" />
+                    <TextView
+                        android:id="@+id/infoStop" style="@style/Number"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_dim" android:textSize="17sp" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/infoNext"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/text_dim" android:textSize="14sp" />
+            </LinearLayout>
         </LinearLayout>
-
-        <TextView
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:layout_gravity="bottom" android:layout_marginStart="16dp"
-            android:gravity="end" android:text="@string/player_hint"
-            android:textColor="@color/text_faint" android:textSize="12sp" />
     </LinearLayout>
 
-    <!-- Channel list panel (◀) -->
-    <LinearLayout
+    <!-- All channels (◀) -->
+    <FrameLayout
         android:id="@+id/panel"
-        android:layout_width="360dp" android:layout_height="match_parent"
-        android:layout_margin="20dp" android:background="@drawable/ink_panel"
-        android:orientation="vertical" android:padding="18dp" android:visibility="gone">
-        <TextView
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:layout_marginStart="8dp" android:layout_marginBottom="12dp"
-            android:text="@string/channels" android:textColor="@color/text"
-            android:textSize="18sp" android:textStyle="bold" />
+        android:layout_width="560dp" android:layout_height="match_parent"
+        android:background="@drawable/sheet" android:visibility="gone">
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/panelList"
-            android:layout_width="match_parent" android:layout_height="match_parent"
-            android:clipToPadding="false" />
-    </LinearLayout>
+            android:layout_width="372dp" android:layout_height="match_parent"
+            android:layout_marginStart="38dp" android:clipToPadding="false"
+            android:paddingTop="20dp" android:paddingBottom="40dp" />
+    </FrameLayout>
 
-    <TextView
-        android:id="@+id/numberEntry"
-        android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:layout_gravity="top|end" android:layout_margin="48dp"
-        android:background="@drawable/ink_panel" android:minWidth="120dp" android:gravity="center"
-        android:paddingStart="28dp" android:paddingTop="12dp" android:paddingEnd="28dp" android:paddingBottom="12dp"
-        android:fontFamily="@font/bigshoulders_black" android:textColor="@color/turmeric"
-        android:textSize="56sp" android:visibility="gone" />
-
-    <TextView
-        android:id="@+id/message"
-        android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:layout_gravity="center" android:background="@drawable/ink_panel"
-        android:gravity="center" android:maxWidth="560dp" android:padding="22dp"
-        android:textColor="@color/text" android:textSize="16sp" android:visibility="gone" />
+    <include layout="@layout/view_number_entry" />
 </FrameLayout>

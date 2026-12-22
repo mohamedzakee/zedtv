@@ -17,7 +17,9 @@ import java.util.concurrent.TimeUnit
 
 /** Single source of truth for channels, guide and stream health, shared by both screens. */
 object Repo {
-    private const val BASE = "https://raw.githubusercontent.com/mohamedzakee/zedtv/main/"
+    private const val RAW = "https://raw.githubusercontent.com/mohamedzakee/zedtv/"
+    /** Released builds read "main"; debug builds read the branch being worked on. */
+    private const val BASE = RAW + BuildConfig.DATA_BRANCH + "/"
     const val PLAYLIST_URL = BASE + "tv.m3u"
     const val GUIDE_URL = BASE + "epg.json"
 
@@ -63,6 +65,7 @@ object Repo {
 
     suspend fun downloadChannels(ctx: Context): List<Channel> {
         val text = fetchText(PLAYLIST_URL + "?t=" + System.currentTimeMillis() / 60000)
+            .replace(RAW + "main/", BASE)
         val list = M3u.parse(text)
         if (list.isNotEmpty()) withContext(Dispatchers.IO) { file(ctx, "tv.m3u").writeText(text) }
         return list

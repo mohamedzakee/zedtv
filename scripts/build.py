@@ -74,6 +74,7 @@ for i, ((g, cid, e), good) in enumerate(zip(wanted, ok)):
 items.sort()
 
 logo_urls = logo_store.update(db, sorted({x[4] for x in items}), os.path.join(os.path.dirname(OUT) or ".", "logos"))
+logo_colours = logo_store.colours(os.path.join(os.path.dirname(OUT) or ".", "logos"), logo_urls)
 
 for _, local, _, g, cid, e, good in items:
     report.append(f"{'LK  ' if local else 'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}")
@@ -83,9 +84,13 @@ for _, local, _, g, cid, e, good in items:
         continue
     count[cid] = count.get(cid, 0) + 1
     name = re.sub(r"\s*\[.*?\]", "", e["name"]).strip()
+    # Streams are often named after a regional feed ("BBC Earth Czechia"): show the channel's own name.
+    title = names.get(cid.split("@")[0], name)
+    quality = re.search(r"\(\d+[pi]\)", name)
+    name = f"{title} {quality.group(0)}" if quality else title
     if count[cid] == 1:
-        listed[g].append(names.get(cid.split("@")[0], name))
-    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo_urls.get(cid, "")}" group-title="{g}",{name}')
+        listed[g].append(title)
+    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo_urls.get(cid, "")}" group-title="{g}" tile-color="{logo_colours.get(cid, logo_store.DEFAULT_COLOUR)}",{name}')
     lines += e["opts"] + [e["url"]]
 
 open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")

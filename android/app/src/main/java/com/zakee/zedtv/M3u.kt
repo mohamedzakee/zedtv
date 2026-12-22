@@ -5,7 +5,7 @@ object M3u {
     private val attrRegex = Regex("""([\w-]+)="([^"]*)"""")
     private val qualityRegex = Regex("""\s*[(\[].*?[)\]]""")
 
-    private class Builder(val id: String, val name: String, val group: String, val logo: String?) {
+    private class Builder(val id: String, val name: String, val group: String, val logo: String?, val color: Int) {
         val streams = mutableListOf<Stream>()
     }
 
@@ -28,13 +28,18 @@ object M3u {
                     val name = title.replace(qualityRegex, "").trim()
                     val id = attrs["tvg-id"]?.takeIf { it.isNotBlank() }?.substringBefore("@") ?: name
                     val b = channels.getOrPut(id) {
-                        Builder(id, name, attrs["group-title"] ?: "Other", attrs["tvg-logo"]?.takeIf { it.isNotBlank() })
+                        Builder(id, name, attrs["group-title"] ?: "Other", attrs["tvg-logo"]?.takeIf { it.isNotBlank() },
+                            color(attrs["tile-color"]))
                     }
                     b.streams.add(Stream(line, ua, ref))
                     info = null
                 }
             }
         }
-        return channels.values.mapIndexed { i, b -> Channel(b.id, i + 1, b.name, b.group, b.logo, b.streams.toList()) }
+        return channels.values.mapIndexed { i, b -> Channel(b.id, i + 1, b.name, b.group, b.logo, b.streams.toList(), b.color) }
     }
+
+    private fun color(hex: String?): Int =
+        hex?.removePrefix("#")?.takeIf { it.length == 6 }?.toIntOrNull(16)?.let { it or 0xFF000000.toInt() }
+            ?: Channel.DEFAULT_COLOR
 }

@@ -1,13 +1,12 @@
 <resources>
-    <color name="bg">#FF06081A</color>
-    <color name="text">#FFF4EEE1</color>
-    <color name="text_dim">#CCF4EEE1</color>
-    <color name="text_faint">#8CF4EEE1</color>
-    <!-- Tuner palette -->
-    <color name="sand">#FFEADFC8</color>
-    <color name="turmeric">#FFE6A93A</color>
-    <color name="ink">#FF0F2A2E</color>
-    <color name="ink_panel">#E60F2A2E</color>
-    <color name="live">#FFE6A93A</color>
-    <color name="accent">#FFE6A93A</color>
+    <color name="bg">#FF0A1128</color>
+    <color name="text">#FFFBF5E8</color>
+    <color name="text_dim">#CCFBF5E8</color>
+    <color name="text_faint">#99FBF5E8</color>
+    <!-- Turmeric marks what you are on: the number, the focus edge, the live dot, the progress. -->
+    <color name="turmeric">#FFF0B03C</color>
+    <!-- Night is the background's own deep blue, used wherever text needs a calm ground. -->
+    <color name="night">#FF0A1128</color>
+    <color name="night_panel">#E00A1128</color>
+    <color name="accent">#FFF0B03C</color>
 </resources>
