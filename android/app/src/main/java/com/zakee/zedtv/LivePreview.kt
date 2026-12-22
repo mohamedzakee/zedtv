@@ -13,7 +13,6 @@ import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.VideoSize
 import androidx.media3.common.util.UnstableApi
-import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.DefaultLoadControl
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
@@ -60,12 +59,12 @@ class LivePreview(private val frame: View, private val texture: TextureView, pri
     }
 
     private fun start(ch: Channel) {
-        val s = Repo.orderedStreams(ch).firstOrNull() ?: return
+        val s = Net.order(Repo.orderedStreams(ch), Net.kbps, Quality.LOW).firstOrNull() ?: return
         if (Repo.streamHealth[s.url] == false) return
-        val ds = OkHttpDataSource.Factory(Repo.http).setUserAgent(s.userAgent ?: HealthCheck.DEFAULT_UA)
-        s.referrer?.let { ds.setDefaultRequestProperties(mapOf("Referer" to it)) }
+        // On a slow connection keep all of it for the channel you open; the logo stays instead.
+        if (Net.kbps in 1 until 2 * s.lowKbps.coerceAtLeast(600)) return
         val load = DefaultLoadControl.Builder().setBufferDurationsMs(4_000, 8_000, 800, 1_500).build()
-        val p = ExoPlayer.Builder(frame.context).setLoadControl(load).build()
+        val p = ExoPlayer.Builder(frame.context).setLoadControl(load).setBandwidthMeter(Net.meter(frame.context)).build()
         player = p
         p.trackSelectionParameters = p.trackSelectionParameters.buildUpon()
             .setMaxVideoSize(854, 480).setMaxVideoBitrate(1_200_000)
@@ -87,7 +86,7 @@ class LivePreview(private val frame: View, private val texture: TextureView, pri
         val item = MediaItem.Builder().setUri(s.url).apply {
             if (s.url.contains(".m3u8", ignoreCase = true)) setMimeType(MimeTypes.APPLICATION_M3U8)
         }.build()
-        p.setMediaSource(DefaultMediaSourceFactory(frame.context).setDataSourceFactory(ds).createMediaSource(item))
+        p.setMediaSource(DefaultMediaSourceFactory(frame.context).setDataSourceFactory(Net.source(s)).createMediaSource(item))
         p.prepare()
         p.playWhenReady = true
         handler.postDelayed({ end() }, GIVE_UP_MS)

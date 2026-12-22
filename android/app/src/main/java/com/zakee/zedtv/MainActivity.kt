@@ -282,6 +282,7 @@ class MainActivity : AppCompatActivity() {
         val msg = buildString {
             appendLine("Version ${BuildConfig.VERSION_NAME}")
             appendLine("${Repo.channels.size} channels, ${health.count { it.value }} reachable from this TV")
+            appendLine("Internet speed: ${if (Net.kbps > 0) "about %.1f Mbps".format(Net.kbps / 1000f) else "not measured yet"}")
             appendLine("TV guide: ${if (Repo.guide.isEmpty) "not loaded" else "loaded"}")
             appendLine()
             appendLine("Offline now: ${offline.ifEmpty { "none" }}")

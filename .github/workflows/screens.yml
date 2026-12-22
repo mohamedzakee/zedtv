@@ -3,7 +3,7 @@ name: TV screenshots
 on:
   push:
     branches: [design]
-    paths: ["android/**", ".github/workflows/screens.yml"]
+    paths: ["android/**", "scripts/**", ".github/workflows/screens.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,6 +27,16 @@ jobs:
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Playlist
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/iptv.git /tmp/src/list
+          git clone -q --depth 1 https://github.com/iptv-org/database.git /tmp/src/database
+          pip install --quiet pillow numpy
+          python3 scripts/build.py /tmp/src tv.m3u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tv.m3u report.txt README.md logos
+          git diff --cached --quiet || { git commit -qm "Update playlist"; git push -q origin HEAD:design; }
       - name: Build
         env:
           DATA_BRANCH: design

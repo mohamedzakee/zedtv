@@ -31,7 +31,7 @@ object M3u {
                         Builder(id, name, attrs["group-title"] ?: "Other", attrs["tvg-logo"]?.takeIf { it.isNotBlank() },
                             color(attrs["tile-color"]))
                     }
-                    b.streams.add(Stream(line, ua, ref))
+                    b.streams.add(Stream(line, ua, ref, attrs["low-kbps"]?.toIntOrNull() ?: 0, attrs["top-kbps"]?.toIntOrNull() ?: 0))
                     info = null
                 }
             }

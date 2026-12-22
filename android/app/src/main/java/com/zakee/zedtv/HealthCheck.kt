@@ -8,6 +8,8 @@ import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import java.io.IOException
+import java.util.Collections
 import java.util.concurrent.TimeUnit
 
 /**
@@ -24,20 +26,26 @@ object HealthCheck {
 
     suspend fun run(channels: List<Channel>) = coroutineScope {
         val gate = Semaphore(8)
+        val unsure = Collections.synchronizedSet(mutableSetOf<String>())
         channels.map { ch ->
             async(Dispatchers.IO) {
-                var ok = false
+                var timedOut = false
                 for (s in ch.streams) {
                     val good = gate.withPermit { probe(s) }
+                    if (good == null) { timedOut = true; continue }
                     Repo.streamHealth[s.url] = good
-                    if (good) { ok = true; break }
+                    if (good) { Repo.setHealth(ch.id, true); return@async }
                 }
-                Repo.setHealth(ch.id, ok)
+                if (timedOut) unsure.add(ch.id) else Repo.setHealth(ch.id, false)
             }
         }.awaitAll()
+        // A channel that didn't answer in time is only called offline when the rest answered well;
+        // if many were late, it's the internet that is slow, not the channels.
+        if (unsure.size < channels.size / 4) unsure.forEach { Repo.setHealth(it, false) }
     }
 
-    fun probe(s: Stream): Boolean = try {
+    /** True or false when the server answered, null when it didn't answer in time. */
+    fun probe(s: Stream): Boolean? = try {
         val req = Request.Builder().url(s.url).header("User-Agent", s.userAgent ?: DEFAULT_UA)
             .apply { s.referrer?.let { header("Referer", it) } }.build()
         client.newCall(req).execute().use { res ->
@@ -48,6 +56,8 @@ object HealthCheck {
                 res.header("Content-Type").orEmpty().contains("mpegurl", true)
             n > 0 && (!isPlaylist || String(buf, 0, n).contains("#EXTM3U"))
         }
+    } catch (e: IOException) {
+        null
     } catch (e: Exception) {
         false
     }
