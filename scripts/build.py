@@ -16,6 +16,7 @@ db = os.path.join(SRC, "database/data")
 names = {r["id"]: r["name"] for r in csv.DictReader(open(f"{db}/channels.csv", encoding="utf-8"))}
 sys.path.insert(0, os.path.dirname(__file__))
 import logos as logo_store
+import quality
 
 def parse(path):
     cur = None
@@ -37,14 +38,17 @@ for f in sorted(glob.glob(f"{SRC}/list/streams/*.m3u")):
             if m.group(2):  # also index by feed, e.g. "WOWKidz.in@Tamil", to pick one language
                 streams.setdefault(m.group(1) + m.group(2), []).append(e)
 
-def works(e):
+def headers_for(e):
     headers = {"User-Agent": UA}
     for o in e["opts"]:
         m = re.match(r"#EXTVLCOPT:http-(user-agent|referrer)=(.*)", o)
         if m:
             headers["User-Agent" if m.group(1) == "user-agent" else "Referer"] = m.group(2)
+    return headers
+
+def works(e):
     try:
-        req = urllib.request.Request(e["url"], headers=headers)
+        req = urllib.request.Request(e["url"], headers=headers_for(e))
         with urllib.request.urlopen(req, timeout=15) as r:
             return r.status == 200 and b"#EXTM3U" in r.read(4096)
     except Exception:
@@ -76,21 +80,36 @@ items.sort()
 logo_urls = logo_store.update(db, sorted({x[4] for x in items}), os.path.join(os.path.dirname(OUT) or ".", "logos"))
 logo_colours = logo_store.colours(os.path.join(os.path.dirname(OUT) or ".", "logos"), logo_urls)
 
+usable = {}
 for _, local, _, g, cid, e, good in items:
-    report.append(f"{'LK  ' if local else 'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}")
-    if count.get(cid, 0) >= MAX_PER_CHANNEL or SKIP.search(e["name"]):
-        continue
-    if not local and (not good or "Geo-blocked" in e["name"]):
+    if not SKIP.search(e["name"]) and (local or (good and "Geo-blocked" not in e["name"])):
+        usable.setdefault((g, cid), []).append(e)
+# Which qualities each stream offers.
+to_probe = [e for es in usable.values() for e in es]
+with ThreadPoolExecutor(12) as ex:
+    offers = {id(e): q for e, q in zip(to_probe, ex.map(lambda e: quality.probe(e["url"], headers_for(e)), to_probe))}
+order = {id(e): n for es in usable.values()
+         for n, (e, _) in enumerate(quality.choose([(e, offers[id(e)]) for e in es], MAX_PER_CHANNEL))}
+items.sort(key=lambda x: (x[0], order.get(id(x[5]), 99)))
+
+for _, local, _, g, cid, e, good in items:
+    offer = offers.get(id(e), [])
+    shown = ", ".join(f"{h}p {k}k" if h else f"{k}k" for h, k in offer)
+    report.append(f"{'LK  ' if local else 'OK  ' if good else 'DEAD'} {g:18} {e['name']}  {e['url']}" + (f"  [{shown}]" if shown else ""))
+    if id(e) not in order:
         continue
     count[cid] = count.get(cid, 0) + 1
     name = re.sub(r"\s*\[.*?\]", "", e["name"]).strip()
     # Streams are often named after a regional feed ("BBC Earth Czechia"): show the channel's own name.
     title = names.get(cid.split("@")[0], name)
-    quality = re.search(r"\(\d+[pi]\)", name)
-    name = f"{title} {quality.group(0)}" if quality else title
+    size = re.search(r"\(\d+[pi]\)", name)
+    name = f"{title} {size.group(0)}" if size else title
     if count[cid] == 1:
         listed[g].append(title)
-    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo_urls.get(cid, "")}" group-title="{g}" tile-color="{logo_colours.get(cid, logo_store.DEFAULT_COLOUR)}",{name}')
+    # The speed the stream's lightest and best pictures need, so the app can match your connection.
+    rates = [k for _, k in offer if k]
+    needs = f' low-kbps="{min(rates)}" top-kbps="{max(rates)}"' if rates else ""
+    lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo_urls.get(cid, "")}" group-title="{g}" tile-color="{logo_colours.get(cid, logo_store.DEFAULT_COLOUR)}"{needs},{name}')
     lines += e["opts"] + [e["url"]]
 
 open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")
@@ -116,6 +135,7 @@ for g, chs in listed.items():
     md.append("")
 md += ["## Notes", "",
        "- These are free public streams. Some may stop working or play only at certain hours.",
+       "- Channels adjust their picture to your internet speed where the broadcaster offers more than one quality.",
        "- See [report.txt](report.txt) for the result of every stream tested. `LK` streams only play from a Sri Lankan connection, so they are kept without testing.",
        "- Channel list is set in [scripts/build.py](scripts/build.py)."]
 open(os.path.join(os.path.dirname(OUT) or ".", "README.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")

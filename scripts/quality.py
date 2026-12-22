@@ -51,3 +51,27 @@ def probe(url, headers):
         return [(height, rate or (found[0][1] if found else 0))] if (rate or found) else []
     except Exception:
         return []
+
+
+LIGHT_KBPS = 900
+
+
+def choose(found, limit):
+    """Pick which of a channel's working streams to keep; `found` is [(stream, probe result)] in order.
+
+    The first stays first. When it is too heavy for a slow connection, the backup is the best stream
+    that also offers a light picture, so the app has something to fall back on."""
+    if len(found) <= limit or limit < 2:
+        return found[:limit]
+    main, rest = found[0], found[1:]
+    low = lambda f: min((k for _, k in f[1] if k), default=0)
+    top = lambda f: max((k for _, k in f[1]), default=0)
+    if low(main) and low(main) <= LIGHT_KBPS:
+        return found[:limit]
+    light = [f for f in rest if low(f) and low(f) <= LIGHT_KBPS]
+    if light:
+        backup = max(light, key=top)
+    else:
+        lighter = [f for f in rest if low(f) and low(f) < 0.7 * low(main)]
+        backup = min(lighter, key=low) if lighter else rest[0]
+    return [main, backup] + [f for f in rest if f is not backup][:limit - 2]

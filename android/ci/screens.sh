@@ -24,6 +24,30 @@ key DPAD_RIGHT; sleep 1; key KEYCODE_4 KEYCODE_7; shot 11-player-number; sleep 5
 sleep 4; key KEYCODE_2 KEYCODE_5; sleep 24; shot 12b-player-not-working
 key BACK; sleep 3; shot 13-home-return
 key MENU; sleep 2; shot 14-info
-adb logcat -d -s AndroidRuntime:E ExoPlayerImplInternal:E ZedTV:V > $OUT/log.txt || true
+
+# Slow internet: limit everything this machine downloads, then watch how the app copes.
+IF=$(ip route | awk '/^default/{print $5; exit}')
+limit() { sudo tc qdisc del dev $IF ingress 2>/dev/null; [ "$1" = off ] && return
+  sudo tc qdisc add dev $IF handle ffff: ingress
+  sudo tc filter add dev $IF parent ffff: protocol ip u32 match u32 0 0 police rate "$1" burst 60k drop flowid :1; }
+tune() { n=$(python3 -c "
+import re,sys
+ids=[]
+for i in re.findall(r'tvg-id=\"([^\"@]*)', open('tv.m3u',encoding='utf-8').read()):
+    if i not in ids: ids.append(i)
+print(ids.index('$1')+1)"); echo "== $1 is $n" >> $OUT/notes.txt; for d in $(echo $n | grep -o .); do adb shell input keyevent KEYCODE_$d; sleep 0.4; done; sleep 3; }
+key BACK; sleep 1; key DPAD_CENTER; sleep 3
+tune TED.us; sleep 12; key DPAD_RIGHT; sleep 1; shot 20-quality-fast; key BACK
+key DPAD_CENTER; sleep 1; shot 21-ted-fast
+limit 1500kbit
+sleep 25; shot 22-ted-slowed; sleep 25; key DPAD_CENTER; sleep 1; shot 23-ted-slowed-later
+tune AlJazeera.qa; sleep 3; shot 24-slow-new-channel; sleep 14; key DPAD_CENTER; sleep 1; shot 25-slow-new-channel-later
+key DPAD_RIGHT; sleep 1; shot 26-quality-slow; key BACK
+tune CartoonNetwork.us; sleep 4; shot 27-slow-heavy; sleep 25; shot 28-slow-heavy-later; sleep 30; shot 29-slow-heavy-much-later
+limit off; sleep 25; key DPAD_CENTER; sleep 1; shot 30-fast-again
+tune TED.us; sleep 8; adb shell cmd connectivity airplane-mode enable; sleep 60; shot 31-no-internet
+adb shell cmd connectivity airplane-mode disable; sleep 35; shot 32-internet-back
+key BACK; sleep 3; key MENU; sleep 2; shot 33-info
+adb logcat -d -s AndroidRuntime:E ExoPlayerImplInternal:E ZedTV:V DefaultBandwidthMeter:V > $OUT/log.txt || true
 adb shell dumpsys gfxinfo $PKG | head -40 > $OUT/gfx.txt || true
 exit 0

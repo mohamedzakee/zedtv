@@ -7,7 +7,17 @@
     <androidx.media3.ui.PlayerView
         android:id="@+id/playerView"
         android:layout_width="match_parent" android:layout_height="match_parent"
-        android:focusable="false" app:show_buffering="always" app:use_controller="false" />
+        android:focusable="false" app:keep_content_on_player_reset="true" app:show_buffering="always" app:use_controller="false" />
+
+    <!-- Under the loading circle, when the internet can't keep up -->
+    <TextView
+        android:id="@+id/slowNote"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:background="@drawable/night_panel"
+        android:gravity="center" android:maxWidth="560dp" android:paddingStart="20dp"
+        android:paddingTop="10dp" android:paddingEnd="20dp" android:paddingBottom="10dp"
+        android:textColor="@color/text" android:textSize="16sp" android:translationY="72dp"
+        android:visibility="gone" />
 
     <!-- Between channels: the next channel's logo in its own light, instead of a black screen -->
     <FrameLayout
@@ -129,6 +139,37 @@
             android:layout_width="372dp" android:layout_height="match_parent"
             android:layout_marginStart="38dp" android:clipToPadding="false"
             android:paddingTop="20dp" android:paddingBottom="40dp" />
+    </FrameLayout>
+
+    <!-- Picture quality (▶) -->
+    <FrameLayout
+        android:id="@+id/quality"
+        android:layout_width="560dp" android:layout_height="match_parent"
+        android:layout_gravity="end" android:background="@drawable/sheet_end" android:visibility="gone">
+        <LinearLayout
+            android:layout_width="340dp" android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical" android:layout_marginEnd="38dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginStart="14dp" android:layout_marginBottom="12dp"
+                android:text="@string/quality_title" android:textColor="@color/text"
+                android:textSize="22sp" android:textStyle="bold" />
+            <LinearLayout
+                android:id="@+id/qualityRows"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <include layout="@layout/item_quality" />
+                <include layout="@layout/item_quality" />
+                <include layout="@layout/item_quality" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/qualityNote"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginStart="14dp" android:layout_marginTop="18dp"
+                android:lineSpacingExtra="3dp" android:textColor="@color/text_dim"
+                android:textSize="14sp" />
+        </LinearLayout>
     </FrameLayout>
 
     <include layout="@layout/view_number_entry" />

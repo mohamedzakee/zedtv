@@ -1,6 +1,13 @@
 package com.zakee.zedtv
 
-data class Stream(val url: String, val userAgent: String?, val referrer: String?)
+data class Stream(
+    val url: String,
+    val userAgent: String?,
+    val referrer: String?,
+    /** Internet speed (kbps) its lightest and its best picture need; 0 when not known. */
+    val lowKbps: Int = 0,
+    val topKbps: Int = 0,
+)
 
 data class Channel(
     val id: String,

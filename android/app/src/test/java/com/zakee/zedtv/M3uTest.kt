@@ -7,7 +7,7 @@ import org.junit.Test
 class M3uTest {
     private val sample = """
         #EXTM3U
-        #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://x/vijay.png" group-title="Tamil" tile-color="#F2561D",Star Vijay (720p)
+        #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://x/vijay.png" group-title="Tamil" tile-color="#F2561D" low-kbps="896" top-kbps="2628",Star Vijay (720p)
         https://a.example/vijay/index.m3u8
         #EXTINF:-1 tvg-id="StarVijay.in" tvg-logo="https://x/vijay.png" group-title="Tamil",Star Vijay (576p) [Not 24/7]
         #EXTVLCOPT:http-user-agent=TestAgent/1.0
@@ -44,6 +44,13 @@ class M3uTest {
     @Test fun ignoresJunk() {
         assertEquals(0, M3u.parse("").size)
         assertEquals(0, M3u.parse("#EXTM3U\nhttp://orphan-url-without-info").size)
+    }
+
+    @Test fun readsTheSpeedAStreamNeeds() {
+        val (vijay, pbs) = M3u.parse(sample)
+        assertEquals(896, vijay.streams[0].lowKbps)
+        assertEquals(2628, vijay.streams[0].topKbps)
+        assertEquals(0, pbs.streams[0].lowKbps)
     }
 
     @Test fun readsTileColourAndFallsBack() {
