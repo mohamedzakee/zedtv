@@ -1,0 +1,181 @@
+USED | Kids (English)     Cartoon Network Asia (720p) | [(480, 2616), (720, 3782)] | https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+USED | Kids (English)     Disney Channel (720p) | [(432, 801)] | http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+     | Kids (English)     Disney Junior (576p) [Geo-blocked] | [(404, 653)] | http://212.5.144.156/disneyjr/index.m3u8
+USED | Kids (English)     Disney Junior (720p) | [(720, 4980)] | http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+USED | Kids (English)     Nickelodeon (1080p) [Not 24/7] | [(432, 798)] | http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+USED | Kids (English)     Nick Jr. (720p) | [(720, 657)] | http://212.5.144.156:8080/nickjr/index.m3u8
+USED | Kids (English)     Nick Jr. (1080p) | [(1080, 3794)] | http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
+USED | Kids (English)     Cartoonito Asia (720p) | [(480, 2616), (720, 3782)] | http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+     | Kids (English)     Cartoon Network West (1080p) [Geo-blocked] | [(720, 782)] | http://212.5.144.156:8080/cartoon/index.m3u8
+USED | Kids (English)     Cartoon Network (1080p) | [(1080, 4401)] | http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
+     | Kids (English)     Cartoon Network East (720p) [Not 24/7;Geo-blocked] | [(0, 5301)] | https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3
+     | Kids (English)     Cartoon Network East (432p) [Not 24/7;Geo-blocked] | [(0, 2263)] | https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3
+USED | Kids (English)     PBS Kids (720p) | [(234, 721), (432, 1436), (720, 4541)] | https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+USED | Kids (English)     Boomerang (720p) | [(1080, 8654)] | http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+     | Kids (English)     Boomerang (720p) [Geo-blocked] | [(720, 754)] | http://212.5.144.156:8080/boomerang/index.m3u8
+USED | Kids (English)     Peppa Pig | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
+USED | Kids (English)     Super Simple Songs (1080p) | [(216, 524), (360, 921), (540, 2048), (720, 3072), (1080, 4403)] | https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+USED | Kids (English)     Moonbug Kids (720p) | [(1080, 4459)] | https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
+USED | Kids (English)     Moonbug Kids (576p) | [(240, 409)] | https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+     | Kids (English)     Moonbug Kids (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://moonbug-rokuus.amagi.tv/playlist.m3u8
+     | Kids (English)     Moonbug (1080p) | [(360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
+     | Kids (English)     BabyTV Latin America (720p) | [(528, 548)] | http://138.121.15.230:9002/BABY-TV/index.m3u8
+USED | Kids (English)     Mr. Bean Animated (1080p) | [(360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
+     | Kids (English)     Mr. Bean Anime Spain (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banij
+     | Kids (English)     Banijay Mr Bean Animé (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banij
+     | Kids (English)     Mr. Bean Anime Italy (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banij
+USED | Kids (English)     Mr. Bean Animated | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
+     | Kids (English)     Mr. Bean Anime (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banij
+     | Kids (English)     Mr Bean Animated (1080p) | [(360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
+     | Kids (English)     Mr. Bean Animated (1080p) | [(360, 1057), (540, 1985), (720, 3329), (1080, 6046)] | https://d2t1w90tnft92.cloudfront.net/Mr_Bean_Animated.m3u8
+USED | Kids (English)     Tiny Pop (1080p) | [(360, 1387), (480, 1686), (720, 3329), (1080, 5903)] | https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753
+USED | Kids (English)     Tiny Pop (1080p) | [(360, 1387), (480, 1686), (720, 3329), (1080, 5903)] | https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e2-n2/playl
+     | Kids (English)     Tiny Pop (1080p) | [(0, 4191)] | https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/ts-us-e2-n2/
+     | Kids (English)     Tiny Pop (1080p) | [(360, 1387), (480, 1686), (720, 3329), (1080, 5903)] | https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist.m3u
+     | Kids (English)     Tiny POP (1080p) | [(360, 1387), (480, 1686), (720, 3329), (1080, 5903)] | https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrat
+USED | Learn English      BBC News Europe | [(0, 3217)] | https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
+USED | Learn English      BBC News South Asia (720p) | [(480, 1023)] | https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+     | Learn English      BBC News UK HD (720p) | [(360, 692), (540, 1192), (540, 3192), (720, 5192)] | https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+     | Learn English      BBC News (720p) | [(108, 142), (144, 216), (216, 399), (288, 565), (396, 1012), (540, 1835), (540, 3116), (720, 5509)] | https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/m
+     | Learn English      BBC News (540p) | [(108, 142), (144, 216), (216, 399), (288, 565), (396, 1012), (540, 1835)] | https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/m
+     | Learn English      BBC News North America (1080p) | [(1080, 3678)] | http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+     | Learn English      BBC News North America (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8
+     | Learn English      BBC News (1080p) [Geo-blocked] | [(216, 216), (216, 356), (360, 791), (540, 2199), (720, 3425), (1080, 4912)] | https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/m
+     | Learn English      BBC News (1080p) | [(216, 216), (216, 356), (360, 791), (540, 2199), (720, 3425), (1080, 4912)] | https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3
+USED | Learn English      Animal Planet (720p) | [(1080, 2319)] | http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+USED | Learn English      BBC Earth Czechia | [(0, 3272)] | http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
+USED | Learn English      BBC Earth Hungary | [(0, 3842)] | http://88.212.7.14/live/bbce_hun/index.m3u8
+     | Learn English      BBC Earth (1080p) [Geo-blocked] | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
+     | Learn English      BBC Earth (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
+     | Learn English      BBC Earth (1080p) [Geo-blocked] | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
+     | Learn English      BBC Earth (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudi
+     | Learn English      BBC Earth (1080p) | [(240, 511), (360, 1057), (480, 1686), (720, 3329), (1080, 6046)] | https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/pl
+USED | Learn English      Discovery Science (1080p) | [(576, 1238)] | http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+     | Learn English      History TV18 HD (1080p) [Geo-blocked] | [(180, 288), (360, 467), (540, 884), (720, 1599), (1080, 2790)] | https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsu
+     | Learn English      History TV18 HD Hindi (1080p) [Geo-blocked] | [(180, 288), (360, 467), (540, 884), (720, 1599), (1080, 2790)] | https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/am
+USED | Learn English      TED (1080p) | [(540, 334), (360, 1442), (720, 4143), (1080, 6501)] | https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+USED | Learn English      English Club TV | [(0, 1962)] | https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+USED | English News       Al Jazeera English (1080p) | [(240, 793), (360, 1254), (480, 2044), (720, 3625), (1080, 6128)] | https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+USED | English News       Al Jazeera English (1080p) | [(240, 793), (360, 1254), (480, 2044), (720, 3625), (1080, 6128)] | https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
+     | English News       Al Jazeera English (1080p) | [(240, 793), (360, 1254), (480, 2044), (720, 3625), (1080, 6128)] | https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
+     | English News       Al Jazeera English (720p) | [(480, 1615)] | http://170.83.16.50/ALJAZEERA/index.m3u8
+     | English News       Al Jazeera English (720p) | [(360, 692), (540, 1192), (540, 3192), (720, 5192)] | https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist
+     | English News       Al Jazeera English (576p) | [(1080, 140), (1080, 140)] | https://fta.ektv.in/live/318/master.m3u8
+     | English News       Al Jazeera English (576p) | [(720, 2157)] | https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
+     | English News       Al Jazeera English | [(0, 1631)] | https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
+     | English News       Al Jazeera (1080p) | [(360, 1020), (540, 2428), (720, 3572), (1080, 4716)] | https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u
+USED | English News       Bloomberg TV Australia (270p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/aus.m3u8
+USED | English News       Bloomberg TV+ (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-62b976b93279cb000772c6f9.m3u8
+     | English News       Bloomberg TV+ (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-61de991729cd4a00079f812b.m3u8
+     | English News       Bloomberg TV Asia (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/asia.m3u8
+     | English News       Bloomberg TV Asia Live Event (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/asia-event.m3u8
+     | English News       Bloomberg TV Plus (720p) | [(480, 2720), (720, 3782)] | https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8
+     | English News       Bloomberg TV+ | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-61de8d4b8acf6c0007f1c2f3.m3u8
+     | English News       Bloomberg TV+ (1080p) | [(272, 400), (360, 600), (720, 1500), (720, 2400), (1080, 3000), (1080, 6000)] | https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1
+     | English News       Bloomberg TV+ | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-61de8fa251cca800076dde41.m3u8
+     | English News       Bloomberg TV EMEA Live Event (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/eu-event.m3u8
+     | English News       Bloomberg TV Europe (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/eu.m3u8
+     | English News       Bloomberg TV+ (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-61559552dd585f0007321eca.m3u8
+     | English News       Bloomberg TV+ (2160p) | [(720, 1200), (1080, 2500), (1080, 5000), (2160, 10000)] | https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9C
+     | English News       Bloomberg TV (1080p) | [(1080, 4512)] | http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+     | English News       Bloomberg TV (720p) | [(720, 1037)] | https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+     | English News       Bloomberg TV (576p) | [(432, 654)] | https://tvsen6.aynaott.com/bloombergtv/index.m3u8
+     | English News       Bloomberg TV + (2160p) | [(720, 1200), (1080, 2500), (1080, 5000), (2160, 10000)] | https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21i
+     | English News       Bloomberg TV US (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/us.m3u8
+     | English News       Bloomberg TV US Live Event (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/us-event.m3u8
+     | English News       Bloomberg TV US Politics Live Event (720p) | [(272, 400), (360, 600), (540, 800), (720, 1200)] | https://bloomberg.com/media-manifest/streams/politics.m3u8
+     | English News       Bloomberg TV+ (1080p) | [(272, 400), (360, 600), (720, 1500), (720, 2400), (1080, 3000)] | https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+     | English News       Bloomberg TV+ (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-54ff7ba69222cb1c2624c584.m3u8
+     | English News       Bloomberg TV+ (2160p) | [(720, 1200), (1080, 2500), (1080, 5000), (2160, 10000)] | https://d2d98ykcmmhgd4.cloudfront.net/v1/bloomberg_bloombergtv_2/samsungheadend_us/latest/
+USED | English News       DW English (1080p) | [(240, 470), (360, 871), (480, 1513), (720, 3000), (1080, 5060)] | https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644
+USED | English News       DW English (1080p) | [(270, 1061), (270, 1061), (360, 1661), (360, 1661), (540, 2141), (540, 2141), (720, 4061), (720, 4061), (1080, 6221), (1080, 6221)] | https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+     | English News       DW English (720p) | [(270, 904)] | http://170.83.16.50/DW/index.m3u8
+     | English News       DW English (576p) | [(0, 5444)] | https://fta.ektv.in/live/116/116_0.m3u8
+     | English News       DW English (576p) | [(720, 2109)] | https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
+USED | English News       NHK World-Japan (1080p) | [(360, 690), (1080, 4540)] | https://cdn.pishow.tv/ott/live/455/master.m3u8
+USED | English News       NHK World-Japan (1080p) | [(720, 1856), (720, 3572), (1080, 7003)] | https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+     | English News       NHK World-Japan (720p) | [(180, 369), (360, 1170), (720, 1856), (720, 3572)] | https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+     | English News       NHK World-Japan (720p) | [(180, 369), (360, 1170), (720, 1856), (720, 3572)] | https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+     | English News       NHK World-Japan (576p) | [(1080, 8687)] | https://fta.ektv.in/live/417/master.m3u8
+     | English News       NHK World-Japan HD (720p) | [(720, 3313)] | http://170.83.16.50/NHK_WORLD/index.m3u8
+USED | English News       CNA International (576p) | [(720, 2005)] | https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
+USED | Sri Lanka          Hiru TV (360p) [Not 24/7] | [(360, 735)] | https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+USED | Sri Lanka          Rupavahini (720p) | [(720, 2286)] | https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
+USED | Sri Lanka          Siyatha TV (576p) | [(0, 288), (0, 448), (0, 1152), (0, 4096)] | https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
+USED | Sri Lankan Tamil   IBC Tamil (1080p) | [(720, 1126)] | https://ibc.massstream.net/IBC/index.m3u8
+USED | Tamil              Star Vijay (396p) | [(360, 896), (720, 2628)] | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
+USED | Tamil              Colors Tamil HD (720p) | [(360, 896), (720, 2628)] | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
+USED | Tamil              Polimer TV (576p) | [(720, 2049)] | https://mumt04.tangotv.in/m18aqlK4POLIMERTV/index.m3u8
+USED | Tamil              Polimer TV (576p) | [(288, 696), (396, 1928)] | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/i
+     | Tamil              Polimer TV (720p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1241/master.m3u8
+USED | Tamil              Kalaignar TV (396p) | [(216, 500), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
+USED | Tamil              Raj TV (1080p) | [(216, 314), (360, 1096), (576, 1596), (720, 1828), (1080, 4628)] | https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
+USED | Tamil              DD Tamil (576p) | [(576, 4822)] | https://fta.ektv.in/live/679/master.m3u8
+USED | Tamil              DD Tamil HD (1080p) | [(360, 690), (1080, 4540)] | https://cdn.pishow.tv/ott/live/1737/master.m3u8
+     | Tamil              DD Tamil HD (1080p) | [(216, 408), (360, 760), (504, 1375), (720, 2079), (1080, 4219)] | https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
+USED | Tamil              Polimer News (576p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1245/master.m3u8
+USED | Tamil              Polimer News (576p) | [(720, 2009)] | https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
+     | Tamil              Polimer News (576p) | [(216, 700), (288, 700), (360, 1300), (396, 1900)] | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/i
+     | Tamil              Polimer News (576p) | [(216, 700), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
+     | Tamil              Polimer News (576p) | [(720, 1957)] | https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
+USED | Tamil              Thanthi TV (576p) | [(720, 2049)] | https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
+USED | Tamil              Thanthi TV (576p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1612/master.m3u8
+USED | Tamil              Puthiya Thalaimurai (576p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1261/master.m3u8
+USED | Tamil              Puthiya Thalaimurai (576p) | [(396, 1506)] | https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
+     | Tamil              Puthiya Thalaimurai (576p) | [(216, 500), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+     | Tamil              Puthiya Thalaimurai (576p) | [(720, 2005)] | https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
+USED | Tamil              News18 Tamil Nadu (1080p) | [(180, 212), (360, 467), (540, 884), (720, 1599), (1080, 2790)] | https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u
+USED | Tamil              News 7 Tamil (576p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1498/master.m3u8
+USED | Tamil              News 7 Tamil (576p) | [(216, 500), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/240122/news7/playlist.m3u8
+     | Tamil              News 7 Tamil (576p) | [(720, 2005)] | https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8
+USED | Tamil              Kalaignar Seithigal (576p) | [(288, 696), (396, 1928)] | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/i
+USED | Tamil              Kalaignar Seithigal (576p) | [(288, 696), (396, 1928)] | https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735
+USED | Tamil              Sirippoli TV (576p) | [(216, 500), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
+USED | Tamil              Isai Aruvi (396p) | [(216, 500), (288, 700), (360, 1300), (396, 1900)] | https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
+USED | Malayalam          Asianet HD (1080p) | [(0, 2836)] | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u
+USED | Malayalam          Asianet HD (720p) | [(720, 2836)] | https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
+USED | Malayalam          Mazhavil Manorama (576p) | [(216, 291), (360, 761), (504, 1244)] | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
+USED | Malayalam          Mazhavil Manorama (576p) | [(288, 696), (396, 1928)] | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/i
+     | Malayalam          Mazhavil Manorama (576p) | [(720, 2001)] | https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
+     | Malayalam          Mazhavil Manorama (396p) | [(216, 490), (288, 718), (360, 1044), (396, 1248)] | https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/ma
+     | Malayalam          Mazhavil Manorama HD (1080p) | [(1080, 7608)] | https://fta.ektv.in/live/245/master.m3u8
+     | Malayalam          Mazhavil Manorama HD (1080p) | [(360, 728), (540, 1128), (720, 1928), (1080, 3128)] | https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f
+     | Malayalam          Mazhavil Manorama HD (576p) | [(1080, 4277)] | http://103.175.73.12:8080/live/245/master.m3u8
+USED | Malayalam          Asianet Movies (396p) | [(0, 1859)] | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m
+USED | Malayalam          Kairali TV (576p) | [(720, 2001)] | https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
+USED | Malayalam          Kairali TV (576p) | [(720, 2009)] | https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
+USED | Malayalam          Kairali We (576p) | [(720, 1993)] | https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
+USED | Malayalam          Kairali We (576p) | [(720, 1925)] | https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
+     | Malayalam          Kairali We (576p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/1530/master.m3u8
+USED | Malayalam          Amrita TV (720p) | [(360, 203), (216, 452), (720, 954), (720, 2217)] | https://ddash74r36xqp.cloudfront.net/master.m3u8
+USED | Malayalam          Amrita TV (576p) | [(576, 4714)] | https://fta.ektv.in/live/698/master.m3u8
+     | Malayalam          Amrita TV (576p) | [(360, 203), (216, 452), (720, 954), (720, 2217)] | https://p-tr1.planetcast.in/amritaTV/master.m3u8
+USED | Malayalam          DD Malayalam (576p) | [(576, 3082)] | https://fta.ektv.in/live/680/master.m3u8
+USED | Malayalam          DD Malayalam (504p) | [(216, 408), (360, 760), (504, 1375)] | https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
+USED | Cricket            Willow Sports (720p) | [(0, 640), (0, 1042), (0, 1577), (0, 2294), (0, 3321)] | https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
+USED | Cricket            Willow Sports (1080p) | [(0, 4624)] | https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+     | Cricket            Willow Sports (1080p) [Geo-blocked] | [(216, 734), (288, 906), (404, 1513), (720, 3000), (1080, 5859)] | https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
+     | Cricket            Willow Sports (1080p) [Geo-blocked] | [(216, 734), (288, 906), (404, 1513), (720, 3000), (1080, 5859)] | https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playl
+     | Cricket            Willow Sports (1080p) [Geo-blocked] | [(216, 734), (288, 906), (404, 1513), (720, 3000), (1080, 5859)] | https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willo
+     | Cricket            Willow Sports (1080p) | [(360, 1249), (540, 2393), (720, 4143), (1080, 6088)] | https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+USED | Cricket            Gazi TV (720p) | [(720, 5320)] | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1
+USED | Cricket            DD Sports (720p) | [(1080, 3581)] | https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+USED | Cricket            DD Sports (576p) | [(0, 3022)] | https://fta.ektv.in/live/64/64_0.m3u8
+     | Cricket            DD Sports HD (1080p) | [(360, 690), (1080, 4540)] | https://cdn.pishow.tv/ott/live/1161/master.m3u8
+     | Cricket            DD Sports HD (1080p) | [(1080, 3452)] | https://fta.ektv.in/live/280/master.m3u8
+     | Cricket            DD Sports SD (576p) | [(1080, 3581)] | https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
+     | Cricket            DD Sports SD (1080p) | [(216, 408), (360, 760), (504, 1375), (720, 2079), (1080, 4219)] | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+     | Cricket            DD Sports (720p) | [(240, 690), (576, 2340)] | https://cdn.pishow.tv/ott/live/13/master.m3u8
+USED | Islamic            Al Quran Al Kareem TV (720p) | [(1080, 775)] | http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+USED | Islamic            Al Quran Al Kareem TV (720p) | [(1080, 775)] | http://m.live.net.sa:1935/live/quran/playlist.m3u8
+     | Islamic            Al Quran Al Kareem TV (360p) [Not 24/7] | [(256, 453), (384, 861)] | https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+     | Islamic            Al Quran Al Kareem TV (1080p) | [(360, 1286), (480, 1671), (1080, 9125)] | https://m3u8-byte.alwaysdata.net/live/7.m3u8
+USED | Islamic            Al Sunnah Al Nabawiyah TV (720p) | [(720, 915)] | http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+USED | Islamic            Al Sunnah Al Nabawiyah TV (720p) | [(720, 915)] | http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+     | Islamic            Al Sunnah Al Nabawiyah TV (360p) | [(256, 453), (384, 861)] | https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+     | Islamic            Al Sunnah Al Nabawiyah TV (1080p) | [(360, 882), (480, 1227), (1080, 5887)] | https://m3u8-byte.alwaysdata.net/live/6.m3u8
+USED | Islamic            Peace TV English (1080p) | [(360, 670), (480, 2010), (720, 3820), (1080, 7380)] | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
+USED | Islamic            Huda TV (720p) [Not 24/7] | [(0, 1829)] | https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+USED | Islamic            Iqraa Quran (1080p) | [(360, 851), (480, 1303), (720, 2087), (1080, 3091), (1080, 7017)] | https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+USED | Islamic            Madani Channel English (720p) | [(360, 3220), (480, 3220), (720, 3220)] | https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-
+USED | Islamic            Makkah TV (576p) | [(0, 733)] | https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
