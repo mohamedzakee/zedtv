@@ -14,9 +14,9 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (65 working)
+## Channels (66 working)
 
-_Last checked: 23 Dec 2026, 06:57 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 24 Dec 2026, 07:01 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
 ### Kids (English) (15)
 
@@ -40,9 +40,10 @@ _Last checked: 23 Dec 2026, 06:57 AM (Sri Lanka time). Updated automatically eve
 
 _No working streams right now._
 
-### Learn English (6)
+### Learn English (7)
 
 - BBC News
+- Discovery Channel
 - Animal Planet
 - BBC Earth
 - Discovery Science
