@@ -14,16 +14,15 @@ Paste this link into VLC (Media → Open Network Stream).
 
 Download: [zedtv.apk](https://github.com/mohamedzakee/zedtv/releases/download/app/zedtv.apk) (built automatically from the `android/` folder). Install it on the TV with the Downloader app.
 
-## Channels (66 working)
+## Channels (65 working)
 
-_Last checked: 24 Dec 2026, 07:01 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
+_Last checked: 25 Dec 2026, 06:54 AM (Sri Lanka time). Updated automatically every day; dead streams are dropped and up to 2 working streams are kept per channel._
 
-### Kids (English) (15)
+### Kids (English) (14)
 
 - Cartoon Network Asia
 - Disney Channel
 - Disney Junior
-- Nickelodeon
 - Nick Jr.
 - Cartoonito Asia
 - Cartoon Network
